@@ -164,8 +164,9 @@ This project is **not affiliated** with the Department of Posts, the Ministry of
 
 - **[data.gov.in — All India Pincode Directory](https://data.gov.in/resources/all-india-pincode-directory-latitude-longitude)** — the raw 11-column source without admin codes.
 - **[India Data Portal — Post Office Details](https://indiadataportal.com/p/india-post/r/moc-post_office_details-pl-ot-pnc)** — ISB's enriched version. We take only coords + operational fields from it, not their full file.
-- **[lgd-india](https://github.com/ashutoshsinghai/lgd-india)** — this repo's LGD code lookup. Every LGD code here is cross-checkable there.
+- **[india-lgd](https://github.com/ashutoshsinghai/india-lgd)** — this repo's LGD code lookup, as a single SQLite file (3.6M rows). Every LGD code here is cross-checkable there.
 - **[india-boundaries](https://github.com/ashutoshsinghai/india-boundaries)** — the bharatlas polygons, cut state by state, that drive the spatial joins here.
+- **[india-schools](https://github.com/ashutoshsinghai/india-schools)** — every school in India (1.74M records) from UDISE+, joinable to this file via LGD codes.
 
 ## Credits
 
