@@ -64,8 +64,8 @@ Note: this column coverage excludes "ghost" bharatlas polygons (unnamed polygons
 
 | Method | Rows | % |
 |---|---:|---:|
-| `village_pip` | ~115,000 | ~69.5% |
-| `village+ward_pip` | ~18,500 | ~11.2% |
+| `village_pip` | 112,908 | 68.2% |
+| `village+ward_pip` | 20,737 | 12.5% |
 | `name_district` | 14,002 | 8.5% |
 | `district_pip` | 12,679 | 7.7% |
 | `ward_pip` | 3,689 | 2.2% |
