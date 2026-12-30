@@ -2,13 +2,13 @@
 
 # 📮 india-pincodes
 
-### Every Indian post office and pincode, as one CSV.
+### Every Indian post office, geocoded and tagged with LGD codes down to the village and ward.
 
-**156,925 post offices across 23 postal circles, parsed from the Department of Posts' state-wise pincode PDFs at [indiapost.gov.in](https://www.indiapost.gov.in/rti/pincodelist).**
+**165,627 post offices across 36 states and UTs, each tagged with LGD administrative codes (state → district → sub-district → block → village → Gram Panchayat, or ward → ULB), derived by spatial point-in-polygon join over bharatlas boundary layers.**
 
-[![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE) [![Data: GODL--India](https://img.shields.io/badge/data-GODL--India-green.svg)](LICENSE-DATA.md) [![Offices: 156,925](https://img.shields.io/badge/offices-156%2C925-orange.svg)](data/all_india_pincodes.csv) [![Circles: 23](https://img.shields.io/badge/circles-23-blueviolet.svg)](plan.json)
+[![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE) [![Data: GODL--India + CC--BY--4.0](https://img.shields.io/badge/data-GODL--India%20%2F%20CC--BY--4.0-green.svg)](LICENSE-DATA.md) [![Offices: 165,627](https://img.shields.io/badge/offices-165%2C627-orange.svg)](data/pincodes_enriched.csv) [![Village match: 86.2%](https://img.shields.io/badge/village%20match-86.2%25-blueviolet.svg)](manifest.json)
 
-**[⬇️ Download the union CSV](data/all_india_pincodes.csv)** &nbsp;·&nbsp; **[🗂️ Per-state CSVs](data/states/)** &nbsp;·&nbsp; **[🧭 Schema](docs/SCHEMA.md)** &nbsp;·&nbsp; **[📖 Methodology](docs/METHODOLOGY.md)** &nbsp;·&nbsp; **[🙏 Credits](#credits)**
+**[⬇️ Download the enriched CSV](data/pincodes_enriched.csv)** &nbsp;·&nbsp; **[🧭 Schema](docs/SCHEMA.md)** &nbsp;·&nbsp; **[📖 Methodology](docs/METHODOLOGY.md)** &nbsp;·&nbsp; **[🙏 Credits](#credits)**
 
 </div>
 
@@ -16,124 +16,152 @@
 
 ## Why this exists
 
-The Department of Posts publishes one state-wise pincode PDF per postal circle on [indiapost.gov.in/rti/pincodelist](https://www.indiapost.gov.in/rti/pincodelist). They are the authoritative source for every post office in India — but 23 PDFs are hard to join, grep or load into a database.
+Every open pincode dataset in India stops at the state + district level. The data.gov.in CSV has latitudes and longitudes but no admin codes; the Local Government Directory (LGD) has the codes but no pincode join; bharatlas has the polygons but no office rows. If you want to answer "**which ward / Gram Panchayat / village is this post office in?**", you have to build the join yourself.
 
-This project turns all 23 PDFs into a single CSV (and 23 per-state CSVs with the same schema), one row per post office, nothing altered.
+This repo builds it, once, and publishes the result.
 
-- **One CSV, every post office.** `data/all_india_pincodes.csv`: 156,925 rows across 23 circles.
-- **One CSV per state too.** `data/states/<slug>.csv` with the same seven columns.
-- **Lossless.** Every row India Post publishes is here — see [Verification](#verification).
-- **Reproducible.** Three small Python scripts rebuild the whole thing in under a minute.
+- **One row per post office**, same count as the source (165,627).
+- **LGD codes attached** by spatial point-in-polygon over the bharatlas boundary layers.
+- **Match provenance recorded** on every row — you can see whether a code came from a village PIP, a ward PIP, a district PIP, or a name-only fallback.
+- **Coordinate hygiene** built in — rows with missing, swapped or out-of-India coords are flagged, not silently mislocated.
 
-## What is in each CSV
+## What is in `data/pincodes_enriched.csv`
 
-Seven columns — same in every file:
+Twenty-eight columns per row. Full reference in [docs/SCHEMA.md](docs/SCHEMA.md).
 
-| Column | Example |
+| Group | Columns |
 |---|---|
-| `office_name` | `Seoni H.O` |
-| `pincode` | `480661` |
-| `delivery_status` | `Delivery` / `Non-Delivery` |
-| `office_type` | `HO`, `SO`, `BO`, `PO`, `EDSO`, `EDBO`, `SPCC`, `BPC`, `RMS` |
-| `circle` | `Madhya Pradesh Circle` |
-| `region` | `Bhopal HQ Region` |
-| `division` | `Balaghat Division` |
+| Source (data.gov.in) | `circlename`, `regionname`, `divisionname`, `officename`, `pincode`, `officetype`, `delivery`, `district_source`, `statename_source`, `latitude_raw`, `longitude_raw` |
+| Cleaned | `latitude`, `longitude`, `coord_quality` |
+| LGD admin codes | `state_lgd`, `district_lgd`, `subdistrict_lgd`, `subdistrict_name`, `block_lgd`, `block_name`, `village_lgd`, `village_name`, `gp_lgd`, `gp_name`, `ulb_lgd`, `ulb_name`, `ward_lgd`, `ward_name` |
+| Provenance | `match_method` |
 
-Full column reference in [docs/SCHEMA.md](docs/SCHEMA.md).
+Sample rows:
 
-## Per-circle breakdown
-
-| Circle | Offices | CSV | Source PDF |
-|---|---:|---|---|
-| Andhra Pradesh | 10,581 | [andhra_pradesh.csv](data/states/andhra_pradesh.csv) | [pdf](pdfs/andhra_pradesh.pdf) |
-| Assam | 4,010 | [assam.csv](data/states/assam.csv) | [pdf](pdfs/assam.pdf) |
-| Bihar | 9,114 | [bihar.csv](data/states/bihar.csv) | [pdf](pdfs/bihar.pdf) |
-| Chhattisgarh | 4,082 | [chattisgarh.csv](data/states/chattisgarh.csv) | [pdf](pdfs/chattisgarh.pdf) |
-| Delhi | 562 | [delhi.csv](data/states/delhi.csv) | [pdf](pdfs/delhi.pdf) |
-| Gujarat | 8,907 | [gujarat.csv](data/states/gujarat.csv) | [pdf](pdfs/gujarat.pdf) |
-| Haryana | 2,701 | [haryana.csv](data/states/haryana.csv) | [pdf](pdfs/haryana.pdf) |
-| Himachal Pradesh | 2,796 | [himachal_pradesh.csv](data/states/himachal_pradesh.csv) | [pdf](pdfs/himachal_pradesh.pdf) |
-| Jammu Kashmir | 1,702 | [jammu_kashmir.csv](data/states/jammu_kashmir.csv) | [pdf](pdfs/jammu_kashmir.pdf) |
-| Jharkhand | 3,756 | [jharkhand.csv](data/states/jharkhand.csv) | [pdf](pdfs/jharkhand.pdf) |
-| Karnataka | 9,668 | [karnataka.csv](data/states/karnataka.csv) | [pdf](pdfs/karnataka.pdf) |
-| Kerala | 5,073 | [kerala.csv](data/states/kerala.csv) | [pdf](pdfs/kerala.pdf) |
-| Madhya Pradesh | 8,282 | [madhya_pradesh.csv](data/states/madhya_pradesh.csv) | [pdf](pdfs/madhya_pradesh.pdf) |
-| Maharashtra | 13,013 | [maharashtra.csv](data/states/maharashtra.csv) | [pdf](pdfs/maharashtra.pdf) |
-| North Eastern | 3,025 | [north_eastern.csv](data/states/north_eastern.csv) | [pdf](pdfs/north_eastern.pdf) |
-| Odisha | 8,264 | [odisha.csv](data/states/odisha.csv) | [pdf](pdfs/odisha.pdf) |
-| Punjab | 3,881 | [punjab.csv](data/states/punjab.csv) | [pdf](pdfs/punjab.pdf) |
-| Rajasthan | 10,312 | [rajasthan.csv](data/states/rajasthan.csv) | [pdf](pdfs/rajasthan.pdf) |
-| Tamil Nadu | 11,880 | [tamilnadu.csv](data/states/tamilnadu.csv) | [pdf](pdfs/tamilnadu.pdf) |
-| Telangana | 5,813 | [telangana.csv](data/states/telangana.csv) | [pdf](pdfs/telangana.pdf) |
-| Uttar Pradesh | 17,692 | [uttar_pradesh.csv](data/states/uttar_pradesh.csv) | [pdf](pdfs/uttar_pradesh.pdf) |
-| Uttarakhand | 2,723 | [uttarakhand.csv](data/states/uttarakhand.csv) | [pdf](pdfs/uttarakhand.pdf) |
-| West Bengal | 9,088 | [west_bengal.csv](data/states/west_bengal.csv) | [pdf](pdfs/west_bengal.pdf) |
-
-"North Eastern Circle" covers **Arunachal Pradesh, Manipur, Meghalaya, Mizoram, Nagaland and Tripura** together. Chandigarh is inside the Punjab PDF, Andaman & Nicobar inside West Bengal, Puducherry inside Tamil Nadu, Daman & Diu inside Gujarat, Lakshadweep inside Kerala, and Ladakh inside Jammu Kashmir.
-
-## Verification
-
-Parsing a PDF with regexes is lossy if you are not careful. `scripts/verify.py` runs a second, independent pass that counts **every line in the extracted text that looks like a real row** (6-digit pincode + delivery marker + office-type token) and compares it with what the parser wrote.
-
-For the build at this commit:
-
-```
- TOTAL                     156,925  156,925      0   0.00%
+```csv
+Madhya Pradesh Circle,Indore Region,Indore Moffusil Division,Bijwad B.O,455440,BO,Delivery,DEWAS,MADHYA PRADESH,22.706868,76.569052,22.706868,76.569052,ok,23,402,3527,Kannod,3812,KANNOD,473725,Bijwad,136943,BIJWAD,,,,,village_pip
+Madhya Pradesh Circle,Indore Region,Indore Moffusil Division,Bhamar,455459,BO,Delivery,DEWAS,MADHYA PRADESH,22.535499,76.684583,22.535499,76.684583,ok,23,402,3528,Satwas,3812,KANNOD,802252,Satwas (NP),0,"",802252,Satwas,6,Lal Bahadur Shastri Ward,village+ward_pip
 ```
 
-Zero rows lost across the whole country. The full per-state report is in [`data/verify-report.json`](data/verify-report.json); the method is described in [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md).
+## How well it joins
+
+| Column | Rows populated | % |
+|---|---:|---:|
+| `state_lgd` | 165,514 | 99.9% |
+| `district_lgd` | 164,015 | 99.0% |
+| `subdistrict_lgd`, `block_lgd`, `village_lgd`, `gp_lgd` | 142,826 | 86.2% |
+| `ulb_lgd`, `ward_lgd` | 24,447 | 14.8% (urban offices) |
+
+### Match methods
+
+| Method | Rows | % |
+|---|---:|---:|
+| `village_pip` | 119,123 | 71.9% |
+| `village+ward_pip` | 23,703 | 14.3% |
+| `name_district` | 14,002 | 8.5% |
+| `district_pip` | 6,464 | 3.9% |
+| `name_state` | 1,499 | 0.9% |
+| `ward_pip` | 723 | 0.4% |
+| `unmatched` | 113 | 0.1% |
+
+### Coordinate quality in the source
+
+| Bucket | Rows |
+|---|---:|
+| `ok` (inside India bbox) | 150,983 |
+| `missing` (null lat or lon) | 12,015 |
+| `out_of_india` (bad values) | 1,838 |
+| `swapped` (lat/lon exchanged in source) | 791 |
+
+The 791 `swapped` rows are auto-corrected before PIP. The `missing` and `out_of_india` rows fall back to state/district name-match.
+
+## How to use
+
+### Quick lookups (DuckDB)
+
+```bash
+duckdb -c "SELECT officename, pincode, village_name, gp_name, district_lgd \
+  FROM read_csv('data/pincodes_enriched.csv', header=true) \
+  WHERE pincode = 480661"
+```
+
+### Join with an LGD-keyed dataset
+
+```sql
+-- Join to NFHS / Census / NHM data indexed by LGD district code
+SELECT p.officename, p.pincode, d.cases_last_week
+FROM read_csv('data/pincodes_enriched.csv', header=true) p
+JOIN your_dataset d ON d.district_lgd = p.district_lgd;
+```
+
+### Find every post office in a Gram Panchayat
+
+```sql
+SELECT officename, village_name FROM read_csv('data/pincodes_enriched.csv', header=true)
+WHERE gp_name = 'BIJWAD';
+```
 
 ## Rebuild from scratch
 
 ```bash
-# macOS
-brew install poppler
-# Linux
-# sudo apt install poppler-utils
+pip install duckdb
+# Make sure these local inputs exist:
+#   data/pincode_source.csv                           (in this repo)
+#   ~/Desktop/Open Source/lgd-india/data/lgd.sqlite  (from github.com/ashutoshsinghai/lgd-india)
+#   ~/Downloads/bharatlas/originals/*.parquet         (from bharatlas.com)
 
-python scripts/download.py        # ~1 min, 110 MB
-python scripts/parse.py           # ~10 s
-python scripts/verify.py          # exits 0 on clean run
+python scripts/enrich.py          # ~3 min end-to-end
+python scripts/verify.py          # exits 0 on clean build
 python scripts/build_manifest.py  # updates manifest.json
 ```
 
-Every script is idempotent. Re-running is cheap and safe.
+Full step-by-step in [docs/METHODOLOGY.md](docs/METHODOLOGY.md).
+
+## Verification
+
+`scripts/verify.py` runs six invariants over the output (row count, admin-chain completeness, orphan check). For the current build they all pass; the full per-check report lives in `data/verify-report.json`.
 
 ## Repository layout
 
 ```
 README.md             this page
-plan.json             the 23 India Post URLs
-manifest.json         every file's size, row count and SHA-256
-pdfs/                 source PDFs from indiapost.gov.in (one per circle)
+manifest.json         source provenance, file SHA-256, match stats, schema
 data/
-  states/             one CSV per postal circle
-  all_india_pincodes.csv   the 23 CSVs concatenated
-  verify-report.json  per-state candidate-vs-parsed diff
+  pincode_source.csv    the data.gov.in input (committed for reproducibility)
+  pincodes_enriched.csv the enriched output
+  verify-report.json    per-check PASS/FAIL from the last verify run
 scripts/
-  download.py         fetch every PDF in parallel
-  parse.py            PDF to CSV
-  verify.py           lossless-ness check
-  build_manifest.py   regenerate manifest.json
+  enrich.py           the PIP + name-join pipeline
+  verify.py           invariant checks
+  build_manifest.py   regenerates manifest.json
 docs/
-  SCHEMA.md           column-by-column reference
-  METHODOLOGY.md      how every file here was built
+  SCHEMA.md           every column, type, source step
+  METHODOLOGY.md      how the enrichment is actually built
 LICENSE               MIT, for the code
-LICENSE-DATA.md       the licence of the India Post data
-ATTRIBUTION.md        how to credit the Department of Posts
+LICENSE-DATA.md       the three data licences this derivative combines
+ATTRIBUTION.md        how to credit the three publishers
 ```
 
 ## Licence
 
 - **Code and documentation:** [MIT](LICENSE).
-- **Data (PDFs and CSVs):** governed by the **[Government Open Data Licence - India (GODL-India)](https://www.data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf)** that applies to Government of India open data published under the National Data Sharing and Accessibility Policy. Details in [LICENSE-DATA.md](LICENSE-DATA.md).
+- **Data:** a derivative of three Government of India open datasets. Redistributed under the most-restrictive upstream licence (**CC-BY-4.0**, from the bharatlas districts layer). Details in [LICENSE-DATA.md](LICENSE-DATA.md).
 
-This project is **not affiliated with** the Department of Posts, the Ministry of Communications, or any Government of India body.
+This project is **not affiliated** with the Department of Posts, the Ministry of Panchayati Raj, the Ministry of Housing and Urban Affairs, NIC, bharatlas, or any Government of India body.
+
+## Related
+
+- **[data.gov.in — All India Pincode Directory](https://data.gov.in/resources/all-india-pincode-directory-latitude-longitude)** — the raw 11-column source without admin codes.
+- **[lgd-india](https://github.com/ashutoshsinghai/lgd-india)** — this repo's LGD code lookup. Every LGD code here is cross-checkable there.
+- **[india-boundaries](https://github.com/ashutoshsinghai/india-boundaries)** — the bharatlas polygons, cut state by state, that drive the spatial joins here.
 
 ## Credits
 
-All the data is the Department of Posts' work. This project only transcribes it from PDF to CSV.
+All the data is other people's work. This project only joins it.
 
-- **[Department of Posts](https://www.indiapost.gov.in/)**, Ministry of Communications, Government of India, compiles and publishes the pincode directory for every circle.
+- **[Department of Posts](https://www.indiapost.gov.in/)**, Ministry of Communications, Government of India — the pincode directory with coordinates.
+- **[Local Government Directory](https://lgdirectory.gov.in/)**, Ministry of Panchayati Raj, Government of India — the canonical administrative codes and names.
+- **[NIC Bharatmaps](https://bharatmaps.gov.in/)** and **[Swachh Bharat Mission (Urban)](https://sbmurban.org/)**, MoHUA — the boundary polygons.
+- **[bharatlas](https://bharatlas.com)** — gathering the above geometry and publishing it in open formats.
 
 If you use the data, please credit them. Suggested wording is in **[ATTRIBUTION.md](ATTRIBUTION.md)**.

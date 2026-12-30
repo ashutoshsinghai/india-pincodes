@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
-"""Rebuild manifest.json at the repo root with every file's size, rows and SHA-256."""
-import csv, hashlib, json
+"""Rebuild manifest.json at repo root: file sizes, row counts, SHA-256, and match stats."""
+import hashlib, json, csv
+from collections import Counter
 from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-PLAN = ROOT / "plan.json"
-STATES_DIR = ROOT / "data" / "states"
-PDF_DIR = ROOT / "pdfs"
-UNION = ROOT / "data" / "all_india_pincodes.csv"
+SRC = ROOT / "data" / "pincode_source.csv"
+OUT = ROOT / "data" / "pincodes_enriched.csv"
+REPORT = ROOT / "data" / "verify-report.json"
 MANIFEST = ROOT / "manifest.json"
 
 
@@ -21,60 +21,94 @@ def sha256(path):
 
 
 def rows(path):
-    with open(path) as f:
-        return sum(1 for _ in f) - 1
+    with open(path, newline="") as f:
+        return sum(1 for _ in csv.reader(f)) - 1
 
 
 def main():
-    plan = json.loads(PLAN.read_text())
-    states = []
-    total_rows = 0
-    for p in plan:
-        csv_path = STATES_DIR / f"{p['slug']}.csv"
-        pdf_path = PDF_DIR / f"{p['slug']}.pdf"
-        n = rows(csv_path)
-        total_rows += n
-        states.append({
-            "state": p["state"],
-            "slug": p["slug"],
-            "source_url": p["url"],
-            "pdf": {
-                "path": f"pdfs/{p['slug']}.pdf",
-                "bytes": pdf_path.stat().st_size,
-                "sha256": sha256(pdf_path),
-            },
-            "csv": {
-                "path": f"data/states/{p['slug']}.csv",
-                "rows": n,
-                "bytes": csv_path.stat().st_size,
-                "sha256": sha256(csv_path),
-            },
-        })
-
+    report = json.loads(REPORT.read_text())
     manifest = {
         "built": date.today().isoformat(),
-        "source": "https://www.indiapost.gov.in/rti/pincodelist",
-        "circles": len(plan),
-        "total_rows": total_rows,
-        "union": {
-            "path": "data/all_india_pincodes.csv",
-            "rows": rows(UNION),
-            "bytes": UNION.stat().st_size,
-            "sha256": sha256(UNION),
+        "description": "India Post pincode directory enriched with LGD administrative codes via spatial point-in-polygon and name matching.",
+        "sources": {
+            "pincode_directory": {
+                "name": "All India Pincode Directory (Latitude and Longitude)",
+                "publisher": "Department of Posts, Ministry of Communications, Government of India",
+                "portal": "https://data.gov.in/resources/all-india-pincode-directory-latitude-longitude",
+                "licence": "GODL-India",
+            },
+            "lgd_codes": {
+                "name": "Local Government Directory",
+                "publisher": "Ministry of Panchayati Raj, Government of India",
+                "portal": "https://lgdirectory.gov.in/",
+                "licence": "GODL-India",
+                "local_copy": "~/Desktop/Open Source/lgd-india",
+            },
+            "boundaries": {
+                "name": "LGD administrative and SBM urban boundaries",
+                "publisher": "NIC Bharatmaps and Swachh Bharat Mission (Urban), MoHUA",
+                "redistributor": "bharatlas (bharatlas.com)",
+                "licence": "CC0-1.0 for seven layers; CC-BY-4.0 for districts",
+            },
+        },
+        "files": {
+            "pincode_source.csv": {
+                "path": "data/pincode_source.csv",
+                "rows": rows(SRC),
+                "bytes": SRC.stat().st_size,
+                "sha256": sha256(SRC),
+                "description": "Source file downloaded from data.gov.in. 11 columns, no admin codes.",
+            },
+            "pincodes_enriched.csv": {
+                "path": "data/pincodes_enriched.csv",
+                "rows": rows(OUT),
+                "bytes": OUT.stat().st_size,
+                "sha256": sha256(OUT),
+                "description": "Enriched output. 24 columns: source + LGD codes + match provenance.",
+            },
+        },
+        "match_methods": report["match_methods"],
+        "column_coverage": report["column_coverage"],
+        "coord_quality": report["coord_quality"],
+        "verification": {
+            "all_passed": report["all_passed"],
+            "checks": report["checks"],
         },
         "schema": [
-            {"name": "office_name", "type": "string", "description": "Post office name, e.g. 'Seoni H.O'"},
-            {"name": "pincode", "type": "string", "description": "6-digit Indian postal index number"},
-            {"name": "delivery_status", "type": "string", "description": "'Delivery' or 'Non-Delivery'"},
-            {"name": "office_type", "type": "string", "description": "HO, SO, BO, PO, EDSO, EDBO, SPCC, BPC, RMS"},
-            {"name": "circle", "type": "string", "description": "India Post circle (state-level)"},
-            {"name": "region", "type": "string", "description": "India Post region within a circle"},
-            {"name": "division", "type": "string", "description": "India Post division (district-level)"},
+            {"name": "circlename",       "from": "source", "type": "string"},
+            {"name": "regionname",       "from": "source", "type": "string"},
+            {"name": "divisionname",     "from": "source", "type": "string"},
+            {"name": "officename",       "from": "source", "type": "string"},
+            {"name": "pincode",          "from": "source", "type": "integer"},
+            {"name": "officetype",       "from": "source", "type": "string"},
+            {"name": "delivery",         "from": "source", "type": "string"},
+            {"name": "district_source",  "from": "source", "type": "string", "description": "District name as India Post labels it (not an LGD canonical name)"},
+            {"name": "statename_source", "from": "source", "type": "string"},
+            {"name": "latitude_raw",     "from": "source", "type": "double"},
+            {"name": "longitude_raw",    "from": "source", "type": "double"},
+            {"name": "latitude",         "from": "cleaned", "type": "double", "description": "Normalised latitude; null if coord_quality != ok/swapped"},
+            {"name": "longitude",        "from": "cleaned", "type": "double"},
+            {"name": "coord_quality",    "from": "cleaned", "type": "enum", "values": ["ok", "swapped", "missing", "out_of_india"]},
+            {"name": "state_lgd",        "from": "pip|name", "type": "integer", "description": "LGD state code"},
+            {"name": "district_lgd",     "from": "pip|name", "type": "integer"},
+            {"name": "subdistrict_lgd",  "from": "pip",     "type": "integer"},
+            {"name": "subdistrict_name", "from": "pip",     "type": "string"},
+            {"name": "block_lgd",        "from": "pip",     "type": "integer"},
+            {"name": "block_name",       "from": "pip",     "type": "string"},
+            {"name": "village_lgd",      "from": "pip",     "type": "integer"},
+            {"name": "village_name",     "from": "pip",     "type": "string"},
+            {"name": "gp_lgd",           "from": "pip",     "type": "integer", "description": "Gram Panchayat code"},
+            {"name": "gp_name",          "from": "pip",     "type": "string"},
+            {"name": "ulb_lgd",          "from": "pip",     "type": "integer", "description": "Urban Local Body code"},
+            {"name": "ulb_name",         "from": "pip",     "type": "string"},
+            {"name": "ward_lgd",         "from": "pip",     "type": "integer"},
+            {"name": "ward_name",        "from": "pip",     "type": "string"},
+            {"name": "match_method",     "from": "derived", "type": "enum",
+             "values": ["village+ward_pip", "village_pip", "ward_pip", "district_pip", "name_district", "name_state", "unmatched"]},
         ],
-        "states": states,
     }
     MANIFEST.write_text(json.dumps(manifest, indent=2) + "\n")
-    print(f"wrote {MANIFEST.relative_to(ROOT)} — {len(states)} states, {total_rows:,} rows")
+    print(f"wrote {MANIFEST.relative_to(ROOT)}  —  {manifest['files']['pincodes_enriched.csv']['rows']:,} enriched rows")
 
 
 if __name__ == "__main__":

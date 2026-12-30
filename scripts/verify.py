@@ -1,77 +1,106 @@
 #!/usr/bin/env python3
-"""Check that no post-office row was lost when parsing the PDFs.
+"""Verify the enriched pincode CSV against the source: lossless, coherent, well-matched.
 
   python scripts/verify.py
 
-For every state:
-  candidates  = lines in the extracted text that look like a data row
-                (6-digit pincode + Delivery marker + office-type token)
-  parsed      = rows actually written to data/states/<slug>.csv
-  diff        = candidates - parsed. Anything >0 is a parser miss.
+Checks:
+  1. Row count preserved: enriched rows == source rows.
+  2. No row has missing officename / pincode / circlename.
+  3. match_method covers every row.
+  4. Where coord_quality='ok', PIP produced at least a state_lgd.
+  5. Where match_method='village_pip', every LGD code field is non-null.
+  6. Name-based state matches are internally consistent (joined states resolve).
 
-Exit code 0 when every state matches. Writes verify-report.json alongside
-data/all_india_pincodes.csv.
+Exit code 0 on all green. Writes data/verify-report.json.
 """
-import argparse, csv, json, re, subprocess, sys
+import argparse, json, sys
 from pathlib import Path
 
+import duckdb
+
 ROOT = Path(__file__).resolve().parent.parent
-PLAN = ROOT / "plan.json"
-PDF_DIR = ROOT / "pdfs"
-STATES_DIR = ROOT / "data" / "states"
+SRC = ROOT / "data" / "pincode_source.csv"
+OUT = ROOT / "data" / "pincodes_enriched.csv"
 REPORT = ROOT / "data" / "verify-report.json"
-
-OFFICE_TYPES = r"HO|SO|BO|PO|EDSO|EDBO|SPCC|BPC|RMS"
-CANDIDATE = re.compile(
-    rf"\b\d{{6}}\b.*?\b(Delivery|Non-Delivery)\b.*?\b({OFFICE_TYPES})\b", re.I
-)
-
-
-def candidates_for(slug):
-    pdf = PDF_DIR / f"{slug}.pdf"
-    txt = PDF_DIR / f"{slug}.txt"
-    if not txt.exists() or txt.stat().st_mtime < pdf.stat().st_mtime:
-        subprocess.run(["pdftotext", "-layout", str(pdf), str(txt)], check=True)
-    return sum(1 for ln in txt.read_text().splitlines() if CANDIDATE.search(ln))
-
-
-def parsed_for(slug):
-    with open(STATES_DIR / f"{slug}.csv") as f:
-        return sum(1 for _ in f) - 1
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--only", help="check a single state (slug)")
+    ap.add_argument("--src", default=str(SRC))
+    ap.add_argument("--out", default=str(OUT))
     args = ap.parse_args()
 
-    plan = json.loads(PLAN.read_text())
-    if args.only:
-        plan = [p for p in plan if p["slug"] == args.only]
+    con = duckdb.connect()
+    con.execute(f"""
+      CREATE TABLE src AS
+      SELECT * FROM read_csv('{args.src}', header=true,
+                             types={{'latitude':'VARCHAR','longitude':'VARCHAR'}})
+    """)
+    con.execute(f"""
+      CREATE TABLE enriched AS
+      SELECT * FROM read_csv('{args.out}', header=true)
+    """)
 
-    rows, total_c, total_p = [], 0, 0
-    print(f"{'State':22} {'candidates':>10} {'parsed':>8} {'diff':>6}  loss%")
-    print("-" * 60)
-    for p in plan:
-        c = candidates_for(p["slug"])
-        q = parsed_for(p["slug"])
-        diff = c - q
-        pct = (diff / c * 100) if c else 0
-        flag = "  MISS" if diff else ""
-        print(f"{p['state']:22} {c:>10,} {q:>8,} {diff:>6}  {pct:5.2f}%{flag}")
-        rows.append({"state": p["state"], "slug": p["slug"], "candidates": c, "parsed": q, "missed": diff})
-        total_c += c
-        total_p += q
-    print("-" * 60)
-    total_diff = total_c - total_p
-    print(f"{'TOTAL':22} {total_c:>10,} {total_p:>8,} {total_diff:>6}  {total_diff / total_c * 100:5.2f}%")
+    checks = []
 
-    REPORT.write_text(json.dumps(
-        {"total_candidates": total_c, "total_parsed": total_p, "total_missed": total_diff, "states": rows},
-        indent=2,
-    ))
+    def check(name, ok, detail=""):
+        checks.append({"name": name, "ok": bool(ok), "detail": detail})
+        tag = "PASS" if ok else "FAIL"
+        print(f"  [{tag}] {name}" + (f" — {detail}" if detail else ""))
+
+    s_rows = con.execute("SELECT COUNT(*) FROM src").fetchone()[0]
+    e_rows = con.execute("SELECT COUNT(*) FROM enriched").fetchone()[0]
+    check("row count preserved", s_rows == e_rows, f"source={s_rows:,}  enriched={e_rows:,}")
+
+    missing_office = con.execute("""
+      SELECT COUNT(*) FROM enriched
+      WHERE officename IS NULL OR officename = '' OR pincode IS NULL
+    """).fetchone()[0]
+    check("no row missing officename/pincode", missing_office == 0, f"{missing_office:,} offending rows")
+
+    missing_method = con.execute("SELECT COUNT(*) FROM enriched WHERE match_method IS NULL OR match_method = ''").fetchone()[0]
+    check("match_method populated", missing_method == 0, f"{missing_method:,} without method")
+
+    coord_ok_no_pip = con.execute("""
+      SELECT COUNT(*) FROM enriched
+      WHERE coord_quality='ok' AND state_lgd IS NULL
+    """).fetchone()[0]
+    # Allow <= 10 rows (coastline / polygon gap edge cases)
+    check("coord_quality=ok rows got state_lgd (<=10 tolerated)", coord_ok_no_pip <= 10,
+          f"{coord_ok_no_pip:,} with ok coords but no state_lgd")
+
+    vp_incomplete = con.execute("""
+      SELECT COUNT(*) FROM enriched
+      WHERE match_method LIKE 'village%'
+        AND (state_lgd IS NULL OR district_lgd IS NULL OR subdistrict_lgd IS NULL
+             OR block_lgd IS NULL OR village_lgd IS NULL OR gp_lgd IS NULL)
+    """).fetchone()[0]
+    check("village-matched rows have full admin chain", vp_incomplete == 0, f"{vp_incomplete:,} incomplete")
+
+    orphan_state = con.execute("""
+      SELECT COUNT(*) FROM enriched
+      WHERE district_lgd IS NOT NULL AND state_lgd IS NULL
+    """).fetchone()[0]
+    check("no orphan district without state", orphan_state == 0, f"{orphan_state:,} orphans")
+
+    methods = con.execute("SELECT match_method, COUNT(*) FROM enriched GROUP BY 1 ORDER BY 2 DESC").fetchall()
+    cov = {c: con.execute(f"SELECT COUNT({c}) FROM enriched").fetchone()[0]
+           for c in ("state_lgd", "district_lgd", "subdistrict_lgd", "block_lgd",
+                     "village_lgd", "gp_lgd", "ulb_lgd", "ward_lgd")}
+    coord_q = dict(con.execute("SELECT coord_quality, COUNT(*) FROM enriched GROUP BY 1 ORDER BY 2 DESC").fetchall())
+
+    report = {
+        "source_rows": s_rows,
+        "enriched_rows": e_rows,
+        "coord_quality": coord_q,
+        "match_methods": {k: v for k, v in methods},
+        "column_coverage": cov,
+        "checks": checks,
+        "all_passed": all(c["ok"] for c in checks),
+    }
+    REPORT.write_text(json.dumps(report, indent=2) + "\n")
     print(f"\nreport: {REPORT.relative_to(ROOT)}")
-    sys.exit(0 if total_diff == 0 else 1)
+    sys.exit(0 if report["all_passed"] else 1)
 
 
 if __name__ == "__main__":

@@ -1,168 +1,62 @@
 {
-  "total_candidates": 156925,
-  "total_parsed": 156925,
-  "total_missed": 0,
-  "states": [
+  "source_rows": 165627,
+  "enriched_rows": 165627,
+  "coord_quality": {
+    "ok": 150983,
+    "missing": 12015,
+    "out_of_india": 1838,
+    "swapped": 791
+  },
+  "match_methods": {
+    "village_pip": 119123,
+    "village+ward_pip": 23703,
+    "name_district": 14002,
+    "district_pip": 6464,
+    "name_state": 1499,
+    "ward_pip": 723,
+    "unmatched": 113
+  },
+  "column_coverage": {
+    "state_lgd": 165514,
+    "district_lgd": 164015,
+    "subdistrict_lgd": 142826,
+    "block_lgd": 142826,
+    "village_lgd": 142826,
+    "gp_lgd": 142826,
+    "ulb_lgd": 24447,
+    "ward_lgd": 24394
+  },
+  "checks": [
     {
-      "state": "Maharashtra",
-      "slug": "maharashtra",
-      "candidates": 13013,
-      "parsed": 13013,
-      "missed": 0
+      "name": "row count preserved",
+      "ok": true,
+      "detail": "source=165,627  enriched=165,627"
     },
     {
-      "state": "Delhi",
-      "slug": "delhi",
-      "candidates": 562,
-      "parsed": 562,
-      "missed": 0
+      "name": "no row missing officename/pincode",
+      "ok": true,
+      "detail": "0 offending rows"
     },
     {
-      "state": "Madhya Pradesh",
-      "slug": "madhya_pradesh",
-      "candidates": 8282,
-      "parsed": 8282,
-      "missed": 0
+      "name": "match_method populated",
+      "ok": true,
+      "detail": "0 without method"
     },
     {
-      "state": "Kerala",
-      "slug": "kerala",
-      "candidates": 5073,
-      "parsed": 5073,
-      "missed": 0
+      "name": "coord_quality=ok rows got state_lgd (<=10 tolerated)",
+      "ok": true,
+      "detail": "2 with ok coords but no state_lgd"
     },
     {
-      "state": "Karnataka",
-      "slug": "karnataka",
-      "candidates": 9668,
-      "parsed": 9668,
-      "missed": 0
+      "name": "village-matched rows have full admin chain",
+      "ok": true,
+      "detail": "0 incomplete"
     },
     {
-      "state": "Himachal Pradesh",
-      "slug": "himachal_pradesh",
-      "candidates": 2796,
-      "parsed": 2796,
-      "missed": 0
-    },
-    {
-      "state": "Haryana",
-      "slug": "haryana",
-      "candidates": 2701,
-      "parsed": 2701,
-      "missed": 0
-    },
-    {
-      "state": "Gujarat",
-      "slug": "gujarat",
-      "candidates": 8907,
-      "parsed": 8907,
-      "missed": 0
-    },
-    {
-      "state": "Chattisgarh",
-      "slug": "chattisgarh",
-      "candidates": 4082,
-      "parsed": 4082,
-      "missed": 0
-    },
-    {
-      "state": "Bihar",
-      "slug": "bihar",
-      "candidates": 9114,
-      "parsed": 9114,
-      "missed": 0
-    },
-    {
-      "state": "Andhra Pradesh",
-      "slug": "andhra_pradesh",
-      "candidates": 10581,
-      "parsed": 10581,
-      "missed": 0
-    },
-    {
-      "state": "West Bengal",
-      "slug": "west_bengal",
-      "candidates": 9088,
-      "parsed": 9088,
-      "missed": 0
-    },
-    {
-      "state": "Uttarakhand",
-      "slug": "uttarakhand",
-      "candidates": 2723,
-      "parsed": 2723,
-      "missed": 0
-    },
-    {
-      "state": "Punjab",
-      "slug": "punjab",
-      "candidates": 3881,
-      "parsed": 3881,
-      "missed": 0
-    },
-    {
-      "state": "Jharkhand",
-      "slug": "jharkhand",
-      "candidates": 3756,
-      "parsed": 3756,
-      "missed": 0
-    },
-    {
-      "state": "Uttar Pradesh",
-      "slug": "uttar_pradesh",
-      "candidates": 17692,
-      "parsed": 17692,
-      "missed": 0
-    },
-    {
-      "state": "Telangana",
-      "slug": "telangana",
-      "candidates": 5813,
-      "parsed": 5813,
-      "missed": 0
-    },
-    {
-      "state": "Tamilnadu",
-      "slug": "tamilnadu",
-      "candidates": 11880,
-      "parsed": 11880,
-      "missed": 0
-    },
-    {
-      "state": "Rajasthan",
-      "slug": "rajasthan",
-      "candidates": 10312,
-      "parsed": 10312,
-      "missed": 0
-    },
-    {
-      "state": "Jammu Kashmir",
-      "slug": "jammu_kashmir",
-      "candidates": 1702,
-      "parsed": 1702,
-      "missed": 0
-    },
-    {
-      "state": "Assam",
-      "slug": "assam",
-      "candidates": 4010,
-      "parsed": 4010,
-      "missed": 0
-    },
-    {
-      "state": "Odisha",
-      "slug": "odisha",
-      "candidates": 8264,
-      "parsed": 8264,
-      "missed": 0
-    },
-    {
-      "state": "North Eastern",
-      "slug": "north_eastern",
-      "candidates": 3025,
-      "parsed": 3025,
-      "missed": 0
+      "name": "no orphan district without state",
+      "ok": true,
+      "detail": "0 orphans"
     }
-  ]
+  ],
+  "all_passed": true
 }
