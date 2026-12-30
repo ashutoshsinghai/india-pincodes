@@ -8,22 +8,22 @@
     "swapped": 791
   },
   "match_methods": {
-    "village_pip": 119123,
-    "village+ward_pip": 23703,
+    "village_pip": 112908,
+    "village+ward_pip": 20737,
     "name_district": 14002,
-    "district_pip": 6464,
+    "district_pip": 12679,
+    "ward_pip": 3689,
     "name_state": 1499,
-    "ward_pip": 723,
     "unmatched": 113
   },
   "column_coverage": {
     "state_lgd": 165514,
     "district_lgd": 164015,
-    "subdistrict_lgd": 142826,
-    "block_lgd": 142826,
-    "village_lgd": 142826,
-    "gp_lgd": 142826,
-    "ulb_lgd": 24447,
+    "subdistrict_lgd": 133645,
+    "block_lgd": 133645,
+    "village_lgd": 133645,
+    "gp_lgd": 133645,
+    "ulb_lgd": 24446,
     "ward_lgd": 24394
   },
   "checks": [

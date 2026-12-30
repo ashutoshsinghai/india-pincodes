@@ -105,10 +105,11 @@ def main():
       LEFT JOIN read_parquet('{VIL}') v
         ON p.lon BETWEEN v.xmin AND v.xmax AND p.lat BETWEEN v.ymin AND v.ymax
         AND ST_Intersects(v.geometry, p.pt)
+        AND v.vil_lgd != 0 AND TRIM(v.vilname11) != ''
       GROUP BY p.rid
     """)
     m = con.execute("SELECT COUNT(village_lgd), COUNT(*) FROM v_match").fetchone()
-    print(f"[{time.time()-t0:4.1f}s] village PIP:    matched {m[0]:,}/{m[1]:,}  ({100*m[0]/m[1]:.1f}%)")
+    print(f"[{time.time()-t0:4.1f}s] village PIP:    matched {m[0]:,}/{m[1]:,}  ({100*m[0]/m[1]:.1f}%)  (ghost polygons filtered)")
 
     t0 = time.time()
     con.execute(f"""

@@ -1,11 +1,99 @@
 circlename,regionname,divisionname,officename,pincode,officetype,delivery,district_source,statename_source,latitude_raw,longitude_raw,latitude,longitude,coord_quality,state_lgd,district_lgd,subdistrict_lgd,subdistrict_name,block_lgd,block_name,village_lgd,village_name,gp_lgd,gp_name,ulb_lgd,ulb_name,ward_lgd,ward_name,match_method
-Madhya Pradesh Circle,Indore Region,Indore Moffusil Division,Daulatpur B.O,455118,BO,Delivery,DEWAS,MADHYA PRADESH,31.774749,75.998545,31.774749,75.998545,ok,2,29,,,,,,,,,800113,Daulatpur (Np),7,Bhatha Area,ward_pip
-Punjab Circle,DivReportingCircle,Ludhiana Moffusil Division,Nurpur BO,141107,BO,Delivery,LUDHIANA,PUNJAB,32.300134,75.885346,32.300134,75.885346,ok,2,24,,,,,,,,,800092,Nurpur,6,Kakrola Mandi Attar Singh,ward_pip
-Rajasthan Circle,Jodhpur Region,Sirohi Division,Deoki B.O,307029,BO,Delivery,JALORE,RAJASTHAN,32.459735,76.483781,32.459735,76.483781,ok,2,16,,,,,,,,,,,,,district_pip
-Rajasthan Circle,DivReportingCircle,Alwar Division,Khudiana B.O,321607,BO,Delivery,ALWAR,RAJASTHAN,31.709871,76.36203,31.709871,76.36203,ok,2,17,,,,,,,,,,,,,district_pip
-Uttar Pradesh Circle,Prayagraj Regional Office,Sultanpur Division,Agahar BO,227405,BO,Delivery,Amethi,UTTAR PRADESH,32.564091,76.18417,32.564091,76.18417,ok,2,16,,,,,,,,,,,,,district_pip
-Uttar Pradesh Circle,Agra Region,Aligarh Division,Punner BO,204102,BO,Delivery,HATHRAS,UTTAR PRADESH,32.0496601,76.5192936,32.0496601,76.5192936,ok,2,18,,,,,,,,,,,,,district_pip
-Uttar Pradesh Circle,Agra Region,Aligarh Division,Lohgarh BO,202281,BO,Delivery,ALIGARH,UTTAR PRADESH,30.4476434,77.4214278,30.4476434,77.4214278,ok,2,24,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Dehra Gopipur Division,Dehra HO,177101,HO,Delivery,KANGRA,HIMACHAL PRADESH,31.881526,76.212714,31.881526,76.212714,ok,2,24,,,,,,,,,800097,Dehra,7,Kanju Peer Mandir,ward_pip
+Himachal Pradesh Circle,DivReportingCircle,Dehra Gopipur Division,Kangra HO,176001,HO,Delivery,KANGRA,HIMACHAL PRADESH,32.104911,76.274157,32.104911,76.274157,ok,2,24,,,,,,,,,800095,Kangra,9,Tehsil,ward_pip
+Himachal Pradesh Circle,DivReportingCircle,Hamirpur Division,Barsar HO,174305,HO,Delivery,HAMIRPUR,HIMACHAL PRADESH,31.523361,76.450071,31.523361,76.450071,ok,2,17,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Shimla Division,Shimla GPO,171001,HO,Delivery,SHIMLA,HIMACHAL PRADESH,31.10549,77.170373,31.10549,77.170373,ok,2,33,,,,,,,,,800137,Shimla (M. Cop),2,Rauldhubhatta,ward_pip
+Himachal Pradesh Circle,DivReportingCircle,Chamba Division,Banikhet SO,176303,PO,Delivery,CHAMBA,HIMACHAL PRADESH,32.55018,75.94628,32.55018,75.94628,ok,2,16,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Chamba Division,Bharmour SO,176315,PO,Delivery,CHAMBA,HIMACHAL PRADESH,32.442,76.53909,32.442,76.53909,ok,2,16,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Chamba Division,Chowari SO,176302,PO,Delivery,CHAMBA,HIMACHAL PRADESH,32.43096,76.01307,32.43096,76.01307,ok,2,23,,,,,,,,,800090,Chowari,1,Kuthed,ward_pip
+Himachal Pradesh Circle,DivReportingCircle,Chamba Division,Hardaspura SO,176318,PO,Delivery,CHAMBA,HIMACHAL PRADESH,32.5435,76.13634,32.5435,76.13634,ok,2,23,,,,,,,,,800091,Chamba,11,Haradaspur,ward_pip
+Himachal Pradesh Circle,DivReportingCircle,Chamba Division,Killar Pangi SO,176323,PO,Delivery,CHAMBA,HIMACHAL PRADESH,33.08407,76.40713,33.08407,76.40713,ok,2,16,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Chamba Division,Rangmehal SO,176310,PO,Non Delivery,CHAMBA,HIMACHAL PRADESH,32.55565,76.12728,32.55565,76.12728,ok,2,23,,,,,,,,,800091,Chamba,7,Surara,ward_pip
+Himachal Pradesh Circle,DivReportingCircle,Chamba Division,Samleu SO,176325,PO,Delivery,CHAMBA,HIMACHAL PRADESH,32.60296,75.91439,32.60296,75.91439,ok,2,16,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Chamba Division,Sahoo SO,176307,PO,Delivery,CHAMBA,HIMACHAL PRADESH,32.5910309,76.2259695,32.5910309,76.2259695,ok,2,16,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Dehra Gopipur Division,Bankhandi SO,177114,PO,Delivery,KANGRA,HIMACHAL PRADESH,31.988109,76.185109,31.988109,76.185109,ok,2,18,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Dehra Gopipur Division,Chanour SO,177113,PO,Delivery,KANGRA,HIMACHAL PRADESH,31.893357,76.119318,31.893357,76.119318,ok,2,18,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Dehra Gopipur Division,Garli SO,177108,PO,Delivery,KANGRA,HIMACHAL PRADESH,31.808971,76.237773,31.808971,76.237773,ok,2,18,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Dehra Gopipur Division,Pragpur SO,177107,PO,Delivery,KANGRA,HIMACHAL PRADESH,31.823236,76.211731,31.823236,76.211731,ok,2,18,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Dehra Gopipur Division,Sansarpur Terrace SO,176501,PO,Delivery,KANGRA,HIMACHAL PRADESH,31.924416,75.927138,31.924416,75.927138,ok,2,18,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Dehra Gopipur Division,Baroh SO,176054,PO,Delivery,KANGRA,HIMACHAL PRADESH,31.996392,76.315871,31.996392,76.315871,ok,2,18,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Dehra Gopipur Division,Bharmar SO,176021,PO,Delivery,KANGRA,HIMACHAL PRADESH,32.168638,75.956472,32.168638,75.956472,ok,2,18,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Dehra Gopipur Division,Nagrota Bagwan SO,176047,PO,Delivery,KANGRA,HIMACHAL PRADESH,32.107683,76.380829,32.107683,76.380829,ok,2,24,,,,,,,,,800096,Nagrota Bagwan,5,Hospital,ward_pip
+Himachal Pradesh Circle,DivReportingCircle,Dehra Gopipur Division,Rait SO,176208,PO,Delivery,KANGRA,HIMACHAL PRADESH,32.18497,76.213921,32.18497,76.213921,ok,2,18,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Dehra Gopipur Division,Tiara SO,176214,PO,Delivery,KANGRA,HIMACHAL PRADESH,32.1364,76.236962,32.1364,76.236962,ok,2,18,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Dharamsala Division,Bhadwar SO,176200,PO,Delivery,KANGRA,HIMACHAL PRADESH,32.29725,75.9561667,32.29725,75.9561667,ok,2,18,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Dharamsala Division,Chachian SO,176059,PO,Delivery,KANGRA,HIMACHAL PRADESH,32.13475,76.4673889,32.13475,76.4673889,ok,2,18,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Dharamsala Division,Harchakian SO,176210,PO,Delivery,KANGRA,HIMACHAL PRADESH,32.1510833,76.1002778,32.1510833,76.1002778,ok,2,18,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Dharamsala Division,Kandrori SO,176402,PO,Delivery,KANGRA,HIMACHAL PRADESH,32.1888211,75.666122,32.1888211,75.666122,ok,2,18,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Dharamsala Division,Ladori SO,176203,PO,Delivery,KANGRA,HIMACHAL PRADESH,32.359244,75.948047,32.359244,75.948047,ok,2,18,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Dharamsala Division,Rey SO,176058,PO,Delivery,KANGRA,HIMACHAL PRADESH,31.9866944,75.8574444,31.9866944,75.8574444,ok,2,18,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Dharamsala Division,Bairhgat SO,176073,PO,Delivery,KANGRA,HIMACHAL PRADESH,31.8930556,76.4880556,31.8930556,76.4880556,ok,2,18,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Dharamsala Division,Bhullanaso SO,176071,PO,Delivery,KANGRA,HIMACHAL PRADESH,31.9669444,76.6446944,31.9669444,76.6446944,ok,2,18,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Dharamsala Division,Chadhiar SO,176088,PO,Delivery,KANGRA,HIMACHAL PRADESH,31.9387222,76.6469722,31.9387222,76.6469722,ok,2,18,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Dharamsala Division,Daroh SO,176092,PO,Delivery,KANGRA,HIMACHAL PRADESH,31.9942,76.47776,31.9942,76.47776,ok,2,18,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Dharamsala Division,Maranda SO,176102,PO,Delivery,KANGRA,HIMACHAL PRADESH,32.082483,76.513283,32.082483,76.513283,ok,2,24,,,,,,,,,800099,Palampur,10,Maranda,ward_pip
+Himachal Pradesh Circle,DivReportingCircle,Dharamsala Division,Molag SO,176089,PO,Delivery,KANGRA,HIMACHAL PRADESH,31.8991667,76.6669444,31.8991667,76.6669444,ok,2,18,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Dharamsala Division,Sanghole SO,176091,PO,Delivery,KANGRA,HIMACHAL PRADESH,31.8880833,76.6326944,31.8880833,76.6326944,ok,2,18,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Hamirpur Division,Bahina SO,174309,PO,Delivery,HAMIRPUR,HIMACHAL PRADESH,31.51479,76.509024,31.51479,76.509024,ok,2,17,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Hamirpur Division,Jaure Amb SO,174312,PO,Delivery,HAMIRPUR,HIMACHAL PRADESH,31.55106,76.440777,31.55106,76.440777,ok,2,17,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Hamirpur Division,Berthin SO,174029,PO,Delivery,BILASPUR,HIMACHAL PRADESH,31.417535,76.638855,31.417535,76.638855,ok,2,15,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Hamirpur Division,Dadhol SO,174023,PO,Delivery,BILASPUR,HIMACHAL PRADESH,31.4913,76.66725,31.4913,76.66725,ok,2,15,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Hamirpur Division,Ghumarwin SO,174021,PO,Delivery,BILASPUR,HIMACHAL PRADESH,31.4444,76.704,31.4444,76.704,ok,2,30,,,,,,,,,800118,Ghumarwin,1,Baddu,ward_pip
+Himachal Pradesh Circle,DivReportingCircle,Hamirpur Division,Hatwar SO,174028,PO,Delivery,BILASPUR,HIMACHAL PRADESH,31.5768,76.6942,31.5768,76.6942,ok,2,15,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Hamirpur Division,Jejwin SO,174017,PO,Delivery,BILASPUR,HIMACHAL PRADESH,31.3128056,76.6443,31.3128056,76.6443,ok,2,15,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Hamirpur Division,Lehri Sarail SO,174027,PO,Delivery,BILASPUR,HIMACHAL PRADESH,31.538566,76.66708,31.538566,76.66708,ok,2,15,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Hamirpur Division,Naina Devi SO,174310,PO,Delivery,BILASPUR,HIMACHAL PRADESH,31.3047,76.5368,31.3047,76.5368,ok,2,30,,,,,,,,,800120,800120,4,Durga,ward_pip
+Himachal Pradesh Circle,DivReportingCircle,Hamirpur Division,Panjgain SO,174012,PO,Delivery,BILASPUR,HIMACHAL PRADESH,31.39,76.8322,31.39,76.8322,ok,2,15,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Hamirpur Division,Tallai SO,174030,PO,Delivery,BILASPUR,HIMACHAL PRADESH,31.452306,76.517932,31.452306,76.517932,ok,2,30,,,,,,,,,800119,Talai,4,Talai Bazar,ward_pip
+Himachal Pradesh Circle,DivReportingCircle,Hamirpur Division,Chabutra SO,177007,PO,Delivery,HAMIRPUR,HIMACHAL PRADESH,31.7698,76.4884,31.7698,76.4884,ok,2,17,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Hamirpur Division,Govt Degree College Hamirpur SO,177005,PO,Delivery,HAMIRPUR,HIMACHAL PRADESH,31.7,76.5207,31.7,76.5207,ok,2,28,,,,,,,,,800111,Hamirpur,2,Ward 2 (Krishna Nagar),ward_pip
+Himachal Pradesh Circle,DivReportingCircle,Hamirpur Division,Jalari SO,177042,PO,Delivery,HAMIRPUR,HIMACHAL PRADESH,31.758471,76.368575,31.758471,76.368575,ok,2,17,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Hamirpur Division,Jangal Beri SO,176109,PO,Delivery,HAMIRPUR,HIMACHAL PRADESH,31.875664,76.569683,31.875664,76.569683,ok,2,17,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Hamirpur Division,Kangoo SO,177040,PO,Delivery,HAMIRPUR,HIMACHAL PRADESH,31.69183,76.416655,31.69183,76.416655,ok,2,17,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Hamirpur Division,Rail SO,177045,PO,Delivery,HAMIRPUR,HIMACHAL PRADESH,31.7425,76.4165,31.7425,76.4165,ok,2,17,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Mandi Division,Udaipur SO HP Circle,175142,PO,Delivery,LAHUL AND SPITI,HIMACHAL PRADESH,32.7263056,76.6622778,32.7263056,76.6622778,ok,2,21,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Mandi Division,Babeli SO,175138,PO,Delivery,KULLU,HIMACHAL PRADESH,32.002402,77.128304,32.002402,77.128304,ok,2,20,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Mandi Division,Balichowki SO,175106,PO,Delivery,MANDI,HIMACHAL PRADESH,31.6883611,77.2812222,31.6883611,77.2812222,ok,2,22,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Mandi Division,Kataula SO,175005,PO,Delivery,MANDI,HIMACHAL PRADESH,31.7973611,77.0181111,31.7973611,77.0181111,ok,2,22,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Mandi Division,Marhi SO,175050,PO,Delivery,MANDI,HIMACHAL PRADESH,31.8225833,76.7037222,31.8225833,76.7037222,ok,2,22,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Mandi Division,Padhar SO,175012,PO,Delivery,MANDI,HIMACHAL PRADESH,31.8763056,76.9191111,31.8763056,76.9191111,ok,2,22,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Mandi Division,Sandhole SO,176090,PO,Delivery,MANDI,HIMACHAL PRADESH,31.8561111,76.6524167,31.8561111,76.6524167,ok,2,22,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Mandi Division,Shanan Power House SO,175015,PO,Non Delivery,MANDI,HIMACHAL PRADESH,31.9909722,76.8054444,31.9909722,76.8054444,ok,2,27,,,,,,,,,800104,Joginder Nagar,7,Shanan,ward_pip
+Himachal Pradesh Circle,DivReportingCircle,Mandi Division,Jachh SO,175039,PO,Delivery,MANDI,HIMACHAL PRADESH,31.5183333,77.0752778,31.5183333,77.0752778,ok,2,22,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Mandi Division,Purana Nagar SO,175019,PO,Non Delivery,MANDI,HIMACHAL PRADESH,31.5356111,76.8986389,31.5356111,76.8986389,ok,2,27,,,,,,,,,800106,Sundernagar,11,Purana Bazar,ward_pip
+Himachal Pradesh Circle,DivReportingCircle,Rampur Bushahr Division,Baragaon SO Shimla,172027,PO,Delivery,SHIMLA,HIMACHAL PRADESH,31.344097,77.374162,31.344097,77.374162,ok,2,23,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Rampur Bushahr Division,Bonda SO,172034,PO,Delivery,SHIMLA,HIMACHAL PRADESH,31.525967,77.794176,31.525967,77.794176,ok,2,23,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Rampur Bushahr Division,Nankhari SO,172021,PO,Delivery,SHIMLA,HIMACHAL PRADESH,31.491271,77.657108,31.491271,77.657108,ok,2,20,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Rampur Bushahr Division,Bhaba Nagar SO,172115,PO,Delivery,KINNAUR,HIMACHAL PRADESH,31.566035,77.934873,31.566035,77.934873,ok,2,19,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Rampur Bushahr Division,Kaza SO,172114,PO,Delivery,LAHUL AND SPITI,HIMACHAL PRADESH,32.225949,78.072146,32.225949,78.072146,ok,2,21,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Shimla Division,Balag SO,171226,PO,Delivery,SHIMLA,HIMACHAL PRADESH,31.02975,77.3733889,31.02975,77.3733889,ok,2,23,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Shimla Division,Basanatpur SO,171018,PO,Delivery,SHIMLA,HIMACHAL PRADESH,31.2103611,77.1690556,31.2103611,77.1690556,ok,2,23,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Shimla Division,Chirgaon SO Shimla,171208,PO,Delivery,SHIMLA,HIMACHAL PRADESH,31.2373,77.8739,31.2373,77.8739,ok,2,23,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Shimla Division,Combermere SO,171001,PO,Non Delivery,SHIMLA,HIMACHAL PRADESH,31.1019444,77.1775556,31.1019444,77.1775556,ok,2,33,,,,,,,,,800137,Shimla (M. Cop),14,Ram Bazaar Ganj,ward_pip
+Himachal Pradesh Circle,DivReportingCircle,Shimla Division,Fagu SO Shimla,171209,PO,Delivery,SHIMLA,HIMACHAL PRADESH,31.40487,77.601913,31.40487,77.601913,ok,2,20,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Shimla Division,IGMC SO,171001,PO,Non Delivery,SHIMLA,HIMACHAL PRADESH,31.1055833,77.1828611,31.1055833,77.1828611,ok,2,33,,,,,,,,,800137,Shimla (M. Cop),17,Benmore,ward_pip
+Himachal Pradesh Circle,DivReportingCircle,Shimla Division,Jubbal SO,171205,PO,Delivery,SHIMLA,HIMACHAL PRADESH,31.1087222,77.6628056,31.1087222,77.6628056,ok,2,33,,,,,,,,,800140,Jubbal,5,Forest Colony Ward,ward_pip
+Himachal Pradesh Circle,DivReportingCircle,Shimla Division,Jutogh SO,171008,PO,Delivery,SHIMLA,HIMACHAL PRADESH,31.101,77.1301,31.101,77.1301,ok,2,33,,,,,,,,,800137,Shimla (M. Cop),7,Majath,ward_pip
+Himachal Pradesh Circle,DivReportingCircle,Shimla Division,Khalini SO,171002,PO,Non Delivery,SHIMLA,HIMACHAL PRADESH,31.0891389,77.1694167,31.0891389,77.1694167,ok,2,33,,,,,,,,,800137,Shimla (M. Cop),33,Khalini,ward_pip
+Himachal Pradesh Circle,DivReportingCircle,Shimla Division,Mandhole SO,171215,PO,Delivery,SHIMLA,HIMACHAL PRADESH,31.1088795,77.6664896,31.1088795,77.6664896,ok,2,33,,,,,,,,,800140,Jubbal,7,Harizen Basti Ward,ward_pip
+Himachal Pradesh Circle,DivReportingCircle,Shimla Division,New Shimla SO,171009,PO,Non Delivery,SHIMLA,HIMACHAL PRADESH,31.0769,77.1856,31.0769,77.1856,ok,2,33,,,,,,,,,800137,Shimla (M. Cop),24,Sangti,ward_pip
+Himachal Pradesh Circle,DivReportingCircle,Shimla Division,Shoghi SO,171219,PO,Delivery,SHIMLA,HIMACHAL PRADESH,31.0415556,77.1260833,31.0415556,77.1260833,ok,2,23,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Shimla Division,Theog SO,171201,PO,Delivery,SHIMLA,HIMACHAL PRADESH,31.1183,77.3597,31.1183,77.3597,ok,2,33,,,,,,,,,800138,Theog,2,Prem Ghat,ward_pip
+Himachal Pradesh Circle,DivReportingCircle,Shimla Division,Tikkar SO,171203,PO,Delivery,SHIMLA,HIMACHAL PRADESH,31.1903333,77.6262778,31.1903333,77.6262778,ok,2,23,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Solan Division,Sangrah SO,173023,PO,Delivery,SIRMAUR,HIMACHAL PRADESH,30.694263,77.426674,30.694263,77.426674,ok,2,24,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Solan Division,Chambaghat SO,173213,PO,Delivery,SOLAN,HIMACHAL PRADESH,30.9226599,77.0969155,30.9226599,77.0969155,ok,2,31,,,,,,,,,800128,Solan,3,Ward 3,ward_pip
+Himachal Pradesh Circle,DivReportingCircle,Solan Division,Darla SO,171102,PO,Delivery,SOLAN,HIMACHAL PRADESH,31.232545,76.934417,31.232545,76.934417,ok,2,25,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Solan Division,Kandaghat SO,173215,PO,Delivery,SOLAN,HIMACHAL PRADESH,30.9669979,77.1078036,30.9669979,77.1078036,ok,2,31,,,,,,,,,900807,Kandaghat,3,Padav,ward_pip
+Himachal Pradesh Circle,DivReportingCircle,Solan Division,Kumarhatti SO,173229,PO,Delivery,SOLAN,HIMACHAL PRADESH,30.890251,77.058128,30.890251,77.058128,ok,2,25,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Solan Division,Mamlig SO,173222,PO,Delivery,SOLAN,HIMACHAL PRADESH,31.0546944,77.0245833,31.0546944,77.0245833,ok,2,25,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Solan Division,Nalagarh SO,174101,PO,Delivery,SOLAN,HIMACHAL PRADESH,31.041484,76.716788,31.041484,76.716788,ok,2,31,,,,,,,,,800123,Nalagarh,2,Faatak Ballan,ward_pip
+Himachal Pradesh Circle,DivReportingCircle,Solan Division,Sector2 Parwanoo SO,173220,PO,Non Delivery,SOLAN,HIMACHAL PRADESH,30.8372,76.9614,30.8372,76.9614,ok,2,25,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Solan Division,Waknaghat SO,173234,PO,Delivery,SOLAN,HIMACHAL PRADESH,31.008846,77.090155,31.008846,77.090155,ok,2,25,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Una Division,Chowki Maniar SO,174314,PO,Delivery,UNA,HIMACHAL PRADESH,31.6074167,76.2011111,31.6074167,76.2011111,ok,2,26,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Una Division,Mehatpur SO Una,174315,PO,Delivery,UNA,HIMACHAL PRADESH,31.7785278,76.9975,31.7785278,76.9975,ok,2,22,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Una Division,Pubowal SO,174503,PO,Delivery,UNA,HIMACHAL PRADESH,31.3846667,76.19675,31.3846667,76.19675,ok,2,26,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Una Division,Sohari SO,177039,PO,Delivery,UNA,HIMACHAL PRADESH,31.5446667,76.527,31.5446667,76.527,ok,2,17,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Una Division,Thanakalan SO,174321,PO,Delivery,UNA,HIMACHAL PRADESH,31.5826944,76.3338333,31.5826944,76.3338333,ok,2,26,,,,,,,,,,,,,district_pip
 Himachal Pradesh Circle,DivReportingCircle,Mandi Division,Sadhyani BO,175008,BO,Delivery,MANDI,HIMACHAL PRADESH,31.59,76.84,31.59,76.84,ok,2,22,,,,,,,,,,,,,district_pip
 Himachal Pradesh Circle,DivReportingCircle,Mandi Division,Deori BO,175124,BO,Delivery,MANDI,HIMACHAL PRADESH,31.66,77.05,31.66,77.05,ok,2,22,,,,,,,,,,,,,district_pip
 Himachal Pradesh Circle,DivReportingCircle,Mandi Division,Basantpur BO,175042,BO,Delivery,MANDI,HIMACHAL PRADESH,31.69,76.7,31.69,76.7,ok,2,22,,,,,,,,,,,,,district_pip
@@ -232,9 +320,6 @@ Himachal Pradesh Circle,DivReportingCircle,Una Division,Mandli BO,174321,BO,Deli
 Himachal Pradesh Circle,DivReportingCircle,Una Division,Paroian BO,174321,BO,Delivery,UNA,HIMACHAL PRADESH,31.429436,76.437884,31.429436,76.437884,ok,2,26,,,,,,,,,,,,,district_pip
 Himachal Pradesh Circle,DivReportingCircle,Una Division,Takarala BO,177211,BO,Delivery,UNA,HIMACHAL PRADESH,31.6130457,76.1925284,31.6130457,76.1925284,ok,2,26,,,,,,,,,,,,,district_pip
 Jammu Kashmir Circle,JAMMU RN,Jammu Division,Saidpur BO,184151,BO,Delivery,KATHUA,JAMMU AND KASHMIR,32.782954,75.898267,32.782954,75.898267,ok,2,16,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Dehra Gopipur Division,Dehra HO,177101,HO,Delivery,KANGRA,HIMACHAL PRADESH,31.881526,76.212714,31.881526,76.212714,ok,2,24,,,,,,,,,800097,Dehra,7,Kanju Peer Mandir,ward_pip
-Himachal Pradesh Circle,DivReportingCircle,Dehra Gopipur Division,Kangra HO,176001,HO,Delivery,KANGRA,HIMACHAL PRADESH,32.104911,76.274157,32.104911,76.274157,ok,2,24,,,,,,,,,800095,Kangra,9,Tehsil,ward_pip
-Himachal Pradesh Circle,DivReportingCircle,Hamirpur Division,Barsar HO,174305,HO,Delivery,HAMIRPUR,HIMACHAL PRADESH,31.523361,76.450071,31.523361,76.450071,ok,2,17,,,,,,,,,,,,,district_pip
 Haryana Circle,DivReportingCircle,Ambala Division,Damaloan B.O,134102,BO,Delivery,PANCHKULA,HARYANA,30.81235,77.00608,30.81235,77.00608,ok,2,25,,,,,,,,,,,,,district_pip
 Haryana Circle,DivReportingCircle,Ambala Division,Kalesar B.O,135106,BO,Delivery,YAMUNANAGAR,HARYANA,30.4473315,77.4472425,30.4473315,77.4472425,ok,2,24,,,,,,,,,,,,,district_pip
 Himachal Pradesh Circle,DivReportingCircle,Chamba Division,Balera BO,176301,BO,Delivery,CHAMBA,HIMACHAL PRADESH,32.49387,75.94197,32.49387,75.94197,ok,2,16,,,,,,,,,,,,,district_pip
@@ -504,99 +589,6 @@ Himachal Pradesh Circle,DivReportingCircle,Mandi Division,Saletar BO,175003,BO,D
 Himachal Pradesh Circle,DivReportingCircle,Mandi Division,Balhkwar BO,175016,BO,Delivery,MANDI,HIMACHAL PRADESH,31.934421,76.7052447,31.934421,76.7052447,ok,2,22,,,,,,,,,,,,,district_pip
 Himachal Pradesh Circle,DivReportingCircle,Mandi Division,Binga BO,175050,BO,Delivery,MANDI,HIMACHAL PRADESH,31.6989558,76.7324084,31.6989558,76.7324084,ok,2,27,,,,,,,,,800105,Sarkaghat,2,Ram Nagar,ward_pip
 Himachal Pradesh Circle,DivReportingCircle,Mandi Division,Balt BO,175008,BO,Delivery,MANDI,HIMACHAL PRADESH,31.588566,76.875608,31.588566,76.875608,ok,2,22,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Shimla Division,Shimla GPO,171001,HO,Delivery,SHIMLA,HIMACHAL PRADESH,31.10549,77.170373,31.10549,77.170373,ok,2,33,,,,,,,,,800137,Shimla (M. Cop),2,Rauldhubhatta,ward_pip
-Himachal Pradesh Circle,DivReportingCircle,Chamba Division,Banikhet SO,176303,PO,Delivery,CHAMBA,HIMACHAL PRADESH,32.55018,75.94628,32.55018,75.94628,ok,2,16,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Chamba Division,Bharmour SO,176315,PO,Delivery,CHAMBA,HIMACHAL PRADESH,32.442,76.53909,32.442,76.53909,ok,2,16,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Chamba Division,Chowari SO,176302,PO,Delivery,CHAMBA,HIMACHAL PRADESH,32.43096,76.01307,32.43096,76.01307,ok,2,23,,,,,,,,,800090,Chowari,1,Kuthed,ward_pip
-Himachal Pradesh Circle,DivReportingCircle,Chamba Division,Hardaspura SO,176318,PO,Delivery,CHAMBA,HIMACHAL PRADESH,32.5435,76.13634,32.5435,76.13634,ok,2,23,,,,,,,,,800091,Chamba,11,Haradaspur,ward_pip
-Himachal Pradesh Circle,DivReportingCircle,Chamba Division,Killar Pangi SO,176323,PO,Delivery,CHAMBA,HIMACHAL PRADESH,33.08407,76.40713,33.08407,76.40713,ok,2,16,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Chamba Division,Rangmehal SO,176310,PO,Non Delivery,CHAMBA,HIMACHAL PRADESH,32.55565,76.12728,32.55565,76.12728,ok,2,23,,,,,,,,,800091,Chamba,7,Surara,ward_pip
-Himachal Pradesh Circle,DivReportingCircle,Chamba Division,Samleu SO,176325,PO,Delivery,CHAMBA,HIMACHAL PRADESH,32.60296,75.91439,32.60296,75.91439,ok,2,16,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Chamba Division,Sahoo SO,176307,PO,Delivery,CHAMBA,HIMACHAL PRADESH,32.5910309,76.2259695,32.5910309,76.2259695,ok,2,16,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Dehra Gopipur Division,Bankhandi SO,177114,PO,Delivery,KANGRA,HIMACHAL PRADESH,31.988109,76.185109,31.988109,76.185109,ok,2,18,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Dehra Gopipur Division,Chanour SO,177113,PO,Delivery,KANGRA,HIMACHAL PRADESH,31.893357,76.119318,31.893357,76.119318,ok,2,18,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Dehra Gopipur Division,Garli SO,177108,PO,Delivery,KANGRA,HIMACHAL PRADESH,31.808971,76.237773,31.808971,76.237773,ok,2,18,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Dehra Gopipur Division,Pragpur SO,177107,PO,Delivery,KANGRA,HIMACHAL PRADESH,31.823236,76.211731,31.823236,76.211731,ok,2,18,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Dehra Gopipur Division,Sansarpur Terrace SO,176501,PO,Delivery,KANGRA,HIMACHAL PRADESH,31.924416,75.927138,31.924416,75.927138,ok,2,18,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Dehra Gopipur Division,Baroh SO,176054,PO,Delivery,KANGRA,HIMACHAL PRADESH,31.996392,76.315871,31.996392,76.315871,ok,2,18,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Dehra Gopipur Division,Bharmar SO,176021,PO,Delivery,KANGRA,HIMACHAL PRADESH,32.168638,75.956472,32.168638,75.956472,ok,2,18,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Dehra Gopipur Division,Nagrota Bagwan SO,176047,PO,Delivery,KANGRA,HIMACHAL PRADESH,32.107683,76.380829,32.107683,76.380829,ok,2,24,,,,,,,,,800096,Nagrota Bagwan,5,Hospital,ward_pip
-Himachal Pradesh Circle,DivReportingCircle,Dehra Gopipur Division,Rait SO,176208,PO,Delivery,KANGRA,HIMACHAL PRADESH,32.18497,76.213921,32.18497,76.213921,ok,2,18,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Dehra Gopipur Division,Tiara SO,176214,PO,Delivery,KANGRA,HIMACHAL PRADESH,32.1364,76.236962,32.1364,76.236962,ok,2,18,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Dharamsala Division,Bhadwar SO,176200,PO,Delivery,KANGRA,HIMACHAL PRADESH,32.29725,75.9561667,32.29725,75.9561667,ok,2,18,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Dharamsala Division,Chachian SO,176059,PO,Delivery,KANGRA,HIMACHAL PRADESH,32.13475,76.4673889,32.13475,76.4673889,ok,2,18,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Dharamsala Division,Harchakian SO,176210,PO,Delivery,KANGRA,HIMACHAL PRADESH,32.1510833,76.1002778,32.1510833,76.1002778,ok,2,18,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Dharamsala Division,Kandrori SO,176402,PO,Delivery,KANGRA,HIMACHAL PRADESH,32.1888211,75.666122,32.1888211,75.666122,ok,2,18,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Dharamsala Division,Ladori SO,176203,PO,Delivery,KANGRA,HIMACHAL PRADESH,32.359244,75.948047,32.359244,75.948047,ok,2,18,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Dharamsala Division,Rey SO,176058,PO,Delivery,KANGRA,HIMACHAL PRADESH,31.9866944,75.8574444,31.9866944,75.8574444,ok,2,18,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Dharamsala Division,Bairhgat SO,176073,PO,Delivery,KANGRA,HIMACHAL PRADESH,31.8930556,76.4880556,31.8930556,76.4880556,ok,2,18,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Dharamsala Division,Bhullanaso SO,176071,PO,Delivery,KANGRA,HIMACHAL PRADESH,31.9669444,76.6446944,31.9669444,76.6446944,ok,2,18,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Dharamsala Division,Chadhiar SO,176088,PO,Delivery,KANGRA,HIMACHAL PRADESH,31.9387222,76.6469722,31.9387222,76.6469722,ok,2,18,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Dharamsala Division,Daroh SO,176092,PO,Delivery,KANGRA,HIMACHAL PRADESH,31.9942,76.47776,31.9942,76.47776,ok,2,18,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Dharamsala Division,Maranda SO,176102,PO,Delivery,KANGRA,HIMACHAL PRADESH,32.082483,76.513283,32.082483,76.513283,ok,2,24,,,,,,,,,800099,Palampur,10,Maranda,ward_pip
-Himachal Pradesh Circle,DivReportingCircle,Dharamsala Division,Molag SO,176089,PO,Delivery,KANGRA,HIMACHAL PRADESH,31.8991667,76.6669444,31.8991667,76.6669444,ok,2,18,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Dharamsala Division,Sanghole SO,176091,PO,Delivery,KANGRA,HIMACHAL PRADESH,31.8880833,76.6326944,31.8880833,76.6326944,ok,2,18,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Hamirpur Division,Bahina SO,174309,PO,Delivery,HAMIRPUR,HIMACHAL PRADESH,31.51479,76.509024,31.51479,76.509024,ok,2,17,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Hamirpur Division,Jaure Amb SO,174312,PO,Delivery,HAMIRPUR,HIMACHAL PRADESH,31.55106,76.440777,31.55106,76.440777,ok,2,17,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Hamirpur Division,Berthin SO,174029,PO,Delivery,BILASPUR,HIMACHAL PRADESH,31.417535,76.638855,31.417535,76.638855,ok,2,15,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Hamirpur Division,Dadhol SO,174023,PO,Delivery,BILASPUR,HIMACHAL PRADESH,31.4913,76.66725,31.4913,76.66725,ok,2,15,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Hamirpur Division,Ghumarwin SO,174021,PO,Delivery,BILASPUR,HIMACHAL PRADESH,31.4444,76.704,31.4444,76.704,ok,2,30,,,,,,,,,800118,Ghumarwin,1,Baddu,ward_pip
-Himachal Pradesh Circle,DivReportingCircle,Hamirpur Division,Hatwar SO,174028,PO,Delivery,BILASPUR,HIMACHAL PRADESH,31.5768,76.6942,31.5768,76.6942,ok,2,15,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Hamirpur Division,Jejwin SO,174017,PO,Delivery,BILASPUR,HIMACHAL PRADESH,31.3128056,76.6443,31.3128056,76.6443,ok,2,15,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Hamirpur Division,Lehri Sarail SO,174027,PO,Delivery,BILASPUR,HIMACHAL PRADESH,31.538566,76.66708,31.538566,76.66708,ok,2,15,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Hamirpur Division,Naina Devi SO,174310,PO,Delivery,BILASPUR,HIMACHAL PRADESH,31.3047,76.5368,31.3047,76.5368,ok,2,30,,,,,,,,,800120,800120,4,Durga,ward_pip
-Himachal Pradesh Circle,DivReportingCircle,Hamirpur Division,Panjgain SO,174012,PO,Delivery,BILASPUR,HIMACHAL PRADESH,31.39,76.8322,31.39,76.8322,ok,2,15,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Hamirpur Division,Tallai SO,174030,PO,Delivery,BILASPUR,HIMACHAL PRADESH,31.452306,76.517932,31.452306,76.517932,ok,2,30,,,,,,,,,800119,Talai,4,Talai Bazar,ward_pip
-Himachal Pradesh Circle,DivReportingCircle,Hamirpur Division,Chabutra SO,177007,PO,Delivery,HAMIRPUR,HIMACHAL PRADESH,31.7698,76.4884,31.7698,76.4884,ok,2,17,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Hamirpur Division,Govt Degree College Hamirpur SO,177005,PO,Delivery,HAMIRPUR,HIMACHAL PRADESH,31.7,76.5207,31.7,76.5207,ok,2,28,,,,,,,,,800111,Hamirpur,2,Ward 2 (Krishna Nagar),ward_pip
-Himachal Pradesh Circle,DivReportingCircle,Hamirpur Division,Jalari SO,177042,PO,Delivery,HAMIRPUR,HIMACHAL PRADESH,31.758471,76.368575,31.758471,76.368575,ok,2,17,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Hamirpur Division,Jangal Beri SO,176109,PO,Delivery,HAMIRPUR,HIMACHAL PRADESH,31.875664,76.569683,31.875664,76.569683,ok,2,17,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Hamirpur Division,Kangoo SO,177040,PO,Delivery,HAMIRPUR,HIMACHAL PRADESH,31.69183,76.416655,31.69183,76.416655,ok,2,17,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Hamirpur Division,Rail SO,177045,PO,Delivery,HAMIRPUR,HIMACHAL PRADESH,31.7425,76.4165,31.7425,76.4165,ok,2,17,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Mandi Division,Udaipur SO HP Circle,175142,PO,Delivery,LAHUL AND SPITI,HIMACHAL PRADESH,32.7263056,76.6622778,32.7263056,76.6622778,ok,2,21,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Mandi Division,Babeli SO,175138,PO,Delivery,KULLU,HIMACHAL PRADESH,32.002402,77.128304,32.002402,77.128304,ok,2,20,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Mandi Division,Balichowki SO,175106,PO,Delivery,MANDI,HIMACHAL PRADESH,31.6883611,77.2812222,31.6883611,77.2812222,ok,2,22,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Mandi Division,Kataula SO,175005,PO,Delivery,MANDI,HIMACHAL PRADESH,31.7973611,77.0181111,31.7973611,77.0181111,ok,2,22,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Mandi Division,Marhi SO,175050,PO,Delivery,MANDI,HIMACHAL PRADESH,31.8225833,76.7037222,31.8225833,76.7037222,ok,2,22,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Mandi Division,Padhar SO,175012,PO,Delivery,MANDI,HIMACHAL PRADESH,31.8763056,76.9191111,31.8763056,76.9191111,ok,2,22,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Mandi Division,Sandhole SO,176090,PO,Delivery,MANDI,HIMACHAL PRADESH,31.8561111,76.6524167,31.8561111,76.6524167,ok,2,22,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Mandi Division,Shanan Power House SO,175015,PO,Non Delivery,MANDI,HIMACHAL PRADESH,31.9909722,76.8054444,31.9909722,76.8054444,ok,2,27,,,,,,,,,800104,Joginder Nagar,7,Shanan,ward_pip
-Himachal Pradesh Circle,DivReportingCircle,Mandi Division,Jachh SO,175039,PO,Delivery,MANDI,HIMACHAL PRADESH,31.5183333,77.0752778,31.5183333,77.0752778,ok,2,22,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Mandi Division,Purana Nagar SO,175019,PO,Non Delivery,MANDI,HIMACHAL PRADESH,31.5356111,76.8986389,31.5356111,76.8986389,ok,2,27,,,,,,,,,800106,Sundernagar,11,Purana Bazar,ward_pip
-Himachal Pradesh Circle,DivReportingCircle,Rampur Bushahr Division,Baragaon SO Shimla,172027,PO,Delivery,SHIMLA,HIMACHAL PRADESH,31.344097,77.374162,31.344097,77.374162,ok,2,23,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Rampur Bushahr Division,Bonda SO,172034,PO,Delivery,SHIMLA,HIMACHAL PRADESH,31.525967,77.794176,31.525967,77.794176,ok,2,23,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Rampur Bushahr Division,Nankhari SO,172021,PO,Delivery,SHIMLA,HIMACHAL PRADESH,31.491271,77.657108,31.491271,77.657108,ok,2,20,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Rampur Bushahr Division,Bhaba Nagar SO,172115,PO,Delivery,KINNAUR,HIMACHAL PRADESH,31.566035,77.934873,31.566035,77.934873,ok,2,19,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Rampur Bushahr Division,Kaza SO,172114,PO,Delivery,LAHUL AND SPITI,HIMACHAL PRADESH,32.225949,78.072146,32.225949,78.072146,ok,2,21,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Shimla Division,Balag SO,171226,PO,Delivery,SHIMLA,HIMACHAL PRADESH,31.02975,77.3733889,31.02975,77.3733889,ok,2,23,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Shimla Division,Basanatpur SO,171018,PO,Delivery,SHIMLA,HIMACHAL PRADESH,31.2103611,77.1690556,31.2103611,77.1690556,ok,2,23,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Shimla Division,Chirgaon SO Shimla,171208,PO,Delivery,SHIMLA,HIMACHAL PRADESH,31.2373,77.8739,31.2373,77.8739,ok,2,23,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Shimla Division,Combermere SO,171001,PO,Non Delivery,SHIMLA,HIMACHAL PRADESH,31.1019444,77.1775556,31.1019444,77.1775556,ok,2,33,,,,,,,,,800137,Shimla (M. Cop),14,Ram Bazaar Ganj,ward_pip
-Himachal Pradesh Circle,DivReportingCircle,Shimla Division,Fagu SO Shimla,171209,PO,Delivery,SHIMLA,HIMACHAL PRADESH,31.40487,77.601913,31.40487,77.601913,ok,2,20,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Shimla Division,IGMC SO,171001,PO,Non Delivery,SHIMLA,HIMACHAL PRADESH,31.1055833,77.1828611,31.1055833,77.1828611,ok,2,33,,,,,,,,,800137,Shimla (M. Cop),17,Benmore,ward_pip
-Himachal Pradesh Circle,DivReportingCircle,Shimla Division,Jubbal SO,171205,PO,Delivery,SHIMLA,HIMACHAL PRADESH,31.1087222,77.6628056,31.1087222,77.6628056,ok,2,33,,,,,,,,,800140,Jubbal,5,Forest Colony Ward,ward_pip
-Himachal Pradesh Circle,DivReportingCircle,Shimla Division,Jutogh SO,171008,PO,Delivery,SHIMLA,HIMACHAL PRADESH,31.101,77.1301,31.101,77.1301,ok,2,33,,,,,,,,,800137,Shimla (M. Cop),7,Majath,ward_pip
-Himachal Pradesh Circle,DivReportingCircle,Shimla Division,Khalini SO,171002,PO,Non Delivery,SHIMLA,HIMACHAL PRADESH,31.0891389,77.1694167,31.0891389,77.1694167,ok,2,33,,,,,,,,,800137,Shimla (M. Cop),33,Khalini,ward_pip
-Himachal Pradesh Circle,DivReportingCircle,Shimla Division,Mandhole SO,171215,PO,Delivery,SHIMLA,HIMACHAL PRADESH,31.1088795,77.6664896,31.1088795,77.6664896,ok,2,33,,,,,,,,,800140,Jubbal,7,Harizen Basti Ward,ward_pip
-Himachal Pradesh Circle,DivReportingCircle,Shimla Division,New Shimla SO,171009,PO,Non Delivery,SHIMLA,HIMACHAL PRADESH,31.0769,77.1856,31.0769,77.1856,ok,2,33,,,,,,,,,800137,Shimla (M. Cop),24,Sangti,ward_pip
-Himachal Pradesh Circle,DivReportingCircle,Shimla Division,Shoghi SO,171219,PO,Delivery,SHIMLA,HIMACHAL PRADESH,31.0415556,77.1260833,31.0415556,77.1260833,ok,2,23,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Shimla Division,Theog SO,171201,PO,Delivery,SHIMLA,HIMACHAL PRADESH,31.1183,77.3597,31.1183,77.3597,ok,2,33,,,,,,,,,800138,Theog,2,Prem Ghat,ward_pip
-Himachal Pradesh Circle,DivReportingCircle,Shimla Division,Tikkar SO,171203,PO,Delivery,SHIMLA,HIMACHAL PRADESH,31.1903333,77.6262778,31.1903333,77.6262778,ok,2,23,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Solan Division,Sangrah SO,173023,PO,Delivery,SIRMAUR,HIMACHAL PRADESH,30.694263,77.426674,30.694263,77.426674,ok,2,24,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Solan Division,Chambaghat SO,173213,PO,Delivery,SOLAN,HIMACHAL PRADESH,30.9226599,77.0969155,30.9226599,77.0969155,ok,2,31,,,,,,,,,800128,Solan,3,Ward 3,ward_pip
-Himachal Pradesh Circle,DivReportingCircle,Solan Division,Darla SO,171102,PO,Delivery,SOLAN,HIMACHAL PRADESH,31.232545,76.934417,31.232545,76.934417,ok,2,25,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Solan Division,Kandaghat SO,173215,PO,Delivery,SOLAN,HIMACHAL PRADESH,30.9669979,77.1078036,30.9669979,77.1078036,ok,2,31,,,,,,,,,900807,Kandaghat,3,Padav,ward_pip
-Himachal Pradesh Circle,DivReportingCircle,Solan Division,Kumarhatti SO,173229,PO,Delivery,SOLAN,HIMACHAL PRADESH,30.890251,77.058128,30.890251,77.058128,ok,2,25,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Solan Division,Mamlig SO,173222,PO,Delivery,SOLAN,HIMACHAL PRADESH,31.0546944,77.0245833,31.0546944,77.0245833,ok,2,25,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Solan Division,Nalagarh SO,174101,PO,Delivery,SOLAN,HIMACHAL PRADESH,31.041484,76.716788,31.041484,76.716788,ok,2,31,,,,,,,,,800123,Nalagarh,2,Faatak Ballan,ward_pip
-Himachal Pradesh Circle,DivReportingCircle,Solan Division,Sector2 Parwanoo SO,173220,PO,Non Delivery,SOLAN,HIMACHAL PRADESH,30.8372,76.9614,30.8372,76.9614,ok,2,25,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Solan Division,Waknaghat SO,173234,PO,Delivery,SOLAN,HIMACHAL PRADESH,31.008846,77.090155,31.008846,77.090155,ok,2,25,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Una Division,Chowki Maniar SO,174314,PO,Delivery,UNA,HIMACHAL PRADESH,31.6074167,76.2011111,31.6074167,76.2011111,ok,2,26,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Una Division,Mehatpur SO Una,174315,PO,Delivery,UNA,HIMACHAL PRADESH,31.7785278,76.9975,31.7785278,76.9975,ok,2,22,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Una Division,Pubowal SO,174503,PO,Delivery,UNA,HIMACHAL PRADESH,31.3846667,76.19675,31.3846667,76.19675,ok,2,26,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Una Division,Sohari SO,177039,PO,Delivery,UNA,HIMACHAL PRADESH,31.5446667,76.527,31.5446667,76.527,ok,2,17,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Una Division,Thanakalan SO,174321,PO,Delivery,UNA,HIMACHAL PRADESH,31.5826944,76.3338333,31.5826944,76.3338333,ok,2,26,,,,,,,,,,,,,district_pip
-Rajasthan Circle,DivReportingCircle,Jaipur Moffusil Division,Mandi BO,303005,BO,Delivery,JAIPUR,RAJASTHAN,31.708165,76.931367,31.708165,76.931367,ok,2,27,,,,,,,,,800107,Mandi,13,Thanera,ward_pip
 Himachal Pradesh Circle,DivReportingCircle,Chamba Division,Bharari BO,176301,BO,Delivery,CHAMBA,HIMACHAL PRADESH,32.31914,76.0537,32.31914,76.0537,ok,2,16,,,,,,,,,,,,,district_pip
 Himachal Pradesh Circle,DivReportingCircle,Chamba Division,Mail BO,176301,BO,Delivery,CHAMBA,HIMACHAL PRADESH,32.50861,75.88711,32.50861,75.88711,ok,2,16,,,,,,,,,,,,,district_pip
 Himachal Pradesh Circle,DivReportingCircle,Chamba Division,Bagdhar BO,176303,BO,Delivery,CHAMBA,HIMACHAL PRADESH,32.55808,75.92165,32.55808,75.92165,ok,2,16,,,,,,,,,,,,,district_pip
@@ -1055,10 +1047,15 @@ Himachal Pradesh Circle,DivReportingCircle,Una Division,Balh BO,174321,BO,Delive
 Himachal Pradesh Circle,DivReportingCircle,Una Division,Kathiari BO,177211,BO,Delivery,UNA,HIMACHAL PRADESH,31.6123576,76.1454028,31.6123576,76.1454028,ok,2,26,,,,,,,,,,,,,district_pip
 Himachal Pradesh Circle,DivReportingCircle,Una Division,Panjoa Ladoli BO,177211,BO,Delivery,UNA,HIMACHAL PRADESH,31.6581132,76.1420627,31.6581132,76.1420627,ok,2,26,,,,,,,,,,,,,district_pip
 Jammu Kashmir Circle,JAMMU RN,Jammu Division,Farnot BO,184201,BO,Delivery,KATHUA,JAMMU AND KASHMIR,32.705742,75.972614,32.705742,75.972614,ok,2,16,,,,,,,,,,,,,district_pip
+Rajasthan Circle,DivReportingCircle,Jaipur Moffusil Division,Mandi BO,303005,BO,Delivery,JAIPUR,RAJASTHAN,31.708165,76.931367,31.708165,76.931367,ok,2,27,,,,,,,,,800107,Mandi,13,Thanera,ward_pip
 Delhi Circle,DivReportingCircle,New Delhi West Division,Daulatpur B.O,110043,BO,Delivery,WEST,DELHI,31.774749,75.998545,31.774749,75.998545,ok,2,29,,,,,,,,,800113,Daulatpur (Np),7,Bhatha Area,ward_pip
 Haryana Circle,DivReportingCircle,Ambala Division,Budhangpur B.O,134008,BO,Delivery,AMBALA,HARYANA,32.134639,75.689161,32.134639,75.689161,ok,2,18,,,,,,,,,,,,,district_pip
 Madhya Pradesh Circle,Jabalpur Region,Mandla Division,Surkhi  BO,481768,BO,Delivery,MANDLA,MADHYA PRADESH,30.51312013,77.68609213,30.51312013,77.68609213,ok,2,24,,,,,,,,,,,,,district_pip
 Madhya Pradesh Circle,Indore Region,Sehore Division,Bager B.O,466116,BO,Delivery,SEHORE,MADHYA PRADESH,31.399042,76.728602,31.399042,76.728602,ok,2,15,,,,,,,,,,,,,district_pip
+Punjab Circle,DivReportingCircle,Patiala Division,Dhundan BO,140412,BO,Delivery,FATEHGARH SAHIB,PUNJAB,31.15,76.94,31.15,76.94,ok,2,25,,,,,,,,,,,,,district_pip
+Punjab Circle,Punjab West Region,Jalandhar Division,Saloh BO,144514,BO,Delivery,Shahid Bhagat Singh Nagar,PUNJAB,31.6656,76.1667,31.6656,76.1667,ok,2,26,,,,,,,,,,,,,district_pip
+Punjab Circle,DivReportingCircle,Ludhiana Moffusil Division,Lohgarh BO,141203,BO,Delivery,LUDHIANA,PUNJAB,30.447643,77.421428,30.447643,77.421428,ok,2,24,,,,,,,,,,,,,district_pip
+Rajasthan Circle,DivReportingCircle,Sawaimadhopur Division,Bhanwar BO,322214,BO,Delivery,SAWAI MADHOPUR,RAJASTHAN,31.121897,77.810989,31.121897,77.810989,ok,2,23,,,,,,,,,,,,,district_pip
 Himachal Pradesh Circle,DivReportingCircle,Chamba Division,Bakloh SO,176301,PO,Delivery,CHAMBA,HIMACHAL PRADESH,32.47475,75.91973,32.47475,75.91973,ok,2,16,,,,,,,,,,,,,district_pip
 Himachal Pradesh Circle,DivReportingCircle,Chamba Division,Dalhousie cantt,176305,PO,Delivery,CHAMBA,HIMACHAL PRADESH,32.54439,75.96516,32.54439,75.96516,ok,2,16,,,,,,,,,,,,,district_pip
 Himachal Pradesh Circle,DivReportingCircle,Chamba Division,Nakror SO,176321,PO,Delivery,CHAMBA,HIMACHAL PRADESH,32.77761,76.17615,32.77761,76.17615,ok,2,16,,,,,,,,,,,,,district_pip
@@ -1164,15 +1161,11 @@ Himachal Pradesh Circle,DivReportingCircle,Una Division,Saloh SO,177209,PO,Deliv
 Himachal Pradesh Circle,DivReportingCircle,Una Division,Santokhgarh SO,174301,PO,Delivery,UNA,HIMACHAL PRADESH,31.3514722,76.31675,31.3514722,76.31675,ok,2,29,,,,,,,,,800117,Santokhgarh,8,Null,ward_pip
 Himachal Pradesh Circle,DivReportingCircle,Una Division,Sunkali SO,177219,PO,Delivery,UNA,HIMACHAL PRADESH,31.7393611,76.0738056,31.7393611,76.0738056,ok,2,26,,,,,,,,,,,,,district_pip
 Himachal Pradesh Circle,DivReportingCircle,Una Division,Talmehra SO,174320,PO,Delivery,UNA,HIMACHAL PRADESH,31.6511667,76.2725556,31.6511667,76.2725556,ok,2,26,,,,,,,,,,,,,district_pip
-Punjab Circle,DivReportingCircle,Patiala Division,Dhundan BO,140412,BO,Delivery,FATEHGARH SAHIB,PUNJAB,31.15,76.94,31.15,76.94,ok,2,25,,,,,,,,,,,,,district_pip
-Punjab Circle,Punjab West Region,Jalandhar Division,Saloh BO,144514,BO,Delivery,Shahid Bhagat Singh Nagar,PUNJAB,31.6656,76.1667,31.6656,76.1667,ok,2,26,,,,,,,,,,,,,district_pip
-Punjab Circle,DivReportingCircle,Ludhiana Moffusil Division,Lohgarh BO,141203,BO,Delivery,LUDHIANA,PUNJAB,30.447643,77.421428,30.447643,77.421428,ok,2,24,,,,,,,,,,,,,district_pip
-Himachal Pradesh Circle,DivReportingCircle,Dharamsala Division,Palampur HO,176061,HO,Delivery,KANGRA,HIMACHAL PRADESH,32.1072778,76.5320556,32.1072778,76.5320556,ok,2,24,,,,,,,,,800099,Palampur,12,Ghughar Tanda,ward_pip
-Himachal Pradesh Circle,DivReportingCircle,Hamirpur Division,Hamirpur HO HP Circle,177001,HO,Delivery,HAMIRPUR,HIMACHAL PRADESH,31.6861,76.5213,31.6861,76.5213,ok,2,28,,,,,,,,,800111,Hamirpur,8,Ward 8 (Naya Nagar),ward_pip
-Rajasthan Circle,DivReportingCircle,Sawaimadhopur Division,Bhanwar BO,322214,BO,Delivery,SAWAI MADHOPUR,RAJASTHAN,31.121897,77.810989,31.121897,77.810989,ok,2,23,,,,,,,,,,,,,district_pip
 Uttarakhand Circle,DivReportingCircle,Dehradun Division,Jissau BO,248165,BO,Delivery,DEHRADUN,UTTARAKHAND,30.56,77.7509,30.56,77.7509,ok,2,24,,,,,,,,,,,,,district_pip
 Himachal Pradesh Circle,DivReportingCircle,Chamba Division,Chamba HO,176310,HO,Delivery,CHAMBA,HIMACHAL PRADESH,32.559683,76.121781,32.559683,76.121781,ok,2,23,,,,,,,,,800091,Chamba,3,Chowgan,ward_pip
 Uttar Pradesh Circle,Agra Region,Aligarh Division,Rait BO,202140,BO,Delivery,ALIGARH,UTTAR PRADESH,32.1852114,76.2116987,32.1852114,76.2116987,ok,2,18,,,,,,,,,,,,,district_pip
+Himachal Pradesh Circle,DivReportingCircle,Dharamsala Division,Palampur HO,176061,HO,Delivery,KANGRA,HIMACHAL PRADESH,32.1072778,76.5320556,32.1072778,76.5320556,ok,2,24,,,,,,,,,800099,Palampur,12,Ghughar Tanda,ward_pip
+Himachal Pradesh Circle,DivReportingCircle,Hamirpur Division,Hamirpur HO HP Circle,177001,HO,Delivery,HAMIRPUR,HIMACHAL PRADESH,31.6861,76.5213,31.6861,76.5213,ok,2,28,,,,,,,,,800111,Hamirpur,8,Ward 8 (Naya Nagar),ward_pip
 Himachal Pradesh Circle,DivReportingCircle,Mandi Division,Keylong HO,175132,HO,Delivery,LAHUL AND SPITI,HIMACHAL PRADESH,32.571,77.032,32.571,77.032,ok,2,21,,,,,,,,,,,,,district_pip
 Himachal Pradesh Circle,DivReportingCircle,Solan Division,Nahan HO,173001,HO,Delivery,SIRMAUR,HIMACHAL PRADESH,30.562229,77.29452,30.562229,77.29452,ok,2,32,,,,,,,,,800131,Nahan,7,Upper Ki Kotli,ward_pip
 Himachal Pradesh Circle,DivReportingCircle,Una Division,Una HO,174303,HO,Delivery,UNA,HIMACHAL PRADESH,31.46,76.27,31.46,76.27,ok,2,29,,,,,,,,,800115,Una (Mc),11,Neelaghat,ward_pip
@@ -2832,3 +2825,10 @@ Himachal Pradesh Circle,DivReportingCircle,Una Division,Makrer BO,174321,BO,Deli
 Himachal Pradesh Circle,DivReportingCircle,Una Division,Katauhar Kalan BO,177211,BO,Delivery,UNA,HIMACHAL PRADESH,31.6444549,76.1523667,31.6444549,76.1523667,ok,2,26,,,,,,,,,,,,,district_pip
 Himachal Pradesh Circle,DivReportingCircle,Una Division,Nandpur BO,177211,BO,Delivery,UNA,HIMACHAL PRADESH,31.615267,76.1406925,31.615267,76.1406925,ok,2,26,,,,,,,,,,,,,district_pip
 Madhya Pradesh Circle,Indore Region,Ujjain Division,Jhokar B.O,465106,BO,Delivery,SHAJAPUR,MADHYA PRADESH,31.719652,76.607333,31.719652,76.607333,ok,2,17,,,,,,,,,,,,,district_pip
+Madhya Pradesh Circle,Indore Region,Indore Moffusil Division,Daulatpur B.O,455118,BO,Delivery,DEWAS,MADHYA PRADESH,31.774749,75.998545,31.774749,75.998545,ok,2,29,,,,,,,,,800113,Daulatpur (Np),7,Bhatha Area,ward_pip
+Punjab Circle,DivReportingCircle,Ludhiana Moffusil Division,Nurpur BO,141107,BO,Delivery,LUDHIANA,PUNJAB,32.300134,75.885346,32.300134,75.885346,ok,2,24,,,,,,,,,800092,Nurpur,6,Kakrola Mandi Attar Singh,ward_pip
+Rajasthan Circle,Jodhpur Region,Sirohi Division,Deoki B.O,307029,BO,Delivery,JALORE,RAJASTHAN,32.459735,76.483781,32.459735,76.483781,ok,2,16,,,,,,,,,,,,,district_pip
+Rajasthan Circle,DivReportingCircle,Alwar Division,Khudiana B.O,321607,BO,Delivery,ALWAR,RAJASTHAN,31.709871,76.36203,31.709871,76.36203,ok,2,17,,,,,,,,,,,,,district_pip
+Uttar Pradesh Circle,Prayagraj Regional Office,Sultanpur Division,Agahar BO,227405,BO,Delivery,Amethi,UTTAR PRADESH,32.564091,76.18417,32.564091,76.18417,ok,2,16,,,,,,,,,,,,,district_pip
+Uttar Pradesh Circle,Agra Region,Aligarh Division,Punner BO,204102,BO,Delivery,HATHRAS,UTTAR PRADESH,32.0496601,76.5192936,32.0496601,76.5192936,ok,2,18,,,,,,,,,,,,,district_pip
+Uttar Pradesh Circle,Agra Region,Aligarh Division,Lohgarh BO,202281,BO,Delivery,ALIGARH,UTTAR PRADESH,30.4476434,77.4214278,30.4476434,77.4214278,ok,2,24,,,,,,,,,,,,,district_pip

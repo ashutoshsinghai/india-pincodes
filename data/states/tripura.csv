@@ -1,73 +1,7 @@
 circlename,regionname,divisionname,officename,pincode,officetype,delivery,district_source,statename_source,latitude_raw,longitude_raw,latitude,longitude,coord_quality,state_lgd,district_lgd,subdistrict_lgd,subdistrict_name,block_lgd,block_name,village_lgd,village_name,gp_lgd,gp_name,ulb_lgd,ulb_name,ward_lgd,ward_name,match_method
 Assam Circle,Dibrugarh Region,Nagaon Division,Biharigaon B.O,782101,BO,Delivery,NAGAON,ASSAM,24.1617,92.1392,24.1617,92.1392,ok,16,655,6694,Kumarghat,2422,Pecharthal,272677,Nalkata,253950,Bagaicherra,,,,,village_pip
 Assam Circle,Dibrugarh Region,Nagaon Division,Tulashimukh B.O,782101,BO,Delivery,NAGAON,ASSAM,24.1617,92.1392,24.1617,92.1392,ok,16,655,6694,Kumarghat,2422,Pecharthal,272677,Nalkata,253950,Bagaicherra,,,,,village_pip
-North Eastern Circle,North East - I Region,Dharmanagar Division,CHAKMAPARA B.O,799289,BO,Delivery,Dhalai,TRIPURA,23.759247,91.944837,23.759247,91.944837,ok,16,269,6697,Ambassa,6781,Ganganagar,272512,Tetaiya,253796,Chakma Para,,,,,village_pip
-North Eastern Circle,North East - I Region,Dharmanagar Division,BATABARI B.O,799289,BO,Delivery,Dhalai,TRIPURA,23.771933,91.788827,23.771933,91.788827,ok,16,269,6697,Ambassa,6781,Ganganagar,272516,Batabari,253806,Karma Para,,,,,village_pip
-North Eastern Circle,North East - I Region,Dharmanagar Division,Chawmanu B.O,799273,BO,Delivery,Dhalai,TRIPURA,,,,,missing,16,269,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Gobindapur B.O,799251,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Kalacherra B.O,799251,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Balicherra B.O,799262,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Fulbari B.O,799262,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Garchirampara B.O,799271,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Sakhan Serhmun B.O,799271,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Tuichama B.O,799271,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Fatikcherra B.O,799290,BO,Delivery,Unakoti,TRIPURA,,,,,missing,16,655,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,SAMARUHALA RF B.O,799290,BO,Delivery,Unakoti,TRIPURA,24.206427,91.937087,24.206427,91.937087,ok,16,655,6682,Kailashahar,6785,Chandipur,272601,Samaruhala R.F.,103983,Jubarajnagar,,,,,village_pip
-North Eastern Circle,North East - I Region,Dharmanagar Division,Mahavir T.E. B.O,799286,BO,Delivery,Dhalai,TRIPURA,,,,,missing,16,269,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Baralutma B.O,799286,BO,Delivery,Dhalai,TRIPURA,,,,,missing,16,269,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Chengkap B.O,799286,BO,Delivery,Dhalai,TRIPURA,,,,,missing,16,269,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Jamthing B.O,799286,BO,Delivery,Dhalai,TRIPURA,,,,,missing,16,269,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Jubarajnagar B.O,799254,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Paschim Radhapur B.O,799254,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Rajnagar Laxmipur B.O,799254,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Kalagong B.O,799269,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Tlangsang B.O,799269,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Konpui B.O,799269,BO,Delivery,North Tripura,TRIPURA,23.81794,92.25959,23.81794,92.25959,ok,16,270,6685,Kanchanpur,2416,Dasda,272728, ,253899,Ananda Sagar,,,,,village_pip
-North Eastern Circle,North East - I Region,Dharmanagar Division,Chhimluang B.O,799269,BO,Non Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Amtilla B.O,799261,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Premtala B.O,799261,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Rakhalgang B.O,799261,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Tarakpur B.O,799261,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Chandipur B.O,799277,BO,Delivery,Unakoti,TRIPURA,,,,,missing,16,655,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Jamtolibari B.O,799277,BO,Delivery,Unakoti,TRIPURA,,,,,missing,16,655,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Dakshin Promode L. L.Colony B.O,799203,BO,Delivery,Khowai,TRIPURA,,,,,missing,16,652,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Moharcherra B.O,799203,BO,Delivery,Khowai,TRIPURA,,,,,missing,16,652,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Singibill B.O,799285,BO,Delivery,Dhalai,TRIPURA,,,,,missing,16,269,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Laljuri East B.O,799288,BO,Delivery,Unakoti,TRIPURA,,,,,missing,16,655,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Masauli B.O,799288,BO,Delivery,Unakoti,TRIPURA,,,,,missing,16,655,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Joyasree B.O,799270,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Laljuri B.O,799270,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Suknacherra B.O,799270,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Khowai T. E B.O,799201,BO,Delivery,Khowai,TRIPURA,,,,,missing,16,652,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Kuchainala B.O,799287,BO,Delivery,Dhalai,TRIPURA,,,,,missing,16,269,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Dhumacherra B.O,799275,BO,Delivery,Dhalai,TRIPURA,,,,,missing,16,269,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Sindhukumarpara B.O,799275,BO,Delivery,Dhalai,TRIPURA,,,,,missing,16,269,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Goldharpur B.O,799279,BO,Delivery,Unakoti,TRIPURA,,,,,missing,16,655,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Kirtantali B.O,799279,BO,Delivery,Unakoti,TRIPURA,,,,,missing,16,655,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Janata College B.O,799260,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Rowabazar B.O,799260,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Andharcherra B.O,799263,BO,Delivery,Unakoti,TRIPURA,,,,,missing,16,655,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Krishnatilla B.O,799263,BO,Delivery,Unakoti,TRIPURA,,,,,missing,16,655,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Ramgunapara B.O,799263,BO,Delivery,Unakoti,TRIPURA,,,,,missing,16,655,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Algapur B.O,799253,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Bagbassa B.O,799253,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,East Kamesawar B.O,799253,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Radhapur B.O,799253,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Maharani Bus Stop B.O,799278,BO,Delivery,Dhalai,TRIPURA,,,,,missing,16,269,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Mechuria B.O,799278,BO,Delivery,Dhalai,TRIPURA,,,,,missing,16,269,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Mendihaor B.O,799278,BO,Delivery,Dhalai,TRIPURA,,,,,missing,16,269,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Bhagirathpara B.O,799284,BO,Delivery,Dhalai,TRIPURA,,,,,missing,16,269,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Bullongbassa B.O,799284,BO,Delivery,Dhalai,TRIPURA,,,,,missing,16,269,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Dalapatipara B.O,799284,BO,Delivery,Dhalai,TRIPURA,,,,,missing,16,269,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Ranipukur B.O,799284,BO,Delivery,Dhalai,TRIPURA,,,,,missing,16,269,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Balehar B.O,799280,BO,Delivery,Unakoti,TRIPURA,,,,,missing,16,655,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Pechardahar B.O,799280,BO,Delivery,Unakoti,TRIPURA,,,,,missing,16,655,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Khasiamangal B.O,799205,BO,Delivery,Khowai,TRIPURA,,,,,missing,16,652,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Mongtukupara B.O,799205,BO,Delivery,Khowai,TRIPURA,,,,,missing,16,652,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Nabakumar Rankhal Para B.O,799205,BO,Delivery,Khowai,TRIPURA,,,,,missing,16,652,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Uttar Gakulnagar B.O,799205,BO,Delivery,Khowai,TRIPURA,,,,,missing,16,652,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Narendranagar B.O,799256,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Chinibagan B.O,799282,BO,Delivery,Unakoti,TRIPURA,24.3788333,92.1598056,24.3788333,92.1598056,ok,16,270,6691,Dharmanagar,6727,Jubarajnagar,801534,Dharmanagar (NP),0,,,,,,village_pip
+West Bengal Circle,South Bengal Region,Tamluk Division,Gobindapur BO,721627,BO,Delivery,MEDINIPUR EAST,WEST BENGAL,24.3491,92.1314,24.3491,92.1314,ok,16,270,6691,Dharmanagar,6727,Jubarajnagar,272635,Radhapur,104062,Radhapur,,,,,village_pip
 Assam Circle,Dibrugarh Region,Sibsagar Division,Charaibahi B.O,785616,BO,Delivery,JORHAT,ASSAM,24.1518,92.1817,24.1518,92.1817,ok,16,655,6694,Kumarghat,2422,Pecharthal,272605,Birchandranagar,103971,Birchandra Nagar,,,,,village_pip
 Assam Circle,Dibrugarh Region,Sibsagar Division,Kachamari B.O,785616,BO,Delivery,JORHAT,ASSAM,24.1518,92.1817,24.1518,92.1817,ok,16,655,6694,Kumarghat,2422,Pecharthal,272605,Birchandranagar,103971,Birchandra Nagar,,,,,village_pip
 Assam Circle,Dibrugarh Region,Sibsagar Division,Tekelagaon B.O,785616,BO,Delivery,JORHAT,ASSAM,24.1518,92.1817,24.1518,92.1817,ok,16,655,6694,Kumarghat,2422,Pecharthal,272605,Birchandranagar,103971,Birchandra Nagar,,,,,village_pip
@@ -77,21 +11,29 @@ Assam Circle,DivReportingCircle,Cachar Division,Chandpur West B.O,788152,BO,Deli
 Assam Circle,DivReportingCircle,Cachar Division,Gangpar Dhumkar B.O,788152,BO,Delivery,HAILAKANDI,ASSAM,24.08,92.15,24.08,92.15,ok,16,655,6694,Kumarghat,2422,Pecharthal,272684,Rabiraipara,253900,Chandipur,,,,,village_pip
 Assam Circle,DivReportingCircle,Cachar Division,Madanmohan B.O,788152,BO,Delivery,KARIMGANJ,ASSAM,24.08,92.15,24.08,92.15,ok,16,655,6694,Kumarghat,2422,Pecharthal,272684,Rabiraipara,253900,Chandipur,,,,,village_pip
 Assam Circle,DivReportingCircle,Cachar Division,Kalinagar T E B.O,788166,BO,Delivery,KARIMGANJ,ASSAM,24.201542,92.124523,24.201542,92.124523,ok,16,655,6694,Kumarghat,2422,Pecharthal,272670,Lakshmanchhara,253955,Nabincherra,,,,,village_pip
-West Bengal Circle,South Bengal Region,Tamluk Division,Gobindapur BO,721627,BO,Delivery,MEDINIPUR EAST,WEST BENGAL,24.3491,92.1314,24.3491,92.1314,ok,16,270,6691,Dharmanagar,6727,Jubarajnagar,272635,Radhapur,104062,Radhapur,,,,,village_pip
 Assam Circle,Dibrugarh Region,Sibsagar Division,Gatanga S.O,785616,PO,Delivery,JORHAT,ASSAM,24.1518,92.1817,24.1518,92.1817,ok,16,655,6694,Kumarghat,2422,Pecharthal,272605,Birchandranagar,103971,Birchandra Nagar,,,,,village_pip
 Assam Circle,DivReportingCircle,Cachar Division,Lakshmisahar S.O,788152,PO,Delivery,HAILAKANDI,ASSAM,24.08,92.15,24.08,92.15,ok,16,655,6694,Kumarghat,2422,Pecharthal,272684,Rabiraipara,253900,Chandipur,,,,,village_pip
 North Eastern Circle,North East - I Region,Agartala Division,NIT Agartala S.O,799046,PO,Delivery,West Tripura,TRIPURA,23.8469704,91.4145956,23.8469704,91.4145956,ok,16,272,6679,Jirania,2443,Mandwai,271985,Dinabandhunagar,254210,Dinabandhunagar,,,,,village_pip
 North Eastern Circle,North East - I Region,Agartala Division,Birendranagar S.O,799045,PO,Delivery,West Tripura,TRIPURA,23.821607,91.448761,23.821607,91.448761,ok,16,272,6679,Jirania,2439,Jirania,272016,Bankimnagar (CT),104293,Barjala Binapani,,,,,village_pip
-North Eastern Circle,North East - I Region,Agartala Division,Dhaleswar S.O,799007,PO,Delivery,West Tripura,TRIPURA,23.83555556,91.29502778,23.83555556,91.29502778,ok,16,272,6696,Sadar,2445,Mohanpur,0, ,0,,,,,,village_pip
+North Eastern Circle,North East - I Region,Agartala Division,Dhaleswar S.O,799007,PO,Delivery,West Tripura,TRIPURA,23.83555556,91.29502778,23.83555556,91.29502778,ok,16,272,,,,,,,,,,,,,district_pip
 North Eastern Circle,North East - I Region,Agartala Division,Ramnagar S.O (West Tripura),799002,PO,Delivery,West Tripura,TRIPURA,23.82975,91.2788333,23.82975,91.2788333,ok,16,272,6696,Sadar,2445,Mohanpur,801523,Agartala (M Cl),0,,,,,,village_pip
 North Eastern Circle,North East - I Region,Agartala Division,Tripura University S.O,799022,PO,Delivery,West Tripura,TRIPURA,23.82975,91.2788333,23.82975,91.2788333,ok,16,272,6696,Sadar,2445,Mohanpur,801523,Agartala (M Cl),0,,,,,,village_pip
-North Eastern Circle,North East - I Region,Agartala Division,Jatanbari S.O,799104,PO,Delivery,Gomati,TRIPURA,23.9408,91.9881,23.9408,91.9881,ok,16,269,6692,Longtharai Valley,2413,Manu,0, ,0,,,,,,village_pip
+North Eastern Circle,North East - I Region,Agartala Division,Jatanbari S.O,799104,PO,Delivery,Gomati,TRIPURA,23.9408,91.9881,23.9408,91.9881,ok,16,269,,,,,,,,,,,,,district_pip
 North Eastern Circle,North East - I Region,Agartala Division,Manubazar S.O,799143,PO,Delivery,South Tripura,TRIPURA,23.0423,91.3854,23.0423,91.3854,ok,16,271,,,,,,,,,,,,,name_district
 North Eastern Circle,North East - I Region,Agartala Division,Radhanagar S.O (West Tripura),799153,PO,Delivery,South Tripura,TRIPURA,23.82975,91.2788333,23.82975,91.2788333,ok,16,272,6696,Sadar,2445,Mohanpur,801523,Agartala (M Cl),0,,,,,,village_pip
 North Eastern Circle,North East - I Region,Agartala Division,Tepania S.O,799113,PO,Delivery,Gomati,TRIPURA,23.555724,91.451206,23.555724,91.451206,ok,16,654,6693,Udaipur,6782,Tepania,272207,Bagabasa,254046,Raiyabari,,,,,village_pip
 North Eastern Circle,North East - I Region,Dharmanagar Division,Halflongcherra S.O,799254,PO,Delivery,North Tripura,TRIPURA,23.72124,91.74458,23.72124,91.74458,ok,16,652,6698,Teliamura,2446,Mungiakami,271980,Nunachhara R.F.,254253,Nonacherra,,,,,village_pip
 North Eastern Circle,North East - I Region,Dharmanagar Division,Kulaibazar S.O,799204,PO,Delivery,Dhalai,TRIPURA,23.90603,91.990797,23.90603,91.990797,ok,16,269,6692,Longtharai Valley,2411,Chawmanu,272526,Durgachhara,253817,Durgacherra,,,,,village_pip
 North Eastern Circle,North East - I Region,Dharmanagar Division,Rajbari S.O,799253,PO,Delivery,North Tripura,TRIPURA,24.37444444,92.16497222,24.37444444,92.16497222,ok,16,270,6678,Panisagar,6727,Jubarajnagar,272637,Ganganagar,104055,Kameswar,,,,,village_pip
+Assam Circle,Dibrugarh Region,Sibsagar Division,Chungi B.O,785616,BO,Delivery,JORHAT,ASSAM,24.1518,92.1817,24.1518,92.1817,ok,16,655,6694,Kumarghat,2422,Pecharthal,272605,Birchandranagar,103971,Birchandra Nagar,,,,,village_pip
+Assam Circle,Dibrugarh Region,Sibsagar Division,Dhalajan B.O,785616,BO,Delivery,JORHAT,ASSAM,24.1518,92.1817,24.1518,92.1817,ok,16,655,6694,Kumarghat,2422,Pecharthal,272605,Birchandranagar,103971,Birchandra Nagar,,,,,village_pip
+Assam Circle,Dibrugarh Region,Sibsagar Division,Tamulbari B.O,785616,BO,Delivery,JORHAT,ASSAM,24.1518,92.1817,24.1518,92.1817,ok,16,655,6694,Kumarghat,2422,Pecharthal,272605,Birchandranagar,103971,Birchandra Nagar,,,,,village_pip
+Assam Circle,Dibrugarh Region,Sibsagar Division,Halouating Grant B.O,785681,BO,Delivery,SIVASAGAR,ASSAM,24.1815,92.1691,24.1815,92.1691,ok,16,655,6694,Kumarghat,2422,Pecharthal,272671,Nabinchhara,253955,Nabincherra,,,,,village_pip
+Assam Circle,DivReportingCircle,Cachar Division,Bishnunagar East B.O,788152,BO,Delivery,KARIMGANJ,ASSAM,24.08,92.15,24.08,92.15,ok,16,655,6694,Kumarghat,2422,Pecharthal,272684,Rabiraipara,253900,Chandipur,,,,,village_pip
+Assam Circle,DivReportingCircle,Cachar Division,Hailakandi East B.O,788152,BO,Non Delivery,HAILAKANDI,ASSAM,24.08,92.15,24.08,92.15,ok,16,655,6694,Kumarghat,2422,Pecharthal,272684,Rabiraipara,253900,Chandipur,,,,,village_pip
+Assam Circle,DivReportingCircle,Cachar Division,Kanchanpur PT II B.O,788152,BO,Delivery,HAILAKANDI,ASSAM,24.08,92.15,24.08,92.15,ok,16,655,6694,Kumarghat,2422,Pecharthal,272684,Rabiraipara,253900,Chandipur,,,,,village_pip
+Assam Circle,DivReportingCircle,Cachar Division,Uzankupa B.O,788152,BO,Delivery,HAILAKANDI,ASSAM,24.08,92.15,24.08,92.15,ok,16,655,6694,Kumarghat,2422,Pecharthal,272684,Rabiraipara,253900,Chandipur,,,,,village_pip
+Assam Circle,DivReportingCircle,Cachar Division,Kadamtala B.O,788166,BO,Delivery,KARIMGANJ,ASSAM,24.201542,92.124523,24.201542,92.124523,ok,16,655,6694,Kumarghat,2422,Pecharthal,272670,Lakshmanchhara,253955,Nabincherra,,,,,village_pip
 North Eastern Circle,North East - I Region,Agartala Division,Lankamura B.O,799009,BO,Delivery,West Tripura,TRIPURA,,,,,missing,16,272,,,,,,,,,,,,,name_district
 North Eastern Circle,North East - I Region,Agartala Division,Aralia B.O,799004,BO,Non Delivery,West Tripura,TRIPURA,,,,,missing,16,272,,,,,,,,,,,,,name_district
 North Eastern Circle,North East - I Region,Agartala Division,Ishanchandranagar B.O,799003,BO,Delivery,West Tripura,TRIPURA,,,,,missing,16,272,,,,,,,,,,,,,name_district
@@ -221,18 +163,8 @@ North Eastern Circle,North East - I Region,Dharmanagar Division,Hadrai B.O,79920
 North Eastern Circle,North East - I Region,Dharmanagar Division,Kalitilla B.O,799205,BO,Non Delivery,Khowai,TRIPURA,,,,,missing,16,652,,,,,,,,,,,,,name_district
 North Eastern Circle,North East - I Region,Dharmanagar Division,Karailong B.O,799205,BO,Delivery,Khowai,TRIPURA,,,,,missing,16,652,,,,,,,,,,,,,name_district
 North Eastern Circle,North East - I Region,Dharmanagar Division,Netajinagar B.O,799205,BO,Non Delivery,Khowai,TRIPURA,,,,,missing,16,652,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,West Nalkata B.O,799266,BO,Delivery,Dhalai,TRIPURA,24.06562,91.993047,24.06562,91.993047,ok,16,269,6692,Longtharai Valley,2413,Manu,0, ,0,,,,,,village_pip
-North Eastern Circle,North East - I Region,Dharmanagar Division,Purba Betcherra B.O,799266,BO,Delivery,Dhalai,TRIPURA,24.06562,91.993047,24.06562,91.993047,ok,16,269,6692,Longtharai Valley,2413,Manu,0, ,0,,,,,,village_pip
-Assam Circle,Dibrugarh Region,Sibsagar Division,Chungi B.O,785616,BO,Delivery,JORHAT,ASSAM,24.1518,92.1817,24.1518,92.1817,ok,16,655,6694,Kumarghat,2422,Pecharthal,272605,Birchandranagar,103971,Birchandra Nagar,,,,,village_pip
-Assam Circle,Dibrugarh Region,Sibsagar Division,Dhalajan B.O,785616,BO,Delivery,JORHAT,ASSAM,24.1518,92.1817,24.1518,92.1817,ok,16,655,6694,Kumarghat,2422,Pecharthal,272605,Birchandranagar,103971,Birchandra Nagar,,,,,village_pip
-Assam Circle,Dibrugarh Region,Sibsagar Division,Tamulbari B.O,785616,BO,Delivery,JORHAT,ASSAM,24.1518,92.1817,24.1518,92.1817,ok,16,655,6694,Kumarghat,2422,Pecharthal,272605,Birchandranagar,103971,Birchandra Nagar,,,,,village_pip
-Assam Circle,Dibrugarh Region,Sibsagar Division,Halouating Grant B.O,785681,BO,Delivery,SIVASAGAR,ASSAM,24.1815,92.1691,24.1815,92.1691,ok,16,655,6694,Kumarghat,2422,Pecharthal,272671,Nabinchhara,253955,Nabincherra,,,,,village_pip
-Assam Circle,DivReportingCircle,Cachar Division,Bishnunagar East B.O,788152,BO,Delivery,KARIMGANJ,ASSAM,24.08,92.15,24.08,92.15,ok,16,655,6694,Kumarghat,2422,Pecharthal,272684,Rabiraipara,253900,Chandipur,,,,,village_pip
-Assam Circle,DivReportingCircle,Cachar Division,Hailakandi East B.O,788152,BO,Non Delivery,HAILAKANDI,ASSAM,24.08,92.15,24.08,92.15,ok,16,655,6694,Kumarghat,2422,Pecharthal,272684,Rabiraipara,253900,Chandipur,,,,,village_pip
-Assam Circle,DivReportingCircle,Cachar Division,Kanchanpur PT II B.O,788152,BO,Delivery,HAILAKANDI,ASSAM,24.08,92.15,24.08,92.15,ok,16,655,6694,Kumarghat,2422,Pecharthal,272684,Rabiraipara,253900,Chandipur,,,,,village_pip
-Assam Circle,DivReportingCircle,Cachar Division,Uzankupa B.O,788152,BO,Delivery,HAILAKANDI,ASSAM,24.08,92.15,24.08,92.15,ok,16,655,6694,Kumarghat,2422,Pecharthal,272684,Rabiraipara,253900,Chandipur,,,,,village_pip
-Assam Circle,DivReportingCircle,Cachar Division,Kadamtala B.O,788166,BO,Delivery,KARIMGANJ,ASSAM,24.201542,92.124523,24.201542,92.124523,ok,16,655,6694,Kumarghat,2422,Pecharthal,272670,Lakshmanchhara,253955,Nabincherra,,,,,village_pip
-West Bengal Circle,South Bengal Region,Howrah Division,Anandanagar BO,711227,BO,Delivery,HOWRAH,WEST BENGAL,23.7271,91.3177,23.7271,91.3177,ok,16,653,6677,Jampuijala,2438,Jampuijala,272028,Prabhapur,254163,Jugal Kishorenagar,,,,,village_pip
+North Eastern Circle,North East - I Region,Dharmanagar Division,West Nalkata B.O,799266,BO,Delivery,Dhalai,TRIPURA,24.06562,91.993047,24.06562,91.993047,ok,16,269,,,,,,,,,,,,,district_pip
+North Eastern Circle,North East - I Region,Dharmanagar Division,Purba Betcherra B.O,799266,BO,Delivery,Dhalai,TRIPURA,24.06562,91.993047,24.06562,91.993047,ok,16,269,,,,,,,,,,,,,district_pip
 North Eastern Circle,North East - I Region,Agartala Division,Renters Colony B.O,799004,BO,Delivery,West Tripura,TRIPURA,,,,,missing,16,272,,,,,,,,,,,,,name_district
 North Eastern Circle,North East - I Region,Agartala Division,Charipara B.O,799003,BO,Delivery,West Tripura,TRIPURA,,,,,missing,16,272,,,,,,,,,,,,,name_district
 North Eastern Circle,North East - I Region,Agartala Division,Siddhi Ashram B.O,799003,BO,Delivery,West Tripura,TRIPURA,,,,,missing,16,272,,,,,,,,,,,,,name_district
@@ -307,23 +239,7 @@ North Eastern Circle,North East - I Region,Agartala Division,Abani Reangpara B.O
 North Eastern Circle,North East - I Region,Agartala Division,Dakshin Chandrapur B.O,799013,BO,Delivery,Gomati,TRIPURA,,,,,missing,16,654,,,,,,,,,,,,,name_district
 North Eastern Circle,North East - I Region,Agartala Division,Joalikhamar B.O,799013,BO,Delivery,Gomati,TRIPURA,,,,,missing,16,654,,,,,,,,,,,,,name_district
 North Eastern Circle,North East - I Region,Agartala Division,Murapara B.O,799013,BO,Delivery,Gomati,TRIPURA,,,,,missing,16,654,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Agartala Division,Agartala Secretariat S.O,799010,PO,Delivery,West Tripura,TRIPURA,23.82975,91.2788333,23.82975,91.2788333,ok,16,272,6696,Sadar,2445,Mohanpur,801523,Agartala (M Cl),0,,,,,,village_pip
-North Eastern Circle,North East - I Region,Agartala Division,Kunjaban S.O,799006,PO,Delivery,West Tripura,TRIPURA,23.85744444,91.28725,23.85744444,91.28725,ok,16,272,6696,Sadar,2445,Mohanpur,271947,Kunjaban,254196,West Kunjaban,,,,,village_pip
-North Eastern Circle,North East - I Region,Agartala Division,Sekerkote S.O,799130,PO,Delivery,West Tripura,TRIPURA,23.82975,91.2788333,23.82975,91.2788333,ok,16,272,6696,Sadar,2445,Mohanpur,801523,Agartala (M Cl),0,,,,,,village_pip
-North Eastern Circle,North East - I Region,Agartala Division,Sidhai S.O,799212,PO,Delivery,West Tripura,TRIPURA,23.82975,91.2788333,23.82975,91.2788333,ok,16,272,6696,Sadar,2445,Mohanpur,801523,Agartala (M Cl),0,,,,,,village_pip
-North Eastern Circle,North East - I Region,Agartala Division,Hrishyamukh S.O,799156,PO,Delivery,South Tripura,TRIPURA,23.5408333,91.49175,23.5408333,91.49175,ok,16,654,6693,Udaipur,2429,Matabari,272207,Radhakishorepur R.F.,254046,Raiyabari,,,,,village_pip
-North Eastern Circle,North East - I Region,Agartala Division,Jolaibari S.O,799141,PO,Delivery,South Tripura,TRIPURA,21.2319,92.1141,21.2319,92.1141,ok,16,271,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Chandrapur S.O (North Tripura),799251,PO,Delivery,North Tripura,TRIPURA,24.3788333,92.1598056,24.3788333,92.1598056,ok,16,270,6691,Dharmanagar,6727,Jubarajnagar,801534,Dharmanagar (NP),0,,,,,,village_pip
-North Eastern Circle,North East - I Region,Dharmanagar Division,Chebri S.O,799207,PO,Delivery,Khowai,TRIPURA,24.0441,91.3622,24.0441,91.3622,ok,16,652,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Halahali S.O,799286,PO,Delivery,Dhalai,TRIPURA,24.1469,91.82295,24.1469,91.82295,ok,16,269,6681,Kamalpur,6729,Durgachowmuhani,272441,Manik Bhandar,103959,Manikbhandar,,,,,village_pip
-North Eastern Circle,North East - I Region,Dharmanagar Division,Kalyanpur S.O (West Tripura),799203,PO,Delivery,Khowai,TRIPURA,23.82975,91.2788333,23.82975,91.2788333,ok,16,272,6696,Sadar,2445,Mohanpur,801523,Agartala (M Cl),0,,,,,,village_pip
-North Eastern Circle,North East - I Region,Dharmanagar Division,Kanchanbari S.O,799288,PO,Delivery,Unakoti,TRIPURA,24.3788333,92.1598056,24.3788333,92.1598056,ok,16,270,6691,Dharmanagar,6727,Jubarajnagar,801534,Dharmanagar (NP),0,,,,,,village_pip
-North Eastern Circle,North East - I Region,Dharmanagar Division,Kanchanpur S.O (North Tripura),799270,PO,Delivery,North Tripura,TRIPURA,24.3788333,92.1598056,24.3788333,92.1598056,ok,16,270,6691,Dharmanagar,6727,Jubarajnagar,801534,Dharmanagar (NP),0,,,,,,village_pip
-North Eastern Circle,North East - I Region,Dharmanagar Division,Khowai Court S.O,799202,PO,Delivery,Khowai,TRIPURA,23.82975,91.2788333,23.82975,91.2788333,ok,16,272,6696,Sadar,2445,Mohanpur,801523,Agartala (M Cl),0,,,,,,village_pip
-North Eastern Circle,North East - I Region,Dharmanagar Division,Khowai S.O,799201,PO,Delivery,Khowai,TRIPURA,24.08130556,91.59627778,24.08130556,91.59627778,ok,16,652,6684,Khowai,2442,Khowai,801520,Khowai (NP),0,,,,,,village_pip
-North Eastern Circle,North East - I Region,Dharmanagar Division,Salema S.O,799278,PO,Delivery,Dhalai,TRIPURA,23.90603,91.990797,23.90603,91.990797,ok,16,269,6692,Longtharai Valley,2411,Chawmanu,272526,Durgachhara,253817,Durgacherra,,,,,village_pip
-North Eastern Circle,North East - I Region,Dharmanagar Division,Kanchancherra,799266,PO,Delivery,Dhalai,TRIPURA,24.3788333,92.1598056,24.3788333,92.1598056,ok,16,270,6691,Dharmanagar,6727,Jubarajnagar,801534,Dharmanagar (NP),0,,,,,,village_pip
-Assam Circle,DivReportingCircle,Goalpara Division,Boitamari S.O,783389,PO,Delivery,BONGAIGAON,ASSAM,24.1319,92.1411,24.1319,92.1411,ok,16,655,6694,Kumarghat,2422,Pecharthal,272676,Baghaichhara,253950,Bagaicherra,,,,,village_pip
+West Bengal Circle,South Bengal Region,Howrah Division,Anandanagar BO,711227,BO,Delivery,HOWRAH,WEST BENGAL,23.7271,91.3177,23.7271,91.3177,ok,16,653,6677,Jampuijala,2438,Jampuijala,272028,Prabhapur,254163,Jugal Kishorenagar,,,,,village_pip
 North Eastern Circle,North East - I Region,Dharmanagar Division,Karnamunipara B.O,799289,BO,Delivery,Dhalai,TRIPURA,,,,,missing,16,269,,,,,,,,,,,,,name_district
 North Eastern Circle,North East - I Region,Dharmanagar Division,Laldingabari B.O,799273,BO,Delivery,Dhalai,TRIPURA,,,,,missing,16,269,,,,,,,,,,,,,name_district
 North Eastern Circle,North East - I Region,Dharmanagar Division,Huruah B.O,799251,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
@@ -370,9 +286,27 @@ North Eastern Circle,North East - I Region,Dharmanagar Division,Howaibari B.O,79
 North Eastern Circle,North East - I Region,Dharmanagar Division,Maharanipur B.O,799205,BO,Delivery,Khowai,TRIPURA,,,,,missing,16,652,,,,,,,,,,,,,name_district
 North Eastern Circle,North East - I Region,Dharmanagar Division,Piplacherra B.O,799256,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
 North Eastern Circle,North East - I Region,Dharmanagar Division,Bhagabannagar B.O,799282,BO,Delivery,Unakoti,TRIPURA,24.3788333,92.1598056,24.3788333,92.1598056,ok,16,270,6691,Dharmanagar,6727,Jubarajnagar,801534,Dharmanagar (NP),0,,,,,,village_pip
-North Eastern Circle,North East - I Region,Dharmanagar Division,Betcherra B.O,799266,BO,Delivery,Dhalai,TRIPURA,24.06562,91.993047,24.06562,91.993047,ok,16,269,6692,Longtharai Valley,2413,Manu,0, ,0,,,,,,village_pip
+North Eastern Circle,North East - I Region,Dharmanagar Division,Betcherra B.O,799266,BO,Delivery,Dhalai,TRIPURA,24.06562,91.993047,24.06562,91.993047,ok,16,269,,,,,,,,,,,,,district_pip
+North Eastern Circle,North East - I Region,Agartala Division,Agartala Secretariat S.O,799010,PO,Delivery,West Tripura,TRIPURA,23.82975,91.2788333,23.82975,91.2788333,ok,16,272,6696,Sadar,2445,Mohanpur,801523,Agartala (M Cl),0,,,,,,village_pip
+North Eastern Circle,North East - I Region,Agartala Division,Kunjaban S.O,799006,PO,Delivery,West Tripura,TRIPURA,23.85744444,91.28725,23.85744444,91.28725,ok,16,272,6696,Sadar,2445,Mohanpur,271947,Kunjaban,254196,West Kunjaban,,,,,village_pip
+North Eastern Circle,North East - I Region,Agartala Division,Sekerkote S.O,799130,PO,Delivery,West Tripura,TRIPURA,23.82975,91.2788333,23.82975,91.2788333,ok,16,272,6696,Sadar,2445,Mohanpur,801523,Agartala (M Cl),0,,,,,,village_pip
+North Eastern Circle,North East - I Region,Agartala Division,Sidhai S.O,799212,PO,Delivery,West Tripura,TRIPURA,23.82975,91.2788333,23.82975,91.2788333,ok,16,272,6696,Sadar,2445,Mohanpur,801523,Agartala (M Cl),0,,,,,,village_pip
+North Eastern Circle,North East - I Region,Agartala Division,Hrishyamukh S.O,799156,PO,Delivery,South Tripura,TRIPURA,23.5408333,91.49175,23.5408333,91.49175,ok,16,654,6693,Udaipur,2429,Matabari,272207,Radhakishorepur R.F.,254046,Raiyabari,,,,,village_pip
+North Eastern Circle,North East - I Region,Agartala Division,Jolaibari S.O,799141,PO,Delivery,South Tripura,TRIPURA,21.2319,92.1141,21.2319,92.1141,ok,16,271,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Chandrapur S.O (North Tripura),799251,PO,Delivery,North Tripura,TRIPURA,24.3788333,92.1598056,24.3788333,92.1598056,ok,16,270,6691,Dharmanagar,6727,Jubarajnagar,801534,Dharmanagar (NP),0,,,,,,village_pip
+North Eastern Circle,North East - I Region,Dharmanagar Division,Chebri S.O,799207,PO,Delivery,Khowai,TRIPURA,24.0441,91.3622,24.0441,91.3622,ok,16,652,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Halahali S.O,799286,PO,Delivery,Dhalai,TRIPURA,24.1469,91.82295,24.1469,91.82295,ok,16,269,6681,Kamalpur,6729,Durgachowmuhani,272441,Manik Bhandar,103959,Manikbhandar,,,,,village_pip
+North Eastern Circle,North East - I Region,Dharmanagar Division,Kalyanpur S.O (West Tripura),799203,PO,Delivery,Khowai,TRIPURA,23.82975,91.2788333,23.82975,91.2788333,ok,16,272,6696,Sadar,2445,Mohanpur,801523,Agartala (M Cl),0,,,,,,village_pip
+North Eastern Circle,North East - I Region,Dharmanagar Division,Kanchanbari S.O,799288,PO,Delivery,Unakoti,TRIPURA,24.3788333,92.1598056,24.3788333,92.1598056,ok,16,270,6691,Dharmanagar,6727,Jubarajnagar,801534,Dharmanagar (NP),0,,,,,,village_pip
+North Eastern Circle,North East - I Region,Dharmanagar Division,Kanchanpur S.O (North Tripura),799270,PO,Delivery,North Tripura,TRIPURA,24.3788333,92.1598056,24.3788333,92.1598056,ok,16,270,6691,Dharmanagar,6727,Jubarajnagar,801534,Dharmanagar (NP),0,,,,,,village_pip
+North Eastern Circle,North East - I Region,Dharmanagar Division,Khowai Court S.O,799202,PO,Delivery,Khowai,TRIPURA,23.82975,91.2788333,23.82975,91.2788333,ok,16,272,6696,Sadar,2445,Mohanpur,801523,Agartala (M Cl),0,,,,,,village_pip
+North Eastern Circle,North East - I Region,Dharmanagar Division,Khowai S.O,799201,PO,Delivery,Khowai,TRIPURA,24.08130556,91.59627778,24.08130556,91.59627778,ok,16,652,6684,Khowai,2442,Khowai,801520,Khowai (NP),0,,,,,,village_pip
+North Eastern Circle,North East - I Region,Dharmanagar Division,Salema S.O,799278,PO,Delivery,Dhalai,TRIPURA,23.90603,91.990797,23.90603,91.990797,ok,16,269,6692,Longtharai Valley,2411,Chawmanu,272526,Durgachhara,253817,Durgacherra,,,,,village_pip
+North Eastern Circle,North East - I Region,Dharmanagar Division,Kanchancherra,799266,PO,Delivery,Dhalai,TRIPURA,24.3788333,92.1598056,24.3788333,92.1598056,ok,16,270,6691,Dharmanagar,6727,Jubarajnagar,801534,Dharmanagar (NP),0,,,,,,village_pip
+Assam Circle,DivReportingCircle,Goalpara Division,Boitamari S.O,783389,PO,Delivery,BONGAIGAON,ASSAM,24.1319,92.1411,24.1319,92.1411,ok,16,655,6694,Kumarghat,2422,Pecharthal,272676,Baghaichhara,253950,Bagaicherra,,,,,village_pip
 North Eastern Circle,North East - I Region,Agartala Division,Agartala H.O,799001,HO,Delivery,Nirmal,TELANGANA,23.82975,91.27883333,23.82975,91.27883333,ok,16,272,6696,Sadar,2445,Mohanpur,801523,Agartala (M Cl),0,,,,,,village_pip
 North Eastern Circle,North East - I Region,Agartala Division,Radhakishorepur H.O,799120,HO,Delivery,Gomati,TRIPURA,23.54083333,91.49175,23.54083333,91.49175,ok,16,654,6693,Udaipur,2429,Matabari,272207,Radhakishorepur R.F.,254046,Raiyabari,,,,,village_pip
+North Eastern Circle,North East - I Region,Dharmanagar Division,Dharmanagar H.O,799250,HO,Delivery,North Tripura,TRIPURA,24.37883333,92.15980556,24.37883333,92.15980556,ok,16,270,6691,Dharmanagar,6727,Jubarajnagar,801534,Dharmanagar (NP),0,,,,,,village_pip
 Assam Circle,DivReportingCircle,Cachar Division,Bhatirkupa B.O,788152,BO,Delivery,HAILAKANDI,ASSAM,24.08,92.15,24.08,92.15,ok,16,655,6694,Kumarghat,2422,Pecharthal,272684,Rabiraipara,253900,Chandipur,,,,,village_pip
 Assam Circle,DivReportingCircle,Cachar Division,Hailakandi College B.O,788152,BO,Non Delivery,HAILAKANDI,ASSAM,24.08,92.15,24.08,92.15,ok,16,655,6694,Kumarghat,2422,Pecharthal,272684,Rabiraipara,253900,Chandipur,,,,,village_pip
 Assam Circle,DivReportingCircle,Cachar Division,Ratakandi B.O,788152,BO,Delivery,HAILAKANDI,ASSAM,24.08,92.15,24.08,92.15,ok,16,655,6694,Kumarghat,2422,Pecharthal,272684,Rabiraipara,253900,Chandipur,,,,,village_pip
@@ -381,7 +315,6 @@ Assam Circle,DivReportingCircle,Cachar Division,Netaji Nagar B.O,788166,BO,Deliv
 Assam Circle,DivReportingCircle,Cachar Division,Sripur B.O,788166,BO,Delivery,KARIMGANJ,ASSAM,24.201542,92.124523,24.201542,92.124523,ok,16,655,6694,Kumarghat,2422,Pecharthal,272670,Lakshmanchhara,253955,Nabincherra,,,,,village_pip
 Assam Circle,Dibrugarh Region,Nagaon Division,Oper Uzaragaon B.O,782101,BO,Delivery,NAGAON,ASSAM,24.1617,92.1392,24.1617,92.1392,ok,16,655,6694,Kumarghat,2422,Pecharthal,272677,Nalkata,253950,Bagaicherra,,,,,village_pip
 Assam Circle,Dibrugarh Region,Sibsagar Division,Satriagaon B.O,785616,BO,Delivery,JORHAT,ASSAM,24.1518,92.1817,24.1518,92.1817,ok,16,655,6694,Kumarghat,2422,Pecharthal,272605,Birchandranagar,103971,Birchandra Nagar,,,,,village_pip
-North Eastern Circle,North East - I Region,Dharmanagar Division,Dharmanagar H.O,799250,HO,Delivery,North Tripura,TRIPURA,24.37883333,92.15980556,24.37883333,92.15980556,ok,16,270,6691,Dharmanagar,6727,Jubarajnagar,801534,Dharmanagar (NP),0,,,,,,village_pip
 North Eastern Circle,North East - I Region,Agartala Division,Agartala Aerodrome S.O,799009,PO,Delivery,West Tripura,TRIPURA,23.884989,91.250156,23.884989,91.250156,ok,16,272,6689,Mohanpur,6791,Bamutia,271865,Singarbil (CT),104400,Ananganagar,,,,,village_pip
 North Eastern Circle,North East - I Region,Agartala Division,Agartala College S.O,799004,PO,Delivery,West Tripura,TRIPURA,23.82447222,91.29216667,23.82447222,91.29216667,ok,16,272,6696,Sadar,2445,Mohanpur,801523,Agartala (M Cl),0,,,,,,village_pip
 North Eastern Circle,North East - I Region,Agartala Division,Arundhutinagar S.O,799003,PO,Delivery,West Tripura,TRIPURA,23.81177778,91.26766667,23.81177778,91.26766667,ok,16,272,6696,Sadar,2436,Dukli,272017,Badharghat (Part),0,,,,,,village_pip
@@ -403,7 +336,7 @@ North Eastern Circle,North East - I Region,Dharmanagar Division,Paiturbazar S.O,
 North Eastern Circle,North East - I Region,Dharmanagar Division,Panichowkibazar S.O,799277,PO,Non Delivery,Unakoti,TRIPURA,,,,,missing,16,655,,,,,,,,,,,,,name_district
 North Eastern Circle,North East - I Region,Dharmanagar Division,Pecharthal S.O,799263,PO,Delivery,Unakoti,TRIPURA,24.3788333,92.1598056,24.3788333,92.1598056,ok,16,270,6691,Dharmanagar,6727,Jubarajnagar,801534,Dharmanagar (NP),0,,,,,,village_pip
 North Eastern Circle,North East - I Region,Dharmanagar Division,Sonamukhi S.O (North Tripura),799280,PO,Delivery,Unakoti,TRIPURA,24.3788333,92.1598056,24.3788333,92.1598056,ok,16,270,6691,Dharmanagar,6727,Jubarajnagar,801534,Dharmanagar (NP),0,,,,,,village_pip
-North Eastern Circle,North East - I Region,Dharmanagar Division,Teliamura S.O,799205,PO,Delivery,Khowai,TRIPURA,23.84013889,91.63461111,23.84013889,91.63461111,ok,16,652,6698,Teliamura,2448,Teliamura,0, ,0,,,,,,village_pip
+North Eastern Circle,North East - I Region,Dharmanagar Division,Teliamura S.O,799205,PO,Delivery,Khowai,TRIPURA,23.84013889,91.63461111,23.84013889,91.63461111,ok,16,652,,,,,,,,,,,,,district_pip
 North Eastern Circle,North East - I Region,Dharmanagar Division,Tripura Damcherra S.O,799256,PO,Delivery,North Tripura,TRIPURA,24.1417,92.1732,24.1417,92.1732,ok,16,655,6694,Kumarghat,2422,Pecharthal,272605,Birchandranagar,103971,Birchandra Nagar,,,,,village_pip
 North Eastern Circle,North East - I Region,Agartala Division,Durjaynagar B.O,799009,BO,Delivery,West Tripura,TRIPURA,,,,,missing,16,272,,,,,,,,,,,,,name_district
 North Eastern Circle,North East - I Region,Agartala Division,Narayanpur B.O,799009,BO,Delivery,West Tripura,TRIPURA,,,,,missing,16,272,,,,,,,,,,,,,name_district
@@ -508,8 +441,8 @@ North Eastern Circle,North East - I Region,Dharmanagar Division,Dhanbilash B.O,7
 North Eastern Circle,North East - I Region,Dharmanagar Division,Maigonga B.O,799205,BO,Delivery,Khowai,TRIPURA,,,,,missing,16,652,,,,,,,,,,,,,name_district
 North Eastern Circle,North East - I Region,Dharmanagar Division,Rupacherra B.O,799205,BO,Delivery,Khowai,TRIPURA,,,,,missing,16,652,,,,,,,,,,,,,name_district
 North Eastern Circle,North East - I Region,Dharmanagar Division,Kacharicherra B.O,799256,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
-North Eastern Circle,North East - I Region,Dharmanagar Division,Karamcherra B.O,799266,BO,Delivery,Dhalai,TRIPURA,24.06562,91.993047,24.06562,91.993047,ok,16,269,6692,Longtharai Valley,2413,Manu,0, ,0,,,,,,village_pip
-North Eastern Circle,North East - I Region,Agartala Division,Abhoynagar S.O,799005,PO,Delivery,West Tripura,TRIPURA,23.845491,91.288864,23.845491,91.288864,ok,16,272,6696,Sadar,2445,Mohanpur,0, ,0,,,,,,village_pip
+North Eastern Circle,North East - I Region,Dharmanagar Division,Karamcherra B.O,799266,BO,Delivery,Dhalai,TRIPURA,24.06562,91.993047,24.06562,91.993047,ok,16,269,,,,,,,,,,,,,district_pip
+North Eastern Circle,North East - I Region,Agartala Division,Abhoynagar S.O,799005,PO,Delivery,West Tripura,TRIPURA,23.845491,91.288864,23.845491,91.288864,ok,16,272,,,,,,,,,,,,,district_pip
 North Eastern Circle,North East - I Region,Agartala Division,Salbagan S.O,799012,PO,Delivery,West Tripura,TRIPURA,23.888027,91.292465,23.888027,91.292465,ok,16,272,6689,Mohanpur,6791,Bamutia,271866,Gandhigram (CT),104422,East Gandhigram,,,,,village_pip
 North Eastern Circle,North East - I Region,Agartala Division,Anandapur S.O (South Tripura),799157,PO,Delivery,South Tripura,TRIPURA,23.5408333,91.49175,23.5408333,91.49175,ok,16,654,6693,Udaipur,2429,Matabari,272207,Radhakishorepur R.F.,254046,Raiyabari,,,,,village_pip
 North Eastern Circle,North East - I Region,Agartala Division,Beloniya S.O,799155,PO,Delivery,South Tripura,TRIPURA,23.25177778,91.45577778,23.25177778,91.45577778,ok,16,271,6687,Belonia,2425,Hrishyamukh,272286,Sarasima (Part),104113,North Sarashima,,,,,village_pip
@@ -690,7 +623,7 @@ North Eastern Circle,North East - I Region,Dharmanagar Division,Chakmaghat B.O,7
 North Eastern Circle,North East - I Region,Dharmanagar Division,Nunacherra B.O,799205,BO,Delivery,Khowai,TRIPURA,,,,,missing,16,652,,,,,,,,,,,,,name_district
 North Eastern Circle,North East - I Region,Dharmanagar Division,Khedacherra B.O,799256,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
 North Eastern Circle,North East - I Region,Agartala Division,Agartala ONGC S.O,799014,PO,Delivery,West Tripura,TRIPURA,23.79069444,91.27063889,23.79069444,91.27063889,ok,16,272,6696,Sadar,2436,Dukli,272017,Badharghat (Part),0,,,,,,village_pip
-North Eastern Circle,North East - I Region,Agartala Division,Narayanpur Bazar SO,799015,PO,Delivery,West Tripura,TRIPURA,23.909314,91.251929,23.909314,91.251929,ok,16,272,6689,Mohanpur,6791,Bamutia,271864, ,261253,Bhagalpur,,,,,village_pip
+North Eastern Circle,North East - I Region,Agartala Division,Narayanpur Bazar SO,799015,PO,Delivery,West Tripura,TRIPURA,23.909314,91.251929,23.909314,91.251929,ok,16,272,,,,,,,,,,,,,district_pip
 North Eastern Circle,North East - I Region,Agartala Division,Bishalgarh S.O,799102,PO,Delivery,Sepahijala,TRIPURA,23.67402778,91.28225,23.67402778,91.28225,ok,16,653,6699,Bishalgarh,2434,Bishalgarh,801524,Bishalgarh (NP),0,,,,,,village_pip
 North Eastern Circle,North East - I Region,Agartala Division,Kamalghat S.O,799210,PO,Delivery,West Tripura,TRIPURA,23.929796,91.336714,23.929796,91.336714,ok,16,272,6689,Mohanpur,6721,Lefunga,271860,Bodhjongnagar,254238,Bhagaban Chow. Para,,,,,village_pip
 North Eastern Circle,North East - I Region,Agartala Division,Ranirbazar S.O,799035,PO,Delivery,West Tripura,TRIPURA,23.832823,91.368358,23.832823,91.368358,ok,16,272,6679,Jirania,2439,Jirania,272002,Majlishpur (Part),254187,Madhab Bari,,,,,village_pip
@@ -773,3 +706,70 @@ North Eastern Circle,North East - I Region,Agartala Division,Bejimara B.O,799131
 North Eastern Circle,North East - I Region,Agartala Division,Fulkumari B.O,799013,BO,Delivery,Gomati,TRIPURA,,,,,missing,16,654,,,,,,,,,,,,,name_district
 North Eastern Circle,North East - I Region,Agartala Division,Jamjuri B.O,799013,BO,Delivery,Gomati,TRIPURA,,,,,missing,16,654,,,,,,,,,,,,,name_district
 North Eastern Circle,North East - I Region,Agartala Division,Lakshipati B.O,799013,BO,Delivery,Gomati,TRIPURA,,,,,missing,16,654,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,CHAKMAPARA B.O,799289,BO,Delivery,Dhalai,TRIPURA,23.759247,91.944837,23.759247,91.944837,ok,16,269,6697,Ambassa,6781,Ganganagar,272512,Tetaiya,253796,Chakma Para,,,,,village_pip
+North Eastern Circle,North East - I Region,Dharmanagar Division,BATABARI B.O,799289,BO,Delivery,Dhalai,TRIPURA,23.771933,91.788827,23.771933,91.788827,ok,16,269,6697,Ambassa,6781,Ganganagar,272516,Batabari,253806,Karma Para,,,,,village_pip
+North Eastern Circle,North East - I Region,Dharmanagar Division,Chawmanu B.O,799273,BO,Delivery,Dhalai,TRIPURA,,,,,missing,16,269,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Gobindapur B.O,799251,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Kalacherra B.O,799251,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Balicherra B.O,799262,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Fulbari B.O,799262,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Garchirampara B.O,799271,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Sakhan Serhmun B.O,799271,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Tuichama B.O,799271,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Fatikcherra B.O,799290,BO,Delivery,Unakoti,TRIPURA,,,,,missing,16,655,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,SAMARUHALA RF B.O,799290,BO,Delivery,Unakoti,TRIPURA,24.206427,91.937087,24.206427,91.937087,ok,16,655,6682,Kailashahar,6785,Chandipur,272601,Samaruhala R.F.,103983,Jubarajnagar,,,,,village_pip
+North Eastern Circle,North East - I Region,Dharmanagar Division,Mahavir T.E. B.O,799286,BO,Delivery,Dhalai,TRIPURA,,,,,missing,16,269,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Baralutma B.O,799286,BO,Delivery,Dhalai,TRIPURA,,,,,missing,16,269,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Chengkap B.O,799286,BO,Delivery,Dhalai,TRIPURA,,,,,missing,16,269,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Jamthing B.O,799286,BO,Delivery,Dhalai,TRIPURA,,,,,missing,16,269,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Jubarajnagar B.O,799254,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Paschim Radhapur B.O,799254,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Rajnagar Laxmipur B.O,799254,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Kalagong B.O,799269,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Tlangsang B.O,799269,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Konpui B.O,799269,BO,Delivery,North Tripura,TRIPURA,23.81794,92.25959,23.81794,92.25959,ok,16,270,,,,,,,,,,,,,district_pip
+North Eastern Circle,North East - I Region,Dharmanagar Division,Chhimluang B.O,799269,BO,Non Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Amtilla B.O,799261,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Premtala B.O,799261,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Rakhalgang B.O,799261,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Tarakpur B.O,799261,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Chandipur B.O,799277,BO,Delivery,Unakoti,TRIPURA,,,,,missing,16,655,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Jamtolibari B.O,799277,BO,Delivery,Unakoti,TRIPURA,,,,,missing,16,655,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Dakshin Promode L. L.Colony B.O,799203,BO,Delivery,Khowai,TRIPURA,,,,,missing,16,652,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Moharcherra B.O,799203,BO,Delivery,Khowai,TRIPURA,,,,,missing,16,652,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Singibill B.O,799285,BO,Delivery,Dhalai,TRIPURA,,,,,missing,16,269,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Laljuri East B.O,799288,BO,Delivery,Unakoti,TRIPURA,,,,,missing,16,655,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Masauli B.O,799288,BO,Delivery,Unakoti,TRIPURA,,,,,missing,16,655,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Joyasree B.O,799270,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Laljuri B.O,799270,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Suknacherra B.O,799270,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Khowai T. E B.O,799201,BO,Delivery,Khowai,TRIPURA,,,,,missing,16,652,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Kuchainala B.O,799287,BO,Delivery,Dhalai,TRIPURA,,,,,missing,16,269,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Dhumacherra B.O,799275,BO,Delivery,Dhalai,TRIPURA,,,,,missing,16,269,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Sindhukumarpara B.O,799275,BO,Delivery,Dhalai,TRIPURA,,,,,missing,16,269,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Goldharpur B.O,799279,BO,Delivery,Unakoti,TRIPURA,,,,,missing,16,655,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Kirtantali B.O,799279,BO,Delivery,Unakoti,TRIPURA,,,,,missing,16,655,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Janata College B.O,799260,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Rowabazar B.O,799260,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Andharcherra B.O,799263,BO,Delivery,Unakoti,TRIPURA,,,,,missing,16,655,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Krishnatilla B.O,799263,BO,Delivery,Unakoti,TRIPURA,,,,,missing,16,655,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Ramgunapara B.O,799263,BO,Delivery,Unakoti,TRIPURA,,,,,missing,16,655,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Algapur B.O,799253,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Bagbassa B.O,799253,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,East Kamesawar B.O,799253,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Radhapur B.O,799253,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Maharani Bus Stop B.O,799278,BO,Delivery,Dhalai,TRIPURA,,,,,missing,16,269,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Mechuria B.O,799278,BO,Delivery,Dhalai,TRIPURA,,,,,missing,16,269,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Mendihaor B.O,799278,BO,Delivery,Dhalai,TRIPURA,,,,,missing,16,269,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Bhagirathpara B.O,799284,BO,Delivery,Dhalai,TRIPURA,,,,,missing,16,269,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Bullongbassa B.O,799284,BO,Delivery,Dhalai,TRIPURA,,,,,missing,16,269,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Dalapatipara B.O,799284,BO,Delivery,Dhalai,TRIPURA,,,,,missing,16,269,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Ranipukur B.O,799284,BO,Delivery,Dhalai,TRIPURA,,,,,missing,16,269,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Balehar B.O,799280,BO,Delivery,Unakoti,TRIPURA,,,,,missing,16,655,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Pechardahar B.O,799280,BO,Delivery,Unakoti,TRIPURA,,,,,missing,16,655,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Khasiamangal B.O,799205,BO,Delivery,Khowai,TRIPURA,,,,,missing,16,652,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Mongtukupara B.O,799205,BO,Delivery,Khowai,TRIPURA,,,,,missing,16,652,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Nabakumar Rankhal Para B.O,799205,BO,Delivery,Khowai,TRIPURA,,,,,missing,16,652,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Uttar Gakulnagar B.O,799205,BO,Delivery,Khowai,TRIPURA,,,,,missing,16,652,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Narendranagar B.O,799256,BO,Delivery,North Tripura,TRIPURA,,,,,missing,16,270,,,,,,,,,,,,,name_district
+North Eastern Circle,North East - I Region,Dharmanagar Division,Chinibagan B.O,799282,BO,Delivery,Unakoti,TRIPURA,24.3788333,92.1598056,24.3788333,92.1598056,ok,16,270,6691,Dharmanagar,6727,Jubarajnagar,801534,Dharmanagar (NP),0,,,,,,village_pip

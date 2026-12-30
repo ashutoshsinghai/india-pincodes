@@ -1,22 +1,19 @@
 circlename,regionname,divisionname,officename,pincode,officetype,delivery,district_source,statename_source,latitude_raw,longitude_raw,latitude,longitude,coord_quality,state_lgd,district_lgd,subdistrict_lgd,subdistrict_name,block_lgd,block_name,village_lgd,village_name,gp_lgd,gp_name,ulb_lgd,ulb_name,ward_lgd,ward_name,match_method
 Andhra Pradesh Circle,Vijayawada Region,Vijayawada Division,ALINAKHIPALEM,521250,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
 Andhra Pradesh Circle,Vijayawada Region,Gudivada Division,Chatakai,521340,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
-Rajasthan Circle,Jodhpur Region,Jaisalmer Division,Prabhupura B.O,345024,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
+Uttar Pradesh Circle,Prayagraj Regional Office,Sultanpur Division,Kalan B.O,222101,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
 Jharkhand Circle,DivReportingCircle,Hazaribagh Division,Pindarkon,825405,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
+Telangana Circle,Hyderabad City Region,Hyderabad GPO Division,Narsingi SO,500119,PO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
 Chattisgarh Circle,DivReportingCircle,Bastar Division,Madagaon,494226,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
 Chattisgarh Circle,DivReportingCircle,Bastar Division,Sukurpal,494226,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
 Chattisgarh Circle,DivReportingCircle,Bastar Division,Bhagdewa,494226,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
 Chattisgarh Circle,DivReportingCircle,Bastar Division,Bolbola,494226,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
 Chattisgarh Circle,DivReportingCircle,Bastar Division,Borpal,494661,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
+North Eastern Circle,North East - I Region,Agartala Division,IDC Radhakishorepur HO,799120,PO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
+Telangana Circle,Hyderabad Region,Warangal Division,BANDAMPALLY,506313,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
 Himachal Pradesh Circle,DivReportingCircle,Chamba Division,Panjoh,176314,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
 Maharashtra Circle,Navi Mumbai Region,Thane Division,Zidake B.O,421302,BO,Non Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
-Uttar Pradesh Circle,Prayagraj Regional Office,Sultanpur Division,Kalan B.O,222101,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
 North Eastern Circle,North East - I Region,Mizoram Division,ZORAM MEDICAL COLLEGE BO,796005,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
-Telangana Circle,Hyderabad City Region,Hyderabad GPO Division,Narsingi SO,500119,PO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
-Maharashtra Circle,Pune Region,Pune Moffusil Division,Cod Dehu Road,412101,BO,Non Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
-North Eastern Circle,North East - I Region,Agartala Division,IDC Radhakishorepur HO,799120,PO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
-Rajasthan Circle,Ajmer Region,Dungarpur Division,Naugama B.O,327603,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
-Telangana Circle,Hyderabad Region,Warangal Division,BANDAMPALLY,506313,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
 Andhra Pradesh Circle,Visakhapatnam Region,Amalapuram Division,Bellampudi B.O,533240,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
 Chattisgarh Circle,,Bastar Division,Alampalli B.O,494111,BO,Delivery,,,18.416801,81282380.0,,,out_of_india,,,,,,,,,,,,,,,unmatched
 Chattisgarh Circle,DivReportingCircle,Bastar Division,Sirsikalar,494226,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
@@ -28,17 +25,25 @@ Chattisgarh Circle,DivReportingCircle,Bastar Division,Kalmanar,494661,BO,Deliver
 Chattisgarh Circle,DivReportingCircle,Bastar Division,Kundla,494661,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
 Chattisgarh Circle,DivReportingCircle,Bastar Division,Pangud,494661,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
 Bihar Circle,East Region Bhagalpur,Nawadha Division,Kumbhi BO,805104,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
+Maharashtra Circle,Pune Region,Pune Moffusil Division,Cod Dehu Road,412101,BO,Non Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
+Rajasthan Circle,Ajmer Region,Dungarpur Division,Naugama B.O,327603,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
 Rajasthan Circle,Jodhpur Region,Sirohi Division,Pathmeda BO,343041,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
 Jharkhand Circle,DivReportingCircle,Hazaribagh Division,Dohakatu,825101,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
 North Eastern Circle,North East - I Region,Mizoram Division,SALEM VENG BO,796005,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
 North Eastern Circle,North East - I Region,Mizoram Division,MIMBUNG,796290,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
+Madhya Pradesh Circle,DivReportingCircle,Morena Division,Rawatpura sarkar ashram B.o,477450,BO,Delivery,,,,77.10655556,,,missing,,,,,,,,,,,,,,,unmatched
 Uttar Pradesh Circle,Prayagraj Regional Office,Sultanpur Division,Bangaondih B.O,222101,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
 Uttar Pradesh Circle,Prayagraj Regional Office,Sultanpur Division,Bhelara B.O,222101,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
 Uttar Pradesh Circle,Prayagraj Regional Office,Sultanpur Division,Rupaipur B.O,222101,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
 Uttar Pradesh Circle,Prayagraj Regional Office,Sultanpur Division,Bangawadeeh B.O,228172,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
 Tamilnadu Circle,Central Region Trichirapalli,Tiruchirapalli Division,Sirukadambur B.O.,621714,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
-Madhya Pradesh Circle,DivReportingCircle,Morena Division,Rawatpura sarkar ashram B.o,477450,BO,Delivery,,,,77.10655556,,,missing,,,,,,,,,,,,,,,unmatched
+Rajasthan Circle,Jodhpur Region,Nagaur Division,Gonarda B.O,341521,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
+Rajasthan Circle,Jodhpur Region,Nagaur Division,Hanuman Nagar,341029,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
+Rajasthan Circle,Jodhpur Region,Sirohi Division,Palri Solankiyan BO,343041,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
 Maharashtra Circle,Mumbai Region,Mumbai City West Division,Delisle Road PO,400113,PO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
+Uttarakhand Circle,DivReportingCircle,Dehradun Division,Bhanjra B.O.,248165,BO,Delivery,,,30.599113,,,,missing,,,,,,,,,,,,,,,unmatched
+Uttar Pradesh Circle,Prayagraj Regional Office,Sultanpur Division,Harpur B.O,222101,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
+Uttar Pradesh Circle,Prayagraj Regional Office,Sultanpur Division,Kalan B.O,228172,BO,Delivery,,,31.046626,30.85453,,,out_of_india,,,,,,,,,,,,,,,unmatched
 Telangana Circle,Hyderabad Region,Adilabad Division,GADIGUDA SO,504314,PO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
 Telangana Circle,Hyderabad Region,Adilabad Division,BEJJUR SO,504300,PO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
 Andhra Pradesh Circle,Vijayawada Region,Nellore Division,B.C. Colony BO,524228,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
@@ -53,21 +58,15 @@ Chattisgarh Circle,DivReportingCircle,Bastar Division,Kerlapal,494661,BO,Deliver
 Chattisgarh Circle,DivReportingCircle,Bastar Division,Brehbeda,494661,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
 Chattisgarh Circle,DivReportingCircle,Bastar Division,Aadnar,494661,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
 Telangana Circle,Hyderabad City Region,Sangareddy Division,Kambalpally BO,502306,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
-Rajasthan Circle,Jodhpur Region,Nagaur Division,Gonarda B.O,341521,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
-Rajasthan Circle,Jodhpur Region,Nagaur Division,Hanuman Nagar,341029,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
-Rajasthan Circle,Jodhpur Region,Sirohi Division,Palri Solankiyan BO,343041,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
+Assam Circle,DivReportingCircle,Guwahati Division,NDC Guwahati,781041,PO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
+Bihar Circle,,Nalanda Division,Daniyawan SO,801308,PO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
 Telangana Circle,Hyderabad Region,Warangal Division,KOTHAPALLE,506313,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
-Uttarakhand Circle,DivReportingCircle,Dehradun Division,Bhanjra B.O.,248165,BO,Delivery,,,30.599113,,,,missing,,,,,,,,,,,,,,,unmatched
+North Eastern Circle,North East - I Region,Agartala Division,IDC Agartala,799001,PO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
 Telangana Circle,Hyderabad City Region,Medak Division,Mubaraspur B.O,502247,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
 Telangana Circle,Hyderabad City Region,Medak Division,KCR NAGAR BO,502267,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
-Uttar Pradesh Circle,Prayagraj Regional Office,Sultanpur Division,Harpur B.O,222101,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
-Uttar Pradesh Circle,Prayagraj Regional Office,Sultanpur Division,Kalan B.O,228172,BO,Delivery,,,31.046626,30.85453,,,out_of_india,,,,,,,,,,,,,,,unmatched
 Jharkhand Circle,DivReportingCircle,Gumla Division,GHAGHRA BO,835231,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
 Jharkhand Circle,DivReportingCircle,B.Deoghar Division,Gopalpur BO,815351,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
 Jharkhand Circle,DivReportingCircle,B.Deoghar Division,Sangajuri BO,815355,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
-Assam Circle,DivReportingCircle,Guwahati Division,NDC Guwahati,781041,PO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
-Bihar Circle,,Nalanda Division,Daniyawan SO,801308,PO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
-North Eastern Circle,North East - I Region,Agartala Division,IDC Agartala,799001,PO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
 Jharkhand Circle,DivReportingCircle,Hazaribagh Division,Bijaiya,825413,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
 Jharkhand Circle,DivReportingCircle,Hazaribagh Division,Jageshwar,829134,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
 North Eastern Circle,North East - I Region,Mizoram Division,BUANGPUI,796186,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
@@ -112,3 +111,4 @@ Haryana Circle,,Faridabad Division,PYALA BO,121004,BO,Delivery,,,,,,,missing,,,,
 Jammu Kashmir Circle,Srinagar HQ Region,Srinagar Division,Kralnewa,193411,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
 Jharkhand Circle,DivReportingCircle,Hazaribagh Division,Barughutu,825314,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
 Maharashtra Circle,Pune Region,Ahmednagar Division,Siddhatek B.O,414403,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched
+Rajasthan Circle,Jodhpur Region,Jaisalmer Division,Prabhupura B.O,345024,BO,Delivery,,,,,,,missing,,,,,,,,,,,,,,,unmatched

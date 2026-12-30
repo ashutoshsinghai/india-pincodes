@@ -1,46 +1,4 @@
 circlename,regionname,divisionname,officename,pincode,officetype,delivery,district_source,statename_source,latitude_raw,longitude_raw,latitude,longitude,coord_quality,state_lgd,district_lgd,subdistrict_lgd,subdistrict_name,block_lgd,block_name,village_lgd,village_name,gp_lgd,gp_name,ulb_lgd,ulb_name,ward_lgd,ward_name,match_method
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Drakshi,790102,BO,Delivery,EAST KAMENG,ARUNACHAL PRADESH,27.3244538,92.472168,27.3244538,92.472168,ok,12,242,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Rapung,790102,BO,Delivery,EAST KAMENG,ARUNACHAL PRADESH,27.3030009,92.481532,27.3030009,92.481532,ok,12,242,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Pakke Camp,790102,BO,Delivery,EAST KAMENG,ARUNACHAL PRADESH,27.3345245,92.5846193,27.3345245,92.5846193,ok,12,242,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Tabri,790102,BO,Delivery,EAST KAMENG,ARUNACHAL PRADESH,27.311096,93.316344,27.311096,93.316344,ok,12,237,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Dafri,790102,BO,Delivery,EAST KAMENG,ARUNACHAL PRADESH,27.3132899,93.66408,27.3132899,93.66408,ok,12,786,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Ligwa Gyadi,790102,BO,Delivery,EAST KAMENG,ARUNACHAL PRADESH,27.3033149,93.7323,27.3033149,93.7323,ok,12,237,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Richi Lamgu,790102,BO,Delivery,EAST KAMENG,ARUNACHAL PRADESH,27.2740666,93.712824,27.2740666,93.712824,ok,12,237,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Loto Yangfo,790102,BO,Delivery,EAST KAMENG,ARUNACHAL PRADESH,27.445924,93.44183,27.445924,93.44183,ok,12,237,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Namta Yangfo,790102,BO,Delivery,EAST KAMENG,ARUNACHAL PRADESH,27.426158,93.38793,27.426158,93.38793,ok,12,237,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Veo,790102,BO,Delivery,EAST KAMENG,ARUNACHAL PRADESH,27.4319029,93.1315,27.4319029,93.1315,ok,12,231,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Yealing B.O,792111,BO,Delivery,LOHIT,ARUNACHAL PRADESH,27.8732143,95.9134332,27.8732143,95.9134332,ok,12,234,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Kitpi B.O,790104,BO,Delivery,TAWANG,ARUNACHAL PRADESH,27.5884513,91.8722767,27.5884513,91.8722767,ok,12,238,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Langbutse,790104,BO,Delivery,TAWANG,ARUNACHAL PRADESH,27.3602126,91.5333616,27.3602126,91.5333616,ok,12,238,,,,,,,,,,,,,name_district
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Ditching,790116,BO,Delivery,WEST KAMENG,ARUNACHAL PRADESH,27.1633053,92.303942,27.1633053,92.303942,ok,12,242,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Maraka,790116,BO,Delivery,WEST KAMENG,ARUNACHAL PRADESH,27.1511851,92.3926093,27.1511851,92.3926093,ok,12,242,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Lohitpur B.O,792001,BO,Delivery,LOHIT,ARUNACHAL PRADESH,28.0049718,96.20723,28.0049718,96.20723,ok,12,234,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Tezu Covt.College B.O,792001,BO,Delivery,LOHIT,ARUNACHAL PRADESH,27.94268,96.1530131,27.94268,96.1530131,ok,12,234,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Changliang,792001,BO,Delivery,LOHIT,ARUNACHAL PRADESH,27.5717031,96.1452571,27.5717031,96.1452571,ok,12,229,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Liago,792001,BO,Delivery,LOHIT,ARUNACHAL PRADESH,27.5448126,96.1412421,27.5448126,96.1412421,ok,12,229,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Gelling B.O,791105,BO,Delivery,UPPER SIANG,ARUNACHAL PRADESH,29.0900193,94.9656023,29.0900193,94.9656023,ok,12,240,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Migging B.O,791105,BO,Delivery,UPPER SIANG,ARUNACHAL PRADESH,28.846669,94.7345788,28.846669,94.7345788,ok,12,240,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Bomdo,791105,BO,Delivery,UPPER SIANG,ARUNACHAL PRADESH,28.458138,94.5349234,28.458138,94.5349234,ok,12,679,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Gandhigram B.O,792055,BO,Delivery,CHANGLANG,ARUNACHAL PRADESH,27.2784373,96.8905844,27.2784373,96.8905844,ok,12,229,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Geku B.O,791002,BO,Delivery,UPPER SIANG,ARUNACHAL PRADESH,28.4190939,95.086638,28.4190939,95.086638,ok,12,240,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Karko B.O,791002,BO,Delivery,UPPER SIANG,ARUNACHAL PRADESH,28.5931334,94.996082,28.5931334,94.996082,ok,12,240,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Komkar(Sizer),791002,BO,Delivery,UPPER SIANG,ARUNACHAL PRADESH,28.295507,95.644773,28.295507,95.644773,ok,12,235,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Ramku,791002,BO,Delivery,UPPER SIANG,ARUNACHAL PRADESH,28.251607,95.522373,28.251607,95.522373,ok,12,232,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Sumsing,791002,BO,Delivery,UPPER SIANG,ARUNACHAL PRADESH,28.2159918,95.72485,28.2159918,95.72485,ok,12,235,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Peki-Modi,791002,BO,Delivery,UPPER SIANG,ARUNACHAL PRADESH,28.342059,95.165704,28.342059,95.165704,ok,12,240,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Jeru,791002,BO,Delivery,UPPER SIANG,ARUNACHAL PRADESH,28.151512,95.1219354,28.151512,95.1219354,ok,12,679,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Katan H.Q.,791002,BO,Delivery,UPPER SIANG,ARUNACHAL PRADESH,28.1828667,95.104253,28.1828667,95.104253,ok,12,679,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Godak B.O,791120,BO,Delivery,LOWER SUBANSIRI,ARUNACHAL PRADESH,27.7834834,94.1863435,27.7834834,94.1863435,ok,12,718,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Hija B.O,791120,BO,Delivery,LOWER SUBANSIRI,ARUNACHAL PRADESH,27.5998441,27.5998441,,,out_of_india,12,236,,,,,,,,,,,,,name_district
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Raga B.O,791120,BO,Delivery,KAMLE,ARUNACHAL PRADESH,27.8001495,94.073395,27.8001495,94.073395,ok,12,718,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,HONG B.O,791120,BO,Delivery,LOWER SUBANSIRI,ARUNACHAL PRADESH,27.557693,93.84824,27.557693,93.84824,ok,12,236,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Hong - I,791120,BO,Delivery,LOWER SUBANSIRI,ARUNACHAL PRADESH,27.2020717,96.2225741,27.2020717,96.2225741,ok,12,236,,,,,,,,,,,,,name_district
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Kugitago,791120,BO,Delivery,LOWER SUBANSIRI,ARUNACHAL PRADESH,27.3334323,93.375184,27.3334323,93.375184,ok,12,237,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Dem - I,791120,BO,Delivery,LOWER SUBANSIRI,ARUNACHAL PRADESH,27.364881,93.3853743,27.364881,93.3853743,ok,12,237,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Dem - III,791120,BO,Delivery,LOWER SUBANSIRI,ARUNACHAL PRADESH,27.3612449,93.3944748,27.3612449,93.3944748,ok,12,237,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Bello,791120,BO,Delivery,LOWER SUBANSIRI,ARUNACHAL PRADESH,27.2926891,93.3548574,27.2926891,93.3548574,ok,12,237,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Radum,791120,BO,Delivery,LOWER SUBANSIRI,ARUNACHAL PRADESH,27.5124764,93.5928802,27.5124764,93.5928802,ok,12,786,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Rintam,791120,BO,Delivery,LOWER SUBANSIRI,ARUNACHAL PRADESH,27.4843751,93.5546045,27.4843751,93.5546045,ok,12,237,,,,,,,,,,,,,district_pip
 Assam Circle,Dibrugarh Region,Tinsukia Division,Kukuremara B.O,786158,BO,Delivery,TINSUKIA,ASSAM,27.99,95.79,27.99,95.79,ok,12,235,,,,,,,,,,,,,district_pip
 Assam Circle,Dibrugarh Region,Tinsukia Division,Hahkhati B.O,786154,BO,Delivery,TINSUKIA,ASSAM,27.29,92.42,27.29,92.42,ok,12,242,,,,,,,,,,,,,district_pip
 Assam Circle,Dibrugarh Region,Tinsukia Division,Saikhowaghat S.O,786154,PO,Delivery,TINSUKIA,ASSAM,27.291,92.4243,27.291,92.4243,ok,12,242,,,,,,,,,,,,,district_pip
@@ -53,6 +11,11 @@ North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Namsai S.O,79
 North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Ranga Nadi Project S.O,791119,PO,Delivery,LOWER SUBANSIRI,ARUNACHAL PRADESH,27.390838,93.56794,27.390838,93.56794,ok,12,786,,,,,,,,,,,,,district_pip
 North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Tenga Market S.O,790116,PO,Delivery,WEST KAMENG,ARUNACHAL PRADESH,27.292854,92.497434,27.292854,92.497434,ok,12,242,,,,,,,,,,,,,district_pip
 North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,BOLENG SO,791004,PO,Delivery,PAPUM PARE,ARUNACHAL PRADESH,28.3361746,94.9616457,28.3361746,94.9616457,ok,12,679,,,,,,,,,,,,,district_pip
+Assam Circle,Dibrugarh Region,Dibrugarh Division,Talem B.O,787061,BO,Delivery,DHEMAJI,ASSAM,27.71,94.72,27.71,94.72,ok,12,719,,,,,,,,,,,,,district_pip
+Assam Circle,Dibrugarh Region,Dibrugarh Division,Dhunaguri Borgaya Deori Gaon B.O,787110,BO,Delivery,DHEMAJI,ASSAM,27.71,94.67,27.71,94.67,ok,12,719,,,,,,,,,,,,,district_pip
+Assam Circle,Dibrugarh Region,Tinsukia Division,Aroimuria B.O,786154,BO,Delivery,TINSUKIA,ASSAM,27.29,92.42,27.29,92.42,ok,12,242,,,,,,,,,,,,,district_pip
+Assam Circle,Dibrugarh Region,Tinsukia Division,Hatighuli B.O,786154,BO,Delivery,TINSUKIA,ASSAM,27.29,92.42,27.29,92.42,ok,12,242,,,,,,,,,,,,,district_pip
+Assam Circle,Dibrugarh Region,Tinsukia Division,Megela B.O,786154,BO,Delivery,TINSUKIA,ASSAM,27.29,92.42,27.29,92.42,ok,12,242,,,,,,,,,,,,,district_pip
 North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Bagra B.O,791001,BO,Delivery,WEST SIANG,ARUNACHAL PRADESH,28.0638728,94.7564477,28.0638728,94.7564477,ok,12,243,,,,,,,,,,,,,district_pip
 North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Darak B.O,791001,BO,Delivery,WEST SIANG,ARUNACHAL PRADESH,28.1637532,94.805408,28.1637532,94.805408,ok,12,243,,,,,,,,,,,,,district_pip
 North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Kaying B.O,791001,BO,Delivery,SIANG,ARUNACHAL PRADESH,28.4533385,94.6686075,28.4533385,94.6686075,ok,12,679,,,,,,,,,,,,,district_pip
@@ -254,11 +217,6 @@ North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Chakbang,7911
 North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,De - Dolo,791114,BO,Delivery,PAPUM PARE,ARUNACHAL PRADESH,27.1258964,93.2349776,27.1258964,93.2349776,ok,12,237,,,,,,,,,,,,,district_pip
 North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Bobia,791114,BO,Delivery,PAPUM PARE,ARUNACHAL PRADESH,27.1239244,93.2256127,27.1239244,93.2256127,ok,12,237,,,,,,,,,,,,,district_pip
 North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Ressing,791114,BO,Delivery,PAPUM PARE,ARUNACHAL PRADESH,27.1514782,93.2043238,27.1514782,93.2043238,ok,12,723,,,,,,,,,,,,,district_pip
-Assam Circle,Dibrugarh Region,Dibrugarh Division,Talem B.O,787061,BO,Delivery,DHEMAJI,ASSAM,27.71,94.72,27.71,94.72,ok,12,719,,,,,,,,,,,,,district_pip
-Assam Circle,Dibrugarh Region,Dibrugarh Division,Dhunaguri Borgaya Deori Gaon B.O,787110,BO,Delivery,DHEMAJI,ASSAM,27.71,94.67,27.71,94.67,ok,12,719,,,,,,,,,,,,,district_pip
-Assam Circle,Dibrugarh Region,Tinsukia Division,Aroimuria B.O,786154,BO,Delivery,TINSUKIA,ASSAM,27.29,92.42,27.29,92.42,ok,12,242,,,,,,,,,,,,,district_pip
-Assam Circle,Dibrugarh Region,Tinsukia Division,Hatighuli B.O,786154,BO,Delivery,TINSUKIA,ASSAM,27.29,92.42,27.29,92.42,ok,12,242,,,,,,,,,,,,,district_pip
-Assam Circle,Dibrugarh Region,Tinsukia Division,Megela B.O,786154,BO,Delivery,TINSUKIA,ASSAM,27.29,92.42,27.29,92.42,ok,12,242,,,,,,,,,,,,,district_pip
 North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Bene B.O,791001,BO,Delivery,WEST SIANG,ARUNACHAL PRADESH,28.1948772,94.7160922,28.1948772,94.7160922,ok,12,243,,,,,,,,,,,,,district_pip
 North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Kombo B.O,791001,BO,Delivery,WEST SIANG,ARUNACHAL PRADESH,28.1217473,94.8332986,28.1217473,94.8332986,ok,12,243,,,,,,,,,,,,,district_pip
 North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Yomcha B.O,791001,BO,Delivery,WEST SIANG,ARUNACHAL PRADESH,28.1308455,94.5713731,28.1308455,94.5713731,ok,12,243,,,,,,,,,,,,,district_pip
@@ -435,19 +393,6 @@ North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Pakoti,790102
 North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Nyari Welly Model Village,790102,BO,Delivery,EAST KAMENG,ARUNACHAL PRADESH,27.2227473,93.240236,27.2227473,93.240236,ok,12,237,,,,,,,,,,,,,district_pip
 North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Sachung,790102,BO,Delivery,EAST KAMENG,ARUNACHAL PRADESH,27.3657701,92.4413495,27.3657701,92.4413495,ok,12,242,,,,,,,,,,,,,district_pip
 North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Tawe,790102,BO,Delivery,EAST KAMENG,ARUNACHAL PRADESH,27.3734658,92.4449902,27.3734658,92.4449902,ok,12,242,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Anini S.O,792101,PO,Delivery,DIBANG VALLEY,ARUNACHAL PRADESH,28.13655,95.13655,28.13655,95.13655,ok,12,679,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Chowkham S.O,792102,PO,Delivery,NAMSAI,ARUNACHAL PRADESH,27.794615,96.40631,27.794615,96.40631,ok,12,234,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Daporijo S.O,791122,PO,Delivery,UPPER SUBANSIRI,ARUNACHAL PRADESH,27.98591667,94.2265,27.98591667,94.2265,ok,12,241,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Dirang S.O,790101,PO,Delivery,WEST KAMENG,ARUNACHAL PRADESH,27.292854,92.497434,27.292854,92.497434,ok,12,242,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Doimukh S.O,791112,PO,Delivery,PAPUM PARE,ARUNACHAL PRADESH,27.14525,93.75211111,27.14525,93.75211111,ok,12,237,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Jairampur S.O (Changlang),792121,PO,Delivery,CHANGLANG,ARUNACHAL PRADESH,27.137693,95.739659,27.137693,95.739659,ok,12,229,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Kimin S.O,791121,PO,Delivery,PAPUM PARE,ARUNACHAL PRADESH,27.0990278,93.6263333,27.0990278,93.6263333,ok,12,237,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Longding S.O,792131,PO,Delivery,LONGDING,ARUNACHAL PRADESH,27.169426,95.569224,27.169426,95.569224,ok,12,239,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Mechuka S.O,791003,PO,Delivery,SHI YOMI,ARUNACHAL PRADESH,28.173344,94.76532,28.173344,94.76532,ok,12,243,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Naharlagun S.O,791110,PO,Delivery,PAPUM PARE,ARUNACHAL PRADESH,27.10583333,93.69308333,27.10583333,93.69308333,ok,12,237,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Tawang S.O,790104,PO,Delivery,TAWANG,ARUNACHAL PRADESH,27.59230556,91.87488889,27.59230556,91.87488889,ok,12,238,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Tezu S.O,792001,PO,Delivery,LOHIT,ARUNACHAL PRADESH,27.92247222,96.16880556,27.92247222,96.16880556,ok,12,234,,,,,,,,,,,,,district_pip
-North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,KHARSANG SO,792124,PO,Delivery,PAPUM PARE,ARUNACHAL PRADESH,27.4156,95.9989,27.4156,95.9989,ok,12,229,,,,,,,,,,,,,district_pip
 North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Nabalang,790102,BO,Delivery,EAST KAMENG,ARUNACHAL PRADESH,27.3300245,92.4751145,27.3300245,92.4751145,ok,12,242,,,,,,,,,,,,,district_pip
 North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Jawa Camp,790102,BO,Delivery,EAST KAMENG,ARUNACHAL PRADESH,27.3533498,93.11531,27.3533498,93.11531,ok,12,231,,,,,,,,,,,,,district_pip
 North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Paksa,790102,BO,Delivery,EAST KAMENG,ARUNACHAL PRADESH,27.3222793,92.535569,27.3222793,92.535569,ok,12,242,,,,,,,,,,,,,district_pip
@@ -483,6 +428,19 @@ North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Pistana H.Q.,
 North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Yom,791120,BO,Delivery,LOWER SUBANSIRI,ARUNACHAL PRADESH,27.4643982,93.5513634,27.4643982,93.5513634,ok,12,237,,,,,,,,,,,,,district_pip
 North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Leporiang H.Q.,791114,BO,Delivery,PAPUM PARE,ARUNACHAL PRADESH,27.1357721,93.2015191,27.1357721,93.2015191,ok,12,723,,,,,,,,,,,,,district_pip
 North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Raik,791114,BO,Delivery,PAPUM PARE,ARUNACHAL PRADESH,27.1335219,93.1933318,27.1335219,93.1933318,ok,12,723,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Anini S.O,792101,PO,Delivery,DIBANG VALLEY,ARUNACHAL PRADESH,28.13655,95.13655,28.13655,95.13655,ok,12,679,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Chowkham S.O,792102,PO,Delivery,NAMSAI,ARUNACHAL PRADESH,27.794615,96.40631,27.794615,96.40631,ok,12,234,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Daporijo S.O,791122,PO,Delivery,UPPER SUBANSIRI,ARUNACHAL PRADESH,27.98591667,94.2265,27.98591667,94.2265,ok,12,241,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Dirang S.O,790101,PO,Delivery,WEST KAMENG,ARUNACHAL PRADESH,27.292854,92.497434,27.292854,92.497434,ok,12,242,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Doimukh S.O,791112,PO,Delivery,PAPUM PARE,ARUNACHAL PRADESH,27.14525,93.75211111,27.14525,93.75211111,ok,12,237,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Jairampur S.O (Changlang),792121,PO,Delivery,CHANGLANG,ARUNACHAL PRADESH,27.137693,95.739659,27.137693,95.739659,ok,12,229,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Kimin S.O,791121,PO,Delivery,PAPUM PARE,ARUNACHAL PRADESH,27.0990278,93.6263333,27.0990278,93.6263333,ok,12,237,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Longding S.O,792131,PO,Delivery,LONGDING,ARUNACHAL PRADESH,27.169426,95.569224,27.169426,95.569224,ok,12,239,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Mechuka S.O,791003,PO,Delivery,SHI YOMI,ARUNACHAL PRADESH,28.173344,94.76532,28.173344,94.76532,ok,12,243,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Naharlagun S.O,791110,PO,Delivery,PAPUM PARE,ARUNACHAL PRADESH,27.10583333,93.69308333,27.10583333,93.69308333,ok,12,237,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Tawang S.O,790104,PO,Delivery,TAWANG,ARUNACHAL PRADESH,27.59230556,91.87488889,27.59230556,91.87488889,ok,12,238,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Tezu S.O,792001,PO,Delivery,LOHIT,ARUNACHAL PRADESH,27.92247222,96.16880556,27.92247222,96.16880556,ok,12,234,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,KHARSANG SO,792124,PO,Delivery,PAPUM PARE,ARUNACHAL PRADESH,27.4156,95.9989,27.4156,95.9989,ok,12,229,,,,,,,,,,,,,district_pip
 North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Itanagar H.O,791111,HO,Delivery,PAPUM PARE,ARUNACHAL PRADESH,27.09902778,93.62633333,27.09902778,93.62633333,ok,12,237,,,,,,,,,,,,,district_pip
 Assam Circle,Dibrugarh Region,Dibrugarh Division,Dikrong S.O,784164,PO,Delivery,LAKHIMPUR,ASSAM,27.0558,93.5222,27.0558,93.5222,ok,12,237,,,,,,,,,,,,,district_pip
 Assam Circle,Dibrugarh Region,Tinsukia Division,Tipong S.O,786179,PO,Delivery,TINSUKIA,ASSAM,27.1944,95.565,27.1944,95.565,ok,12,239,,,,,,,,,,,,,district_pip
@@ -1062,3 +1020,45 @@ North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Talomsima,790
 North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Richukrong H.Q.,790102,BO,Delivery,EAST KAMENG,ARUNACHAL PRADESH,27.225525,92.4929791,27.225525,92.4929791,ok,12,242,,,,,,,,,,,,,district_pip
 North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Kafla,790102,BO,Delivery,EAST KAMENG,ARUNACHAL PRADESH,27.1818742,92.5640279,27.1818742,92.5640279,ok,12,242,,,,,,,,,,,,,district_pip
 North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Champing,790102,BO,Delivery,EAST KAMENG,ARUNACHAL PRADESH,27.1638744,92.5521288,27.1638744,92.5521288,ok,12,242,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Drakshi,790102,BO,Delivery,EAST KAMENG,ARUNACHAL PRADESH,27.3244538,92.472168,27.3244538,92.472168,ok,12,242,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Rapung,790102,BO,Delivery,EAST KAMENG,ARUNACHAL PRADESH,27.3030009,92.481532,27.3030009,92.481532,ok,12,242,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Pakke Camp,790102,BO,Delivery,EAST KAMENG,ARUNACHAL PRADESH,27.3345245,92.5846193,27.3345245,92.5846193,ok,12,242,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Tabri,790102,BO,Delivery,EAST KAMENG,ARUNACHAL PRADESH,27.311096,93.316344,27.311096,93.316344,ok,12,237,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Dafri,790102,BO,Delivery,EAST KAMENG,ARUNACHAL PRADESH,27.3132899,93.66408,27.3132899,93.66408,ok,12,786,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Ligwa Gyadi,790102,BO,Delivery,EAST KAMENG,ARUNACHAL PRADESH,27.3033149,93.7323,27.3033149,93.7323,ok,12,237,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Richi Lamgu,790102,BO,Delivery,EAST KAMENG,ARUNACHAL PRADESH,27.2740666,93.712824,27.2740666,93.712824,ok,12,237,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Loto Yangfo,790102,BO,Delivery,EAST KAMENG,ARUNACHAL PRADESH,27.445924,93.44183,27.445924,93.44183,ok,12,237,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Namta Yangfo,790102,BO,Delivery,EAST KAMENG,ARUNACHAL PRADESH,27.426158,93.38793,27.426158,93.38793,ok,12,237,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Veo,790102,BO,Delivery,EAST KAMENG,ARUNACHAL PRADESH,27.4319029,93.1315,27.4319029,93.1315,ok,12,231,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Yealing B.O,792111,BO,Delivery,LOHIT,ARUNACHAL PRADESH,27.8732143,95.9134332,27.8732143,95.9134332,ok,12,234,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Kitpi B.O,790104,BO,Delivery,TAWANG,ARUNACHAL PRADESH,27.5884513,91.8722767,27.5884513,91.8722767,ok,12,238,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Langbutse,790104,BO,Delivery,TAWANG,ARUNACHAL PRADESH,27.3602126,91.5333616,27.3602126,91.5333616,ok,12,238,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Ditching,790116,BO,Delivery,WEST KAMENG,ARUNACHAL PRADESH,27.1633053,92.303942,27.1633053,92.303942,ok,12,242,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Maraka,790116,BO,Delivery,WEST KAMENG,ARUNACHAL PRADESH,27.1511851,92.3926093,27.1511851,92.3926093,ok,12,242,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Lohitpur B.O,792001,BO,Delivery,LOHIT,ARUNACHAL PRADESH,28.0049718,96.20723,28.0049718,96.20723,ok,12,234,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Tezu Covt.College B.O,792001,BO,Delivery,LOHIT,ARUNACHAL PRADESH,27.94268,96.1530131,27.94268,96.1530131,ok,12,234,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Changliang,792001,BO,Delivery,LOHIT,ARUNACHAL PRADESH,27.5717031,96.1452571,27.5717031,96.1452571,ok,12,229,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Liago,792001,BO,Delivery,LOHIT,ARUNACHAL PRADESH,27.5448126,96.1412421,27.5448126,96.1412421,ok,12,229,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Gelling B.O,791105,BO,Delivery,UPPER SIANG,ARUNACHAL PRADESH,29.0900193,94.9656023,29.0900193,94.9656023,ok,12,240,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Migging B.O,791105,BO,Delivery,UPPER SIANG,ARUNACHAL PRADESH,28.846669,94.7345788,28.846669,94.7345788,ok,12,240,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Bomdo,791105,BO,Delivery,UPPER SIANG,ARUNACHAL PRADESH,28.458138,94.5349234,28.458138,94.5349234,ok,12,679,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Gandhigram B.O,792055,BO,Delivery,CHANGLANG,ARUNACHAL PRADESH,27.2784373,96.8905844,27.2784373,96.8905844,ok,12,229,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Geku B.O,791002,BO,Delivery,UPPER SIANG,ARUNACHAL PRADESH,28.4190939,95.086638,28.4190939,95.086638,ok,12,240,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Karko B.O,791002,BO,Delivery,UPPER SIANG,ARUNACHAL PRADESH,28.5931334,94.996082,28.5931334,94.996082,ok,12,240,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Komkar(Sizer),791002,BO,Delivery,UPPER SIANG,ARUNACHAL PRADESH,28.295507,95.644773,28.295507,95.644773,ok,12,235,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Ramku,791002,BO,Delivery,UPPER SIANG,ARUNACHAL PRADESH,28.251607,95.522373,28.251607,95.522373,ok,12,232,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Sumsing,791002,BO,Delivery,UPPER SIANG,ARUNACHAL PRADESH,28.2159918,95.72485,28.2159918,95.72485,ok,12,235,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Peki-Modi,791002,BO,Delivery,UPPER SIANG,ARUNACHAL PRADESH,28.342059,95.165704,28.342059,95.165704,ok,12,240,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Jeru,791002,BO,Delivery,UPPER SIANG,ARUNACHAL PRADESH,28.151512,95.1219354,28.151512,95.1219354,ok,12,679,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Katan H.Q.,791002,BO,Delivery,UPPER SIANG,ARUNACHAL PRADESH,28.1828667,95.104253,28.1828667,95.104253,ok,12,679,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Godak B.O,791120,BO,Delivery,LOWER SUBANSIRI,ARUNACHAL PRADESH,27.7834834,94.1863435,27.7834834,94.1863435,ok,12,718,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Hija B.O,791120,BO,Delivery,LOWER SUBANSIRI,ARUNACHAL PRADESH,27.5998441,27.5998441,,,out_of_india,12,236,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Raga B.O,791120,BO,Delivery,KAMLE,ARUNACHAL PRADESH,27.8001495,94.073395,27.8001495,94.073395,ok,12,718,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,HONG B.O,791120,BO,Delivery,LOWER SUBANSIRI,ARUNACHAL PRADESH,27.557693,93.84824,27.557693,93.84824,ok,12,236,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Hong - I,791120,BO,Delivery,LOWER SUBANSIRI,ARUNACHAL PRADESH,27.2020717,96.2225741,27.2020717,96.2225741,ok,12,236,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Kugitago,791120,BO,Delivery,LOWER SUBANSIRI,ARUNACHAL PRADESH,27.3334323,93.375184,27.3334323,93.375184,ok,12,237,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Dem - I,791120,BO,Delivery,LOWER SUBANSIRI,ARUNACHAL PRADESH,27.364881,93.3853743,27.364881,93.3853743,ok,12,237,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Dem - III,791120,BO,Delivery,LOWER SUBANSIRI,ARUNACHAL PRADESH,27.3612449,93.3944748,27.3612449,93.3944748,ok,12,237,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Bello,791120,BO,Delivery,LOWER SUBANSIRI,ARUNACHAL PRADESH,27.2926891,93.3548574,27.2926891,93.3548574,ok,12,237,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Radum,791120,BO,Delivery,LOWER SUBANSIRI,ARUNACHAL PRADESH,27.5124764,93.5928802,27.5124764,93.5928802,ok,12,786,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Arunachal Pradesh Division,Rintam,791120,BO,Delivery,LOWER SUBANSIRI,ARUNACHAL PRADESH,27.4843751,93.5546045,27.4843751,93.5546045,ok,12,237,,,,,,,,,,,,,district_pip

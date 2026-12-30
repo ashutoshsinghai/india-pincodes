@@ -11,6 +11,21 @@ Assam Circle,Dibrugarh Region,Sibsagar Division,Jhanjimukh B.O,785112,BO,Deliver
 Assam Circle,Dibrugarh Region,Sibsagar Division,Uttar Dulia B.O,785112,BO,Delivery,JORHAT,ASSAM,26.4947,94.2422,26.4947,94.2422,ok,13,250,,,,,,,,,,,,,district_pip
 Assam Circle,Dibrugarh Region,Sibsagar Division,Amtoll Chintamoni B.O,785682,BO,Delivery,JORHAT,ASSAM,26.5314,94.2801,26.5314,94.2801,ok,13,250,,,,,,,,,,,,,district_pip
 Assam Circle,Dibrugarh Region,Sibsagar Division,Mori Jhanji B.O,785682,BO,Delivery,JORHAT,ASSAM,26.5314,94.2801,26.5314,94.2801,ok,13,250,,,,,,,,,,,,,district_pip
+North Eastern Circle,North East - II Region,Nagaland Division,Kohima H.O,797001,HO,Delivery,KOHIMA,NAGALAND,25.67077778,94.10758333,25.67077778,94.10758333,ok,13,245,,,,,,,,,,,,,district_pip
+Assam Circle,Dibrugarh Region,Sibsagar Division,Teok S.O,785112,PO,Delivery,JORHAT,ASSAM,26.4947,94.2422,26.4947,94.2422,ok,13,250,,,,,,,,,,,,,district_pip
+Assam Circle,Dibrugarh Region,Sibsagar Division,Tamulichiga S.O,785682,PO,Delivery,JORHAT,ASSAM,26.5314,94.2801,26.5314,94.2801,ok,13,250,,,,,,,,,,,,,district_pip
+North Eastern Circle,North East - II Region,Nagaland Division,Champang S.O,798603,PO,Delivery,MON,NAGALAND,26.481574,94.992649,26.481574,94.992649,ok,13,247,,,,,,,,,,,,,district_pip
+North Eastern Circle,North East - II Region,Nagaland Division,Kiphire S.O,798611,PO,Delivery,KIPHIRE,NAGALAND,25.848481,94.874246,25.848481,94.874246,ok,13,614,,,,,,,,,,,,,district_pip
+North Eastern Circle,North East - II Region,Nagaland Division,Kohima Village S.O,797003,PO,Delivery,KOHIMA,NAGALAND,25.6707778,94.1075833,25.6707778,94.1075833,ok,13,245,,,,,,,,,,,,,district_pip
+North Eastern Circle,North East - II Region,Nagaland Division,Medziphema S.O,797106,PO,Delivery,DIMAPUR,NAGALAND,25.863216,93.754315,25.863216,93.754315,ok,13,244,,,,,,,,,,,,,district_pip
+North Eastern Circle,North East - II Region,Nagaland Division,Mongkholemba S.O,798604,PO,Delivery,MOKOKCHUNG,NAGALAND,26.322074,94.51448,26.322074,94.51448,ok,13,246,,,,,,,,,,,,,district_pip
+North Eastern Circle,North East - II Region,Nagaland Division,Naginimora S.O,798622,PO,Delivery,MON,NAGALAND,26.481574,94.992649,26.481574,94.992649,ok,13,247,,,,,,,,,,,,,district_pip
+North Eastern Circle,North East - II Region,Nagaland Division,New Nepaligaon S.O,797113,PO,Delivery,DIMAPUR,NAGALAND,25.863216,93.754315,25.863216,93.754315,ok,13,244,,,,,,,,,,,,,district_pip
+North Eastern Circle,North East - II Region,Nagaland Division,New Sectt Complex S.O,797004,PO,Delivery,KOHIMA,NAGALAND,25.6707778,94.1075833,25.6707778,94.1075833,ok,13,245,,,,,,,,,,,,,district_pip
+North Eastern Circle,North East - II Region,Nagaland Division,Peren S.O,797101,PO,Delivery,PEREN,NAGALAND,25.6707778,94.1075833,25.6707778,94.1075833,ok,13,245,,,,,,,,,,,,,district_pip
+North Eastern Circle,North East - II Region,Nagaland Division,Pfutsero S.O,797107,PO,Delivery,PHEK,NAGALAND,25.650812,94.393347,25.650812,94.393347,ok,13,248,,,,,,,,,,,,,district_pip
+North Eastern Circle,North East - II Region,Nagaland Division,Tizit S.O,798602,PO,Delivery,MON,NAGALAND,26.481574,94.992649,26.481574,94.992649,ok,13,247,,,,,,,,,,,,,district_pip
+North Eastern Circle,North East - II Region,Nagaland Division,Alichen S.O,798607,PO,Delivery,MOKOKCHUNG,NAGALAND,26.273415,94.456705,26.273415,94.456705,ok,13,246,,,,,,,,,,,,,district_pip
 North Eastern Circle,North East - II Region,Nagaland Division,Aizuto B.O,798627,BO,Delivery,ZUNHEBOTO,NAGALAND,26.1489953,94.5254485,26.1489953,94.5254485,ok,13,251,,,,,,,,,,,,,district_pip
 North Eastern Circle,North East - II Region,Nagaland Division,Aoyimti B.O,797115,BO,Delivery,DIMAPUR,NAGALAND,25.888895,93.764045,25.888895,93.764045,ok,13,244,,,,,,,,,,,,,district_pip
 North Eastern Circle,North East - II Region,Nagaland Division,Liowokha Old,797099,BO,Delivery,WOKHA,NAGALAND,26.0951932,94.2559147,26.0951932,94.2559147,ok,13,264,,,,,,,,,801456,Wokha,7,Tsumang-A,ward_pip
@@ -36,21 +51,21 @@ North Eastern Circle,North East - II Region,Nagaland Division,Viswema B.O,797006
 North Eastern Circle,North East - II Region,Nagaland Division,Zubza B.O,797120,BO,Delivery,KOHIMA,NAGALAND,25.712395,94.0409233,25.712395,94.0409233,ok,13,245,,,,,,,,,,,,,district_pip
 North Eastern Circle,North East - II Region,Nagaland Division,Khonoma B.O,797002,BO,Delivery,KOHIMA,NAGALAND,25.6517583,94.0221433,25.6517583,94.0221433,ok,13,245,,,,,,,,,,,,,district_pip
 North Eastern Circle,North East - II Region,Nagaland Division,Chakhabama B.O,797003,BO,Delivery,KOHIMA,NAGALAND,25.6144374,94.1162808,25.6144374,94.1162808,ok,13,245,,,,,,,,,,,,,district_pip
-North Eastern Circle,North East - II Region,Nagaland Division,Kohima H.O,797001,HO,Delivery,KOHIMA,NAGALAND,25.67077778,94.10758333,25.67077778,94.10758333,ok,13,245,,,,,,,,,,,,,district_pip
-Assam Circle,Dibrugarh Region,Sibsagar Division,Teok S.O,785112,PO,Delivery,JORHAT,ASSAM,26.4947,94.2422,26.4947,94.2422,ok,13,250,,,,,,,,,,,,,district_pip
-Assam Circle,Dibrugarh Region,Sibsagar Division,Tamulichiga S.O,785682,PO,Delivery,JORHAT,ASSAM,26.5314,94.2801,26.5314,94.2801,ok,13,250,,,,,,,,,,,,,district_pip
-North Eastern Circle,North East - II Region,Nagaland Division,Champang S.O,798603,PO,Delivery,MON,NAGALAND,26.481574,94.992649,26.481574,94.992649,ok,13,247,,,,,,,,,,,,,district_pip
-North Eastern Circle,North East - II Region,Nagaland Division,Kiphire S.O,798611,PO,Delivery,KIPHIRE,NAGALAND,25.848481,94.874246,25.848481,94.874246,ok,13,614,,,,,,,,,,,,,district_pip
-North Eastern Circle,North East - II Region,Nagaland Division,Kohima Village S.O,797003,PO,Delivery,KOHIMA,NAGALAND,25.6707778,94.1075833,25.6707778,94.1075833,ok,13,245,,,,,,,,,,,,,district_pip
-North Eastern Circle,North East - II Region,Nagaland Division,Medziphema S.O,797106,PO,Delivery,DIMAPUR,NAGALAND,25.863216,93.754315,25.863216,93.754315,ok,13,244,,,,,,,,,,,,,district_pip
-North Eastern Circle,North East - II Region,Nagaland Division,Mongkholemba S.O,798604,PO,Delivery,MOKOKCHUNG,NAGALAND,26.322074,94.51448,26.322074,94.51448,ok,13,246,,,,,,,,,,,,,district_pip
-North Eastern Circle,North East - II Region,Nagaland Division,Naginimora S.O,798622,PO,Delivery,MON,NAGALAND,26.481574,94.992649,26.481574,94.992649,ok,13,247,,,,,,,,,,,,,district_pip
-North Eastern Circle,North East - II Region,Nagaland Division,New Nepaligaon S.O,797113,PO,Delivery,DIMAPUR,NAGALAND,25.863216,93.754315,25.863216,93.754315,ok,13,244,,,,,,,,,,,,,district_pip
-North Eastern Circle,North East - II Region,Nagaland Division,New Sectt Complex S.O,797004,PO,Delivery,KOHIMA,NAGALAND,25.6707778,94.1075833,25.6707778,94.1075833,ok,13,245,,,,,,,,,,,,,district_pip
-North Eastern Circle,North East - II Region,Nagaland Division,Peren S.O,797101,PO,Delivery,PEREN,NAGALAND,25.6707778,94.1075833,25.6707778,94.1075833,ok,13,245,,,,,,,,,,,,,district_pip
-North Eastern Circle,North East - II Region,Nagaland Division,Pfutsero S.O,797107,PO,Delivery,PHEK,NAGALAND,25.650812,94.393347,25.650812,94.393347,ok,13,248,,,,,,,,,,,,,district_pip
-North Eastern Circle,North East - II Region,Nagaland Division,Tizit S.O,798602,PO,Delivery,MON,NAGALAND,26.481574,94.992649,26.481574,94.992649,ok,13,247,,,,,,,,,,,,,district_pip
-North Eastern Circle,North East - II Region,Nagaland Division,Alichen S.O,798607,PO,Delivery,MOKOKCHUNG,NAGALAND,26.273415,94.456705,26.273415,94.456705,ok,13,246,,,,,,,,,,,,,district_pip
+Assam Circle,Dibrugarh Region,Sibsagar Division,Ghiladhari B.O,785603,BO,Delivery,GOLAGHAT,ASSAM,26.1114,94.1426,26.1114,94.1426,ok,13,250,,,,,,,,,,,,,district_pip
+Assam Circle,Dibrugarh Region,Sibsagar Division,Mokrong B.O,785631,BO,Delivery,JORHAT,ASSAM,26.2652,94.0758,26.2652,94.0758,ok,13,250,,,,,,,,,,,,,district_pip
+Assam Circle,Dibrugarh Region,Sibsagar Division,Muktinagar B.O,785631,BO,Delivery,JORHAT,ASSAM,26.2652,94.0758,26.2652,94.0758,ok,13,250,,,,,,,,,,,,,district_pip
+Assam Circle,Dibrugarh Region,Sibsagar Division,Ujanitarani B.O,785631,BO,Delivery,JORHAT,ASSAM,26.2652,94.0758,26.2652,94.0758,ok,13,250,,,,,,,,,,,,,district_pip
+Assam Circle,Dibrugarh Region,Sibsagar Division,Bailunggaon B.O,785107,BO,Delivery,JORHAT,ASSAM,26.4822,94.2141,26.4822,94.2141,ok,13,250,,,,,,,,,,,,,district_pip
+Assam Circle,Dibrugarh Region,Sibsagar Division,Sundarpur B.O,785107,BO,Delivery,JORHAT,ASSAM,26.4822,94.2141,26.4822,94.2141,ok,13,250,,,,,,,,,,,,,district_pip
+Assam Circle,Dibrugarh Region,Sibsagar Division,Jakharia B.O,785112,BO,Delivery,JORHAT,ASSAM,26.4947,94.2422,26.4947,94.2422,ok,13,250,,,,,,,,,,,,,district_pip
+Assam Circle,Dibrugarh Region,Sibsagar Division,Koliapani B.O,785112,BO,Delivery,JORHAT,ASSAM,26.4947,94.2422,26.4947,94.2422,ok,13,250,,,,,,,,,,,,,district_pip
+Assam Circle,Dibrugarh Region,Sibsagar Division,Bhatiapar B.O,785667,BO,Delivery,SIVASAGAR,ASSAM,26.123,94.123,26.123,94.123,ok,13,250,,,,,,,,,,,,,district_pip
+Assam Circle,Dibrugarh Region,Sibsagar Division,Bhitarual B.O,785682,BO,Delivery,SIVASAGAR,ASSAM,26.5314,94.2801,26.5314,94.2801,ok,13,250,,,,,,,,,,,,,district_pip
+Assam Circle,Dibrugarh Region,Sibsagar Division,Dagaon B.O,785682,BO,Delivery,JORHAT,ASSAM,26.5314,94.2801,26.5314,94.2801,ok,13,250,,,,,,,,,,,,,district_pip
+Assam Circle,Dibrugarh Region,Sibsagar Division,Lahowal B.O,785682,BO,Delivery,JORHAT,ASSAM,26.5314,94.2801,26.5314,94.2801,ok,13,250,,,,,,,,,,,,,district_pip
+Assam Circle,Dibrugarh Region,Sibsagar Division,Napam Bekajan B.O,785682,BO,Delivery,SIVASAGAR,ASSAM,26.5314,94.2801,26.5314,94.2801,ok,13,250,,,,,,,,,,,,,district_pip
+Assam Circle,DivReportingCircle,Nalbari Division,Balisatra B.O,781350,BO,Delivery,NALBARI,ASSAM,26.123,94.123,26.123,94.123,ok,13,250,,,,,,,,,,,,,district_pip
+Assam Circle,DivReportingCircle,Nalbari Division,Dakhingaon B.O,781350,BO,Delivery,NALBARI,ASSAM,26.123,94.123,26.123,94.123,ok,13,250,,,,,,,,,,,,,district_pip
 North Eastern Circle,North East - II Region,Nagaland Division,Kedima B.O,797006,BO,Delivery,KOHIMA,NAGALAND,25.557185,94.1785566,25.557185,94.1785566,ok,13,245,,,,,,,,,,,,,district_pip
 North Eastern Circle,North East - II Region,Nagaland Division,Kizocha B.O,797003,BO,Delivery,KOHIMA,NAGALAND,25.5919216,94.1858433,25.5919216,94.1858433,ok,13,245,,,,,,,,,,,,,district_pip
 North Eastern Circle,North East - II Region,Nagaland Division,Kongsang B.O,798612,BO,Delivery,TUENSANG,NAGALAND,26.39896,94.771745,26.39896,94.771745,ok,13,249,,,,,,,,,,,,,district_pip
@@ -105,21 +120,6 @@ North Eastern Circle,North East - II Region,Nagaland Division,Suruhuto B.O,79862
 North Eastern Circle,North East - II Region,Nagaland Division,Khukishe,798620,BO,Delivery,ZUNHEBOTO,NAGALAND,25.951386,94.534027,25.951386,94.534027,ok,13,251,,,,,,,,,,,,,district_pip
 North Eastern Circle,North East - II Region,Nagaland Division,Roto Old,798620,BO,Delivery,ZUNHEBOTO,NAGALAND,26.069445,94.421456,26.069445,94.421456,ok,13,251,,,,,,,,,,,,,district_pip
 North Eastern Circle,North East - II Region,Nagaland Division,Ghokhuvi,798620,BO,Delivery,ZUNHEBOTO,NAGALAND,25.848082,94.531342,25.848082,94.531342,ok,13,251,,,,,,,,,,,,,district_pip
-Assam Circle,Dibrugarh Region,Sibsagar Division,Ghiladhari B.O,785603,BO,Delivery,GOLAGHAT,ASSAM,26.1114,94.1426,26.1114,94.1426,ok,13,250,,,,,,,,,,,,,district_pip
-Assam Circle,Dibrugarh Region,Sibsagar Division,Mokrong B.O,785631,BO,Delivery,JORHAT,ASSAM,26.2652,94.0758,26.2652,94.0758,ok,13,250,,,,,,,,,,,,,district_pip
-Assam Circle,Dibrugarh Region,Sibsagar Division,Muktinagar B.O,785631,BO,Delivery,JORHAT,ASSAM,26.2652,94.0758,26.2652,94.0758,ok,13,250,,,,,,,,,,,,,district_pip
-Assam Circle,Dibrugarh Region,Sibsagar Division,Ujanitarani B.O,785631,BO,Delivery,JORHAT,ASSAM,26.2652,94.0758,26.2652,94.0758,ok,13,250,,,,,,,,,,,,,district_pip
-Assam Circle,Dibrugarh Region,Sibsagar Division,Bailunggaon B.O,785107,BO,Delivery,JORHAT,ASSAM,26.4822,94.2141,26.4822,94.2141,ok,13,250,,,,,,,,,,,,,district_pip
-Assam Circle,Dibrugarh Region,Sibsagar Division,Sundarpur B.O,785107,BO,Delivery,JORHAT,ASSAM,26.4822,94.2141,26.4822,94.2141,ok,13,250,,,,,,,,,,,,,district_pip
-Assam Circle,Dibrugarh Region,Sibsagar Division,Jakharia B.O,785112,BO,Delivery,JORHAT,ASSAM,26.4947,94.2422,26.4947,94.2422,ok,13,250,,,,,,,,,,,,,district_pip
-Assam Circle,Dibrugarh Region,Sibsagar Division,Koliapani B.O,785112,BO,Delivery,JORHAT,ASSAM,26.4947,94.2422,26.4947,94.2422,ok,13,250,,,,,,,,,,,,,district_pip
-Assam Circle,Dibrugarh Region,Sibsagar Division,Bhatiapar B.O,785667,BO,Delivery,SIVASAGAR,ASSAM,26.123,94.123,26.123,94.123,ok,13,250,,,,,,,,,,,,,district_pip
-Assam Circle,Dibrugarh Region,Sibsagar Division,Bhitarual B.O,785682,BO,Delivery,SIVASAGAR,ASSAM,26.5314,94.2801,26.5314,94.2801,ok,13,250,,,,,,,,,,,,,district_pip
-Assam Circle,Dibrugarh Region,Sibsagar Division,Dagaon B.O,785682,BO,Delivery,JORHAT,ASSAM,26.5314,94.2801,26.5314,94.2801,ok,13,250,,,,,,,,,,,,,district_pip
-Assam Circle,Dibrugarh Region,Sibsagar Division,Lahowal B.O,785682,BO,Delivery,JORHAT,ASSAM,26.5314,94.2801,26.5314,94.2801,ok,13,250,,,,,,,,,,,,,district_pip
-Assam Circle,Dibrugarh Region,Sibsagar Division,Napam Bekajan B.O,785682,BO,Delivery,SIVASAGAR,ASSAM,26.5314,94.2801,26.5314,94.2801,ok,13,250,,,,,,,,,,,,,district_pip
-Assam Circle,DivReportingCircle,Nalbari Division,Balisatra B.O,781350,BO,Delivery,NALBARI,ASSAM,26.123,94.123,26.123,94.123,ok,13,250,,,,,,,,,,,,,district_pip
-Assam Circle,DivReportingCircle,Nalbari Division,Dakhingaon B.O,781350,BO,Delivery,NALBARI,ASSAM,26.123,94.123,26.123,94.123,ok,13,250,,,,,,,,,,,,,district_pip
 North Eastern Circle,North East - II Region,Nagaland Division,Asukuto B.O,798620,BO,Delivery,ZUNHEBOTO,NAGALAND,26.0947284,94.4947157,26.0947284,94.4947157,ok,13,263,,,,,,,,,900796,Atoizu (Tc),6,Aizukita,ward_pip
 North Eastern Circle,North East - II Region,Nagaland Division,Daroga Pathar B.O,797115,BO,Delivery,DIMAPUR,NAGALAND,25.8904833,93.756415,25.8904833,93.756415,ok,13,244,,,,,,,,,,,,,district_pip
 North Eastern Circle,North East - II Region,Nagaland Division,Eralibill B.O,797115,BO,Delivery,DIMAPUR,NAGALAND,25.8885016,93.7760916,25.8885016,93.7760916,ok,13,244,,,,,,,,,,,,,district_pip
@@ -196,6 +196,7 @@ North Eastern Circle,North East - II Region,Nagaland Division,Ikiesingram,797110
 North Eastern Circle,North East - II Region,Nagaland Division,Surumi B.O,798620,BO,Delivery,ZUNHEBOTO,NAGALAND,26.1553547,94.5625189,26.1553547,94.5625189,ok,13,251,,,,,,,,,,,,,district_pip
 North Eastern Circle,North East - II Region,Nagaland Division,Lukhuyimi,798620,BO,Delivery,ZUNHEBOTO,NAGALAND,26.03068231,94.58690856,26.03068231,94.58690856,ok,13,251,,,,,,,,,,,,,district_pip
 North Eastern Circle,North East - II Region,Nagaland Division,Khetoi,798620,BO,Delivery,ZUNHEBOTO,NAGALAND,25.939333,94.56443,25.939333,94.56443,ok,13,251,,,,,,,,,,,,,district_pip
+Punjab Circle,DivReportingCircle,Chandigarh Division,Kaimbwala B.O,160001,BO,Delivery,CHANDIGARH,CHANDIGARH,25.7,94.1,25.7,94.1,ok,13,245,,,,,,,,,,,,,district_pip
 North Eastern Circle,North East - II Region,Nagaland Division,Chantongia S.O,798613,PO,Delivery,MOKOKCHUNG,NAGALAND,26.322074,94.51448,26.322074,94.51448,ok,13,246,,,,,,,,,,,,,district_pip
 North Eastern Circle,North East - II Region,Nagaland Division,Chuchuyimlang S.O,798614,PO,Delivery,MOKOKCHUNG,NAGALAND,26.322074,94.51448,26.322074,94.51448,ok,13,246,,,,,,,,,,,,,district_pip
 North Eastern Circle,North East - II Region,Nagaland Division,Circular Road S.O,797117,PO,Delivery,DIMAPUR,NAGALAND,25.863216,93.754315,25.863216,93.754315,ok,13,244,,,,,,,,,,,,,district_pip
@@ -206,7 +207,6 @@ North Eastern Circle,North East - II Region,Nagaland Division,P.R Hill S.O,79712
 North Eastern Circle,North East - II Region,Nagaland Division,Tuensang S.O,798612,PO,Delivery,TUENSANG,NAGALAND,26.23380556,94.81158333,26.23380556,94.81158333,ok,13,249,,,,,,,,,,,,,district_pip
 North Eastern Circle,North East - II Region,Nagaland Division,Signal Village,797118,PO,Delivery,DIMAPUR,NAGALAND,25.6707778,94.1075833,25.6707778,94.1075833,ok,13,245,,,,,,,,,,,,,district_pip
 Assam Circle,Dibrugarh Region,Sibsagar Division,Borholla S.O,785631,PO,Delivery,JORHAT,ASSAM,26.2652,94.0758,26.2652,94.0758,ok,13,250,,,,,,,,,,,,,district_pip
-Punjab Circle,DivReportingCircle,Chandigarh Division,Kaimbwala B.O,160001,BO,Delivery,CHANDIGARH,CHANDIGARH,25.7,94.1,25.7,94.1,ok,13,245,,,,,,,,,,,,,district_pip
 Assam Circle,DivReportingCircle,Nalbari Division,Barenghati B.O,781350,BO,Delivery,NALBARI,ASSAM,26.123,94.123,26.123,94.123,ok,13,250,,,,,,,,,,,,,district_pip
 Assam Circle,DivReportingCircle,Nalbari Division,Chatama B.O,781350,BO,Delivery,NALBARI,ASSAM,26.123,94.123,26.123,94.123,ok,13,250,,,,,,,,,,,,,district_pip
 Assam Circle,DivReportingCircle,Nalbari Division,Lahkarpara B.O,781350,BO,Delivery,NALBARI,ASSAM,26.123,94.123,26.123,94.123,ok,13,250,,,,,,,,,,,,,district_pip

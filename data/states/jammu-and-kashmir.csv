@@ -1,6 +1,50 @@
 circlename,regionname,divisionname,officename,pincode,officetype,delivery,district_source,statename_source,latitude_raw,longitude_raw,latitude,longitude,coord_quality,state_lgd,district_lgd,subdistrict_lgd,subdistrict_name,block_lgd,block_name,village_lgd,village_name,gp_lgd,gp_name,ulb_lgd,ulb_name,ward_lgd,ward_name,match_method
 Bihar Circle,East Region Bhagalpur,Purnea Division,Srinagar BO,854304,BO,Delivery,PURNIA,BIHAR,34.083671,74.797282,34.083671,74.797282,ok,1,13,,,,,,,,,,,,,district_pip
-Rajasthan Circle,DivReportingCircle,Jaipur Moffusil Division,Naupura BO,303801,BO,Delivery,JAIPUR,RAJASTHAN,34.090303,74.825856,34.090303,74.825856,ok,1,13,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Baramulla Division,Baramulla H.O,193101,HO,Delivery,BARAMULLA,JAMMU AND KASHMIR,34.205,74.35041667,34.205,74.35041667,ok,1,8,,,,,,,,,800006,Mcbaramulla,13,Tjadeed Dewan Bagh,ward_pip
+Jammu Kashmir Circle,JAMMU RN,Jammu Division,Jammu HO,180001,HO,Delivery,JAMMU,JAMMU AND KASHMIR,32.6984722,74.8575833,32.6984722,74.8575833,ok,1,21,,,,,,,,,800071,Jammu,21,Gandhi Nagar South,ward_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Baramulla Division,Kreeri S.O,193108,PO,Delivery,BARAMULLA,JAMMU AND KASHMIR,34.205,74.3504167,34.205,74.3504167,ok,1,8,,,,,,,,,800006,Mcbaramulla,13,Tjadeed Dewan Bagh,ward_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Baramulla Division,Kupwara S.O,193222,PO,Delivery,KUPWARA,JAMMU AND KASHMIR,34.10113889,74.77138889,34.10113889,74.77138889,ok,1,13,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Baramulla Division,Sonawari S.O,193501,PO,Delivery,BANDIPORA,JAMMU AND KASHMIR,34.43444444,74.71419444,34.43444444,74.71419444,ok,1,623,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Baramulla Division,Tangdhar S.O,193225,PO,Delivery,KUPWARA,JAMMU AND KASHMIR,34.2955,74.2236,34.2955,74.2236,ok,1,3,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Baramulla Division,Aloosa S.O,193505,PO,Delivery,BANDIPORA,JAMMU AND KASHMIR,34.205,74.3504167,34.205,74.3504167,ok,1,8,,,,,,,,,800006,Mcbaramulla,13,Tjadeed Dewan Bagh,ward_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Baramulla Division,TREHGAM S.O,193224,PO,Delivery,KUPWARA,JAMMU AND KASHMIR,34.423411,74.544864,34.423411,74.544864,ok,1,623,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,JAMMU RN,Jammu Division,Bishnah Adda SO,181132,PO,Delivery,JAMMU,JAMMU AND KASHMIR,32.610819,74.8549485,32.610819,74.8549485,ok,1,5,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,JAMMU RN,Jammu Division,Greater Kailash SO,180011,PO,Non Delivery,JAMMU,JAMMU AND KASHMIR,32.664803,74.894569,32.664803,74.894569,ok,1,5,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,JAMMU RN,Jammu Division,Gurah Salathia SO,181143,PO,Delivery,JAMMU,JAMMU AND KASHMIR,32.6047778,75.0431389,32.6047778,75.0431389,ok,1,624,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,JAMMU RN,Jammu Division,Guru Nanak Nagar SO Jammu,180004,PO,Non Delivery,JAMMU,JAMMU AND KASHMIR,32.694451,74.865495,32.694451,74.865495,ok,1,21,,,,,,,,,800071,Jammu,43,Nanak Nagar (East)),ward_pip
+Jammu Kashmir Circle,JAMMU RN,Jammu Division,Qilla Bahu SO,180006,PO,Non Delivery,JAMMU,JAMMU AND KASHMIR,32.726302,74.880134,32.726302,74.880134,ok,1,21,,,,,,,,,800071,Jammu,48,Bahu (West)),ward_pip
+Jammu Kashmir Circle,JAMMU RN,Jammu Division,SKUASTCHATHA SO,180009,PO,Delivery,JAMMU,JAMMU AND KASHMIR,32.652915,74.807113,32.652915,74.807113,ok,1,5,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,JAMMU RN,Jammu Division,Bhalwal SO,181122,PO,Delivery,JAMMU,JAMMU AND KASHMIR,32.80948,74.768445,32.80948,74.768445,ok,1,5,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,JAMMU RN,Jammu Division,Krishna Nagar SO Jammu,180016,PO,Non Delivery,JAMMU,JAMMU AND KASHMIR,32.733501,74.85158,32.733501,74.85158,ok,1,21,,,,,,,,,800071,Jammu,13,Resham Ghar,ward_pip
+Jammu Kashmir Circle,JAMMU RN,Jammu Division,New Secretariat Jammu SO,180001,PO,Non Delivery,JAMMU,JAMMU AND KASHMIR,32.735892,74.862824,32.735892,74.862824,ok,1,21,,,,,,,,,800071,Jammu,15,Partab Garh,ward_pip
+Jammu Kashmir Circle,JAMMU RN,Jammu Division,Pallanwala SO,181204,PO,Delivery,JAMMU,JAMMU AND KASHMIR,32.8403333,74.4666667,32.8403333,74.4666667,ok,1,5,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,JAMMU RN,Jammu Division,Puran Nagar SO,180005,PO,Non Delivery,JAMMU,JAMMU AND KASHMIR,32.748072,74.860755,32.748072,74.860755,ok,1,21,,,,,,,,,800071,Jammu,18,Sarwal,ward_pip
+Jammu Kashmir Circle,JAMMU RN,Jammu Division,Mubarak Mandi SO,180001,PO,Non Delivery,JAMMU,JAMMU AND KASHMIR,32.6984722,74.8575833,32.6984722,74.8575833,ok,1,21,,,,,,,,,800071,Jammu,21,Gandhi Nagar South,ward_pip
+Jammu Kashmir Circle,JAMMU RN,Jammu Division,Bawa Talab,181208,PO,Delivery,JAMMU,JAMMU AND KASHMIR,32.830701,74.752616,32.830701,74.752616,ok,1,5,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,JAMMU RN,Jammu Division,Jagti Migrant Township S.O,181221,PO,Non Delivery,JAMMU,JAMMU AND KASHMIR,,,,,missing,1,5,,,,,,,,,,,,,name_district
+Jammu Kashmir Circle,JAMMU RN,Jammu Division,Parole SO,184151,PO,Delivery,KATHUA,JAMMU AND KASHMIR,32.326932,75.459516,32.326932,75.459516,ok,1,7,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,JAMMU RN,Jammu Division,Sanjimore SO,184148,PO,Delivery,KATHUA,JAMMU AND KASHMIR,32.420938,75.330011,32.420938,75.330011,ok,1,7,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,JAMMU RN,Rajouri Division,Lamberi SO,185152,PO,Delivery,RAJOURI,JAMMU AND KASHMIR,33.1225833,74.3572222,33.1225833,74.3572222,ok,1,12,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,JAMMU RN,Rajouri Division,Naushera SO,185151,PO,Delivery,RAJOURI,JAMMU AND KASHMIR,33.3720278,74.3091944,33.3720278,74.3091944,ok,1,6,,,,,,,,,800065,Rajauri,9,Masjid Talib,ward_pip
+Jammu Kashmir Circle,JAMMU RN,Rajouri Division,Poonch SO,185101,PO,Delivery,POONCH,JAMMU AND KASHMIR,33.4547,74.0543,33.4547,74.0543,ok,1,0,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,JAMMU RN,Rajouri Division,Samote SO,185121,PO,Delivery,POONCH,JAMMU AND KASHMIR,33.3816,75.1543,33.3816,75.1543,ok,1,621,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Srinagar Division,Sarnal SO,192101,PO,Non Delivery,ANANTNAG,JAMMU AND KASHMIR,33.73975,75.1664444,33.73975,75.1664444,ok,1,1,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Srinagar Division,Tral SO,192123,PO,Delivery,PULWAMA,JAMMU AND KASHMIR,33.92625,75.1170556,33.92625,75.1170556,ok,1,12,,,,,,,,,800025,Tral,2,Tral Bala-B,ward_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Srinagar Division,Chadoora SO,191113,PO,Delivery,Budgam,JAMMU AND KASHMIR,34.0733056,74.8165556,34.0733056,74.8165556,ok,1,13,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Srinagar Division,Karan Nagar SO Srinagar,190010,PO,Delivery,SRINAGAR,JAMMU AND KASHMIR,34.061257,74.817321,34.061257,74.817321,ok,1,13,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Srinagar Division,Lal Chowk SO,190001,PO,Non Delivery,SRINAGAR,JAMMU AND KASHMIR,34.0716944,74.8106111,34.0716944,74.8106111,ok,1,13,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Srinagar Division,Safa Kadal SO,190002,PO,Non Delivery,SRINAGAR,JAMMU AND KASHMIR,2.5,3.6,,,out_of_india,1,13,,,,,,,,,,,,,name_district
+Jammu Kashmir Circle,Srinagar HQ Region,Srinagar Division,Sathu SO,190001,PO,Non Delivery,SRINAGAR,JAMMU AND KASHMIR,34.0793889,74.8136389,34.0793889,74.8136389,ok,1,13,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Srinagar Division,Tangmarg SO,193402,PO,Delivery,BARAMULLA,JAMMU AND KASHMIR,34.0561667,74.4664444,34.0561667,74.4664444,ok,1,3,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Srinagar Division,Tulmulla SO,191131,PO,Delivery,GANDERBAL,JAMMU AND KASHMIR,34.2204722,74.7326666,34.2204722,74.7326666,ok,1,626,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Srinagar Division,Zainakote SO,190012,PO,Delivery,SRINAGAR,JAMMU AND KASHMIR,34.1009722,74.7345556,34.1009722,74.7345556,ok,1,13,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Srinagar Division,Kunzer SO,193404,PO,Delivery,BARAMULLA,JAMMU AND KASHMIR,34.082307,74.856261,34.082307,74.856261,ok,1,13,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,JAMMU RN,Udhampur Division,Bhaderwah SO,182222,PO,Delivery,DODA,JAMMU AND KASHMIR,32.5848,75.4305,32.5848,75.4305,ok,1,7,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,JAMMU RN,Udhampur Division,Dul Hasti Project SO,182206,PO,Delivery,KISHTWAR,JAMMU AND KASHMIR,33.1844,75.4639,33.1844,75.4639,ok,1,4,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,JAMMU RN,Udhampur Division,Jyotipuram SO,182312,PO,Delivery,REASI,JAMMU AND KASHMIR,33.10625,74.8941389,33.10625,74.8941389,ok,1,627,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,JAMMU RN,Udhampur Division,Majalta SO,182127,PO,Delivery,UDHAMPUR,JAMMU AND KASHMIR,32.7241944,75.1791111,32.7241944,75.1791111,ok,1,14,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,JAMMU RN,Udhampur Division,PTC Udhampur SO,182104,PO,Delivery,UDHAMPUR,JAMMU AND KASHMIR,32.9095278,75.1062222,32.9095278,75.1062222,ok,1,14,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,JAMMU RN,Udhampur Division,GANDOH SO,182207,PO,Delivery,DODA,JAMMU AND KASHMIR,33.1352657,75.5174733,33.1352657,75.5174733,ok,1,4,,,,,,,,,,,,,district_pip
 Jammu Kashmir Circle,Srinagar HQ Region,Baramulla Division,Gohan B.O,193101,BO,Delivery,BARAMULLA,JAMMU AND KASHMIR,34.17,74.42,34.17,74.42,ok,1,3,,,,,,,,,,,,,district_pip
 Jammu Kashmir Circle,Srinagar HQ Region,Baramulla Division,Court Complex B.O,193101,BO,Non Delivery,,,34.206284,74.355379,34.206284,74.355379,ok,1,8,,,,,,,,,800006,Mcbaramulla,13,Tjadeed Dewan Bagh,ward_pip
 Jammu Kashmir Circle,Srinagar HQ Region,Baramulla Division,Ajas B.O,193502,BO,Delivery,BANDIPORA,JAMMU AND KASHMIR,34.33592,74.678599,34.33592,74.678599,ok,1,623,,,,,,,,,,,,,district_pip
@@ -282,53 +326,6 @@ Jammu Kashmir Circle,JAMMU RN,Udhampur Division,Kilhotran BO,182203,BO,Delivery,
 Jammu Kashmir Circle,JAMMU RN,Udhampur Division,Nodinalla BO,182203,BO,Delivery,DODA,JAMMU AND KASHMIR,1.0,1.0,,,out_of_india,1,4,,,,,,,,,,,,,name_district
 Jammu Kashmir Circle,JAMMU RN,Udhampur Division,Kursari BO,182221,BO,Delivery,DODA,JAMMU AND KASHMIR,1.0,1.0,,,out_of_india,1,4,,,,,,,,,,,,,name_district
 Himachal Pradesh Circle,DivReportingCircle,Dharamsala Division,Chhanni BO,176403,BO,Delivery,KANGRA,HIMACHAL PRADESH,32.567809,74.999045,32.567809,74.999045,ok,1,624,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Baramulla Division,Baramulla H.O,193101,HO,Delivery,BARAMULLA,JAMMU AND KASHMIR,34.205,74.35041667,34.205,74.35041667,ok,1,8,,,,,,,,,800006,Mcbaramulla,13,Tjadeed Dewan Bagh,ward_pip
-Jammu Kashmir Circle,JAMMU RN,Jammu Division,Jammu HO,180001,HO,Delivery,JAMMU,JAMMU AND KASHMIR,32.6984722,74.8575833,32.6984722,74.8575833,ok,1,21,,,,,,,,,800071,Jammu,21,Gandhi Nagar South,ward_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Baramulla Division,Kreeri S.O,193108,PO,Delivery,BARAMULLA,JAMMU AND KASHMIR,34.205,74.3504167,34.205,74.3504167,ok,1,8,,,,,,,,,800006,Mcbaramulla,13,Tjadeed Dewan Bagh,ward_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Baramulla Division,Kupwara S.O,193222,PO,Delivery,KUPWARA,JAMMU AND KASHMIR,34.10113889,74.77138889,34.10113889,74.77138889,ok,1,13,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Baramulla Division,Sonawari S.O,193501,PO,Delivery,BANDIPORA,JAMMU AND KASHMIR,34.43444444,74.71419444,34.43444444,74.71419444,ok,1,623,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Baramulla Division,Tangdhar S.O,193225,PO,Delivery,KUPWARA,JAMMU AND KASHMIR,34.2955,74.2236,34.2955,74.2236,ok,1,3,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Baramulla Division,Aloosa S.O,193505,PO,Delivery,BANDIPORA,JAMMU AND KASHMIR,34.205,74.3504167,34.205,74.3504167,ok,1,8,,,,,,,,,800006,Mcbaramulla,13,Tjadeed Dewan Bagh,ward_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Baramulla Division,TREHGAM S.O,193224,PO,Delivery,KUPWARA,JAMMU AND KASHMIR,34.423411,74.544864,34.423411,74.544864,ok,1,623,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,JAMMU RN,Jammu Division,Bishnah Adda SO,181132,PO,Delivery,JAMMU,JAMMU AND KASHMIR,32.610819,74.8549485,32.610819,74.8549485,ok,1,5,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,JAMMU RN,Jammu Division,Greater Kailash SO,180011,PO,Non Delivery,JAMMU,JAMMU AND KASHMIR,32.664803,74.894569,32.664803,74.894569,ok,1,5,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,JAMMU RN,Jammu Division,Gurah Salathia SO,181143,PO,Delivery,JAMMU,JAMMU AND KASHMIR,32.6047778,75.0431389,32.6047778,75.0431389,ok,1,624,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,JAMMU RN,Jammu Division,Guru Nanak Nagar SO Jammu,180004,PO,Non Delivery,JAMMU,JAMMU AND KASHMIR,32.694451,74.865495,32.694451,74.865495,ok,1,21,,,,,,,,,800071,Jammu,43,Nanak Nagar (East)),ward_pip
-Jammu Kashmir Circle,JAMMU RN,Jammu Division,Qilla Bahu SO,180006,PO,Non Delivery,JAMMU,JAMMU AND KASHMIR,32.726302,74.880134,32.726302,74.880134,ok,1,21,,,,,,,,,800071,Jammu,48,Bahu (West)),ward_pip
-Jammu Kashmir Circle,JAMMU RN,Jammu Division,SKUASTCHATHA SO,180009,PO,Delivery,JAMMU,JAMMU AND KASHMIR,32.652915,74.807113,32.652915,74.807113,ok,1,5,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,JAMMU RN,Jammu Division,Bhalwal SO,181122,PO,Delivery,JAMMU,JAMMU AND KASHMIR,32.80948,74.768445,32.80948,74.768445,ok,1,5,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,JAMMU RN,Jammu Division,Krishna Nagar SO Jammu,180016,PO,Non Delivery,JAMMU,JAMMU AND KASHMIR,32.733501,74.85158,32.733501,74.85158,ok,1,21,,,,,,,,,800071,Jammu,13,Resham Ghar,ward_pip
-Jammu Kashmir Circle,JAMMU RN,Jammu Division,New Secretariat Jammu SO,180001,PO,Non Delivery,JAMMU,JAMMU AND KASHMIR,32.735892,74.862824,32.735892,74.862824,ok,1,21,,,,,,,,,800071,Jammu,15,Partab Garh,ward_pip
-Jammu Kashmir Circle,JAMMU RN,Jammu Division,Pallanwala SO,181204,PO,Delivery,JAMMU,JAMMU AND KASHMIR,32.8403333,74.4666667,32.8403333,74.4666667,ok,1,5,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,JAMMU RN,Jammu Division,Puran Nagar SO,180005,PO,Non Delivery,JAMMU,JAMMU AND KASHMIR,32.748072,74.860755,32.748072,74.860755,ok,1,21,,,,,,,,,800071,Jammu,18,Sarwal,ward_pip
-Jammu Kashmir Circle,JAMMU RN,Jammu Division,Mubarak Mandi SO,180001,PO,Non Delivery,JAMMU,JAMMU AND KASHMIR,32.6984722,74.8575833,32.6984722,74.8575833,ok,1,21,,,,,,,,,800071,Jammu,21,Gandhi Nagar South,ward_pip
-Jammu Kashmir Circle,JAMMU RN,Jammu Division,Bawa Talab,181208,PO,Delivery,JAMMU,JAMMU AND KASHMIR,32.830701,74.752616,32.830701,74.752616,ok,1,5,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,JAMMU RN,Jammu Division,Jagti Migrant Township S.O,181221,PO,Non Delivery,JAMMU,JAMMU AND KASHMIR,,,,,missing,1,5,,,,,,,,,,,,,name_district
-Jammu Kashmir Circle,JAMMU RN,Jammu Division,Parole SO,184151,PO,Delivery,KATHUA,JAMMU AND KASHMIR,32.326932,75.459516,32.326932,75.459516,ok,1,7,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,JAMMU RN,Jammu Division,Sanjimore SO,184148,PO,Delivery,KATHUA,JAMMU AND KASHMIR,32.420938,75.330011,32.420938,75.330011,ok,1,7,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,JAMMU RN,Rajouri Division,Lamberi SO,185152,PO,Delivery,RAJOURI,JAMMU AND KASHMIR,33.1225833,74.3572222,33.1225833,74.3572222,ok,1,12,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,JAMMU RN,Rajouri Division,Naushera SO,185151,PO,Delivery,RAJOURI,JAMMU AND KASHMIR,33.3720278,74.3091944,33.3720278,74.3091944,ok,1,6,,,,,,,,,800065,Rajauri,9,Masjid Talib,ward_pip
-Jammu Kashmir Circle,JAMMU RN,Rajouri Division,Poonch SO,185101,PO,Delivery,POONCH,JAMMU AND KASHMIR,33.4547,74.0543,33.4547,74.0543,ok,1,0,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,JAMMU RN,Rajouri Division,Samote SO,185121,PO,Delivery,POONCH,JAMMU AND KASHMIR,33.3816,75.1543,33.3816,75.1543,ok,1,621,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Srinagar Division,Sarnal SO,192101,PO,Non Delivery,ANANTNAG,JAMMU AND KASHMIR,33.73975,75.1664444,33.73975,75.1664444,ok,1,1,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Srinagar Division,Tral SO,192123,PO,Delivery,PULWAMA,JAMMU AND KASHMIR,33.92625,75.1170556,33.92625,75.1170556,ok,1,12,,,,,,,,,800025,Tral,2,Tral Bala-B,ward_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Srinagar Division,Chadoora SO,191113,PO,Delivery,Budgam,JAMMU AND KASHMIR,34.0733056,74.8165556,34.0733056,74.8165556,ok,1,13,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Srinagar Division,Karan Nagar SO Srinagar,190010,PO,Delivery,SRINAGAR,JAMMU AND KASHMIR,34.061257,74.817321,34.061257,74.817321,ok,1,13,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Srinagar Division,Lal Chowk SO,190001,PO,Non Delivery,SRINAGAR,JAMMU AND KASHMIR,34.0716944,74.8106111,34.0716944,74.8106111,ok,1,13,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Srinagar Division,Safa Kadal SO,190002,PO,Non Delivery,SRINAGAR,JAMMU AND KASHMIR,2.5,3.6,,,out_of_india,1,13,,,,,,,,,,,,,name_district
-Jammu Kashmir Circle,Srinagar HQ Region,Srinagar Division,Sathu SO,190001,PO,Non Delivery,SRINAGAR,JAMMU AND KASHMIR,34.0793889,74.8136389,34.0793889,74.8136389,ok,1,13,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Srinagar Division,Tangmarg SO,193402,PO,Delivery,BARAMULLA,JAMMU AND KASHMIR,34.0561667,74.4664444,34.0561667,74.4664444,ok,1,3,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Srinagar Division,Tulmulla SO,191131,PO,Delivery,GANDERBAL,JAMMU AND KASHMIR,34.2204722,74.7326666,34.2204722,74.7326666,ok,1,626,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Srinagar Division,Zainakote SO,190012,PO,Delivery,SRINAGAR,JAMMU AND KASHMIR,34.1009722,74.7345556,34.1009722,74.7345556,ok,1,13,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Srinagar Division,Kunzer SO,193404,PO,Delivery,BARAMULLA,JAMMU AND KASHMIR,34.082307,74.856261,34.082307,74.856261,ok,1,13,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,JAMMU RN,Udhampur Division,Bhaderwah SO,182222,PO,Delivery,DODA,JAMMU AND KASHMIR,32.5848,75.4305,32.5848,75.4305,ok,1,7,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,JAMMU RN,Udhampur Division,Dul Hasti Project SO,182206,PO,Delivery,KISHTWAR,JAMMU AND KASHMIR,33.1844,75.4639,33.1844,75.4639,ok,1,4,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,JAMMU RN,Udhampur Division,Jyotipuram SO,182312,PO,Delivery,REASI,JAMMU AND KASHMIR,33.10625,74.8941389,33.10625,74.8941389,ok,1,627,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,JAMMU RN,Udhampur Division,Majalta SO,182127,PO,Delivery,UDHAMPUR,JAMMU AND KASHMIR,32.7241944,75.1791111,32.7241944,75.1791111,ok,1,14,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,JAMMU RN,Udhampur Division,PTC Udhampur SO,182104,PO,Delivery,UDHAMPUR,JAMMU AND KASHMIR,32.9095278,75.1062222,32.9095278,75.1062222,ok,1,14,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,JAMMU RN,Udhampur Division,GANDOH SO,182207,PO,Delivery,DODA,JAMMU AND KASHMIR,33.1352657,75.5174733,33.1352657,75.5174733,ok,1,4,,,,,,,,,,,,,district_pip
-Punjab Circle,DivReportingCircle,Sangrur Division,Sekha BO,148024,BO,Delivery,BARNALA,PUNJAB,33.121121,75.607715,33.121121,75.607715,ok,1,4,,,,,,,,,,,,,district_pip
-Rajasthan Circle,Ajmer Region,Udaipur Division,Deoda,313703,BO,Delivery,UDAIPUR,RAJASTHAN,34.466914,73.921285,34.466914,73.921285,ok,1,8,,,,,,,,,,,,,district_pip
 Jammu Kashmir Circle,Srinagar HQ Region,Baramulla Division,Laridora B.O,193101,BO,Delivery,BARAMULLA,JAMMU AND KASHMIR,34.14,74.02,34.14,74.02,ok,1,3,,,,,,,,,,,,,district_pip
 Jammu Kashmir Circle,Srinagar HQ Region,Baramulla Division,Gantmulla B.O,193101,BO,Delivery,BARAMULLA,JAMMU AND KASHMIR,34.14,74.02,34.14,74.02,ok,1,3,,,,,,,,,,,,,district_pip
 Jammu Kashmir Circle,Srinagar HQ Region,Baramulla Division,Kalantra B.O,193109,BO,Delivery,BARAMULLA,JAMMU AND KASHMIR,34.173747,74.432528,34.173747,74.432528,ok,1,3,,,,,,,,,,,,,district_pip
@@ -426,6 +423,8 @@ Jammu Kashmir Circle,JAMMU RN,Jammu Division,Bathodi Duggan BO,184203,BO,Deliver
 Jammu Kashmir Circle,JAMMU RN,Jammu Division,Dhar Dugnoo BO,184204,BO,Delivery,KATHUA,JAMMU AND KASHMIR,33.369341,70.544342,33.369341,70.544342,ok,1,7,,,,,,,,,,,,,name_district
 Jammu Kashmir Circle,JAMMU RN,Jammu Division,Amla BO,184144,BO,Delivery,KATHUA,JAMMU AND KASHMIR,33.298012,75.129089,33.298012,75.129089,ok,1,621,,,,,,,,,,,,,district_pip
 Jammu Kashmir Circle,JAMMU RN,Jammu Division,Hamirpur BO,184144,BO,Delivery,KATHUA,JAMMU AND KASHMIR,32.776658,74.525089,32.776658,74.525089,ok,1,5,,,,,,,,,,,,,district_pip
+Punjab Circle,DivReportingCircle,Sangrur Division,Sekha BO,148024,BO,Delivery,BARNALA,PUNJAB,33.121121,75.607715,33.121121,75.607715,ok,1,4,,,,,,,,,,,,,district_pip
+Rajasthan Circle,Ajmer Region,Udaipur Division,Deoda,313703,BO,Delivery,UDAIPUR,RAJASTHAN,34.466914,73.921285,34.466914,73.921285,ok,1,8,,,,,,,,,,,,,district_pip
 Jammu Kashmir Circle,JAMMU RN,Jammu Division,Jatwal BO,184141,BO,Delivery,SAMBA,JAMMU AND KASHMIR,32.543252,75.155997,32.543252,75.155997,ok,1,624,,,,,,,,,,,,,district_pip
 Jammu Kashmir Circle,JAMMU RN,Jammu Division,Sherpur BO,184142,BO,Delivery,KATHUA,JAMMU AND KASHMIR,32.445435,75.219829,32.445435,75.219829,ok,1,7,,,,,,,,,,,,,district_pip
 Jammu Kashmir Circle,JAMMU RN,Jammu Division,Govindasr BO,184102,BO,Delivery,KATHUA,JAMMU AND KASHMIR,32.39649,75.547321,32.39649,75.547321,ok,1,7,,,,,,,,,,,,,district_pip
@@ -609,9 +608,11 @@ Jammu Kashmir Circle,JAMMU RN,Udhampur Division,Chunri BO,182203,BO,Delivery,DOD
 Jammu Kashmir Circle,JAMMU RN,Udhampur Division,Jaura BO,182203,BO,Delivery,DODA,JAMMU AND KASHMIR,1.0,1.0,,,out_of_india,1,4,,,,,,,,,,,,,name_district
 Jammu Kashmir Circle,JAMMU RN,Udhampur Division,Chattarsori BO,182221,BO,Delivery,DODA,JAMMU AND KASHMIR,1.0,1.0,,,out_of_india,1,4,,,,,,,,,,,,,name_district
 Haryana Circle,DivReportingCircle,Faridabad Division,Ghori BO,121102,BO,Delivery,PALWAL,HARYANA,34.446237,73.501984,34.446237,73.501984,ok,1,0,,,,,,,,,,,,,district_pip
-Uttar Pradesh Circle,Lucknow  HQ Region,Rae Bareilly Division,Alawalpur BO,229204,BO,Delivery,RAE BARELI,UTTAR PRADESH,33.02,75.35,33.02,75.35,ok,1,14,,,,,,,,,,,,,district_pip
 Madhya Pradesh Circle,Jabalpur Region,Mandla Division,Piparpani BO,481661,BO,Delivery,MANDLA,MADHYA PRADESH,33.3909471,75.2546901,33.3909471,75.2546901,ok,1,621,,,,,,,,,,,,,district_pip
 Madhya Pradesh Circle,Jabalpur Region,Mandla Division,Tilri  BO,481768,BO,Delivery,MANDLA,MADHYA PRADESH,33.13526,75.517479,33.13526,75.517479,ok,1,4,,,,,,,,,,,,,district_pip
+Madhya Pradesh Circle,Indore Region,Indore Moffusil Division,Chalni B.O,454441,BO,Delivery,DHAR,MADHYA PRADESH,32.567809,74.999045,32.567809,74.999045,ok,1,624,,,,,,,,,,,,,district_pip
+Uttar Pradesh Circle,Lucknow  HQ Region,Rae Bareilly Division,Alawalpur BO,229204,BO,Delivery,RAE BARELI,UTTAR PRADESH,33.02,75.35,33.02,75.35,ok,1,14,,,,,,,,,,,,,district_pip
+Uttar Pradesh Circle,Lucknow  HQ Region,Rae Bareilly Division,Beoli BO,229127,BO,Delivery,RAE BARELI,UTTAR PRADESH,33.2,75.45,33.2,75.45,ok,1,4,,,,,,,,,,,,,district_pip
 Jammu Kashmir Circle,Srinagar HQ Region,Baramulla Division,Bandipora S.O,193502,PO,Delivery,BANDIPORA,JAMMU AND KASHMIR,34.41825,74.64536111,34.41825,74.64536111,ok,1,9,,,,,,,,,800010,Municipal Council Bandipora,10,Mader,ward_pip
 Jammu Kashmir Circle,Srinagar HQ Region,Baramulla Division,Khawaja Bagh S.O,193103,PO,Delivery,BARAMULLA,JAMMU AND KASHMIR,34.21380556,74.37202778,34.21380556,74.37202778,ok,1,8,,,,,,,,,800006,Mcbaramulla,21,Khawaja Bagh Jetty,ward_pip
 Jammu Kashmir Circle,Srinagar HQ Region,Baramulla Division,Safapora S.O,193504,PO,Delivery,GANDERBAL,JAMMU AND KASHMIR,34.2591388,74.6645277,34.2591388,74.6645277,ok,1,626,,,,,,,,,,,,,district_pip
@@ -664,10 +665,8 @@ Jammu Kashmir Circle,JAMMU RN,Udhampur Division,Shaktinagar SO Udhampur,182101,P
 Jammu Kashmir Circle,JAMMU RN,Udhampur Division,SMVDU SO,182320,PO,Delivery,REASI,JAMMU AND KASHMIR,32.9408888,74.9548333,32.9408888,74.9548333,ok,1,627,,,,,,,,,,,,,district_pip
 Jammu Kashmir Circle,JAMMU RN,Udhampur Division,Udhampur District Court SO,182101,PO,Non Delivery,UDHAMPUR,JAMMU AND KASHMIR,32.9265278,75.1569167,32.9265278,75.1569167,ok,1,14,,,,,,,,,,,,,district_pip
 Jammu Kashmir Circle,JAMMU RN,Udhampur Division,Udrana SO,182221,PO,Delivery,DODA,JAMMU AND KASHMIR,33.14057,75.555689,33.14057,75.555689,ok,1,16,,,,,,,,,800049,Doda,17,Nagri Parmaz,ward_pip
-Madhya Pradesh Circle,Indore Region,Indore Moffusil Division,Chalni B.O,454441,BO,Delivery,DHAR,MADHYA PRADESH,32.567809,74.999045,32.567809,74.999045,ok,1,624,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,JAMMU RN,Udhampur Division,Udhampur HO,182101,HO,Delivery,UDHAMPUR,JAMMU AND KASHMIR,32.9258889,75.1381389,32.9258889,75.1381389,ok,1,19,,,,,,,,,800055,Udhampur,4,Adarsh Colony,ward_pip
-Uttar Pradesh Circle,Lucknow  HQ Region,Rae Bareilly Division,Beoli BO,229127,BO,Delivery,RAE BARELI,UTTAR PRADESH,33.2,75.45,33.2,75.45,ok,1,4,,,,,,,,,,,,,district_pip
 Uttar Pradesh Circle,Agra Region,Aligarh Division,Kemthal BO,202123,BO,Delivery,ALIGARH,UTTAR PRADESH,32.73816,75.7662195,32.73816,75.7662195,ok,1,7,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,JAMMU RN,Udhampur Division,Udhampur HO,182101,HO,Delivery,UDHAMPUR,JAMMU AND KASHMIR,32.9258889,75.1381389,32.9258889,75.1381389,ok,1,19,,,,,,,,,800055,Udhampur,4,Adarsh Colony,ward_pip
 Jammu Kashmir Circle,JAMMU RN,Jammu Division,Gandhinagar HO,180004,HO,Delivery,JAMMU,JAMMU AND KASHMIR,32.6984722,74.8575833,32.6984722,74.8575833,ok,1,21,,,,,,,,,800071,Jammu,21,Gandhi Nagar South,ward_pip
 Jammu Kashmir Circle,JAMMU RN,Rajouri Division,Rajouri HO,185131,HO,Delivery,RAJOURI,JAMMU AND KASHMIR,33.3720278,74.3091944,33.3720278,74.3091944,ok,1,6,,,,,,,,,800065,Rajauri,9,Masjid Talib,ward_pip
 Jammu Kashmir Circle,Srinagar HQ Region,Srinagar Division,Anantnag HO,192101,HO,Delivery,ANANTNAG,JAMMU AND KASHMIR,33.7308611,75.1501944,33.7308611,75.1501944,ok,1,1,,,,,,,,,,,,,district_pip
@@ -1610,3 +1609,4 @@ Jammu Kashmir Circle,JAMMU RN,Udhampur Division,Vijaypur BO,182311,BO,Delivery,R
 Jammu Kashmir Circle,JAMMU RN,Udhampur Division,Banoon BO,182203,BO,Delivery,KISHTWAR,JAMMU AND KASHMIR,1.0,1.0,,,out_of_india,1,620,,,,,,,,,,,,,name_district
 Jammu Kashmir Circle,JAMMU RN,Udhampur Division,Bhalla BO,182221,BO,Delivery,DODA,JAMMU AND KASHMIR,1.0,1.0,,,out_of_india,1,4,,,,,,,,,,,,,name_district
 Madhya Pradesh Circle,Jabalpur Region,Mandla Division,Kamta  BO,481768,BO,Delivery,MANDLA,MADHYA PRADESH,33.113526,75.51747932,33.113526,75.51747932,ok,1,4,,,,,,,,,,,,,district_pip
+Rajasthan Circle,DivReportingCircle,Jaipur Moffusil Division,Naupura BO,303801,BO,Delivery,JAIPUR,RAJASTHAN,34.090303,74.825856,34.090303,74.825856,ok,1,13,,,,,,,,,,,,,district_pip

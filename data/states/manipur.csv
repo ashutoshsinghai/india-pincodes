@@ -1,5 +1,22 @@
 circlename,regionname,divisionname,officename,pincode,officetype,delivery,district_source,statename_source,latitude_raw,longitude_raw,latitude,longitude,coord_quality,state_lgd,district_lgd,subdistrict_lgd,subdistrict_name,block_lgd,block_name,village_lgd,village_name,gp_lgd,gp_name,ulb_lgd,ulb_name,ward_lgd,ward_name,match_method
 Assam Circle,DivReportingCircle,Cachar Division,Baro Mulkoi B.O,788818,BO,Delivery,DIMA HASAO,ASSAM,24.54,93.0512,24.54,93.0512,ok,14,715,,,,,,,,,,,,,district_pip
+North Eastern Circle,North East - II Region,Manipur Division,Imphal Bazar S.O,795001,PO,Non Delivery,IMPHAL WEST,MANIPUR,24.81416667,93.93752778,24.81416667,93.93752778,ok,14,256,,,,,,,,,,,,,district_pip
+North Eastern Circle,North East - II Region,Manipur Division,Kakching S.O,795103,PO,Delivery,KAKCHING,MANIPUR,24.29,93.5857,24.29,93.5857,ok,14,254,,,,,,,,,,,,,district_pip
+North Eastern Circle,North East - II Region,Manipur Division,Karong S.O,795007,PO,Delivery,SENAPATI,MANIPUR,25.325855,94.12465,25.325855,94.12465,ok,14,257,,,,,,,,,,,,,district_pip
+North Eastern Circle,North East - II Region,Manipur Division,Lamphelpat S.O,795004,PO,Delivery,IMPHAL WEST,MANIPUR,24.81855556,93.92566667,24.81855556,93.92566667,ok,14,256,,,,,,,,,,,,,district_pip
+North Eastern Circle,North East - II Region,Manipur Division,Manipur University S.O,795003,PO,Delivery,IMPHAL WEST,MANIPUR,24.750941,93.928189,24.750941,93.928189,ok,14,256,,,,,,,,,,,,,district_pip
+North Eastern Circle,North East - II Region,Manipur Division,Mantripukhri S.O,795002,PO,Delivery,IMPHAL WEST,MANIPUR,24.5102,93.5604,24.5102,93.5604,ok,14,254,,,,,,,,,,,,,district_pip
+North Eastern Circle,North East - II Region,Manipur Division,Maram S.O,795105,PO,Delivery,SENAPATI,MANIPUR,25.325855,94.12465,25.325855,94.12465,ok,14,257,,,,,,,,,,,,,district_pip
+North Eastern Circle,North East - II Region,Manipur Division,Saikul S.O,795118,PO,Delivery,KANGPOKPI,MANIPUR,24.333267,93.751896,24.333267,93.751896,ok,14,254,,,,,,,,,,,,,district_pip
+North Eastern Circle,North East - II Region,Manipur Division,Sekmai S.O,795136,PO,Delivery,IMPHAL WEST,MANIPUR,24.816532,93.952827,24.816532,93.952827,ok,14,255,,,,,,,,,,,,,district_pip
+North Eastern Circle,North East - II Region,Manipur Division,Senapati S.O,795106,PO,Delivery,SENAPATI,MANIPUR,25.325855,94.12465,25.325855,94.12465,ok,14,257,,,,,,,,,,,,,district_pip
+North Eastern Circle,North East - II Region,Manipur Division,Somdal S.O,795144,PO,Delivery,UKHRUL,MANIPUR,25.089516,94.363386,25.089516,94.363386,ok,14,260,,,,,,,,,,,,,district_pip
+North Eastern Circle,North East - II Region,Manipur Division,Sugnu S.O,795101,PO,Delivery,KAKCHING,MANIPUR,24.078468,93.999099,24.078468,93.999099,ok,14,253,,,,,,,,,,,,,district_pip
+North Eastern Circle,North East - II Region,Manipur Division,Tadubi S.O,795104,PO,Delivery,SENAPATI,MANIPUR,25.325855,94.12465,25.325855,94.12465,ok,14,257,,,,,,,,,,,,,district_pip
+North Eastern Circle,North East - II Region,Manipur Division,Tulihal S.O,795140,PO,Delivery,IMPHAL WEST,MANIPUR,24.816532,93.952827,24.816532,93.952827,ok,14,255,,,,,,,,,,,,,district_pip
+North Eastern Circle,North East - II Region,Manipur Division,Ukhrul S.O,795142,PO,Delivery,UKHRUL,MANIPUR,25.10911111,94.35922222,25.10911111,94.35922222,ok,14,260,,,,,,,,,,,,,district_pip
+North Eastern Circle,North East - II Region,Manipur Division,Wangjing S.O,795148,PO,Delivery,THOUBAL,MANIPUR,24.67,93.997435,24.67,93.997435,ok,14,259,,,,,,,,,,,,,district_pip
+North Eastern Circle,North East - II Region,Manipur Division,Wangoi S.O,795009,PO,Delivery,IMPHAL WEST,MANIPUR,24.8019722,93.9405278,24.8019722,93.9405278,ok,14,255,,,,,,,,,,,,,district_pip
 North Eastern Circle,North East - II Region,Manipur Division,Khoijuman B.O,795126,BO,Delivery,KANGPOKPI,MANIPUR,24.615602,93.780799,24.615602,93.780799,ok,14,252,,,,,,,,,,,,,district_pip
 North Eastern Circle,North East - II Region,Manipur Division,Toubul B.O,795126,BO,Delivery,KANGPOKPI,MANIPUR,24.622274,93.794569,24.622274,93.794569,ok,14,252,,,,,,,,,,,,,district_pip
 North Eastern Circle,North East - II Region,Manipur Division,Monbi B.O,795102,BO,Delivery,CHANDEL,MANIPUR,24.207544,93.899562,24.207544,93.899562,ok,14,253,,,,,,,,,,,,,district_pip
@@ -136,23 +153,6 @@ North Eastern Circle,North East - II Region,Manipur Division,Changamdabi B.O,795
 North Eastern Circle,North East - II Region,Manipur Division,Kamuching B.O,795149,BO,Delivery,KANGPOKPI,MANIPUR,24.724218,94.119204,24.724218,94.119204,ok,14,712,,,,,,,,,,,,,district_pip
 North Eastern Circle,North East - II Region,Manipur Division,Phouoibi B.O,795149,BO,Delivery,KANGPOKPI,MANIPUR,24.666451,94.110919,24.666451,94.110919,ok,14,712,,,,,,,,,,,,,district_pip
 North Eastern Circle,North East - II Region,Manipur Division,Ningthounai BO,795149,BO,Delivery,KANGPOKPI,MANIPUR,24.684422,94.059611,24.684422,94.059611,ok,14,259,,,,,,,,,,,,,district_pip
-North Eastern Circle,North East - II Region,Manipur Division,Imphal Bazar S.O,795001,PO,Non Delivery,IMPHAL WEST,MANIPUR,24.81416667,93.93752778,24.81416667,93.93752778,ok,14,256,,,,,,,,,,,,,district_pip
-North Eastern Circle,North East - II Region,Manipur Division,Kakching S.O,795103,PO,Delivery,KAKCHING,MANIPUR,24.29,93.5857,24.29,93.5857,ok,14,254,,,,,,,,,,,,,district_pip
-North Eastern Circle,North East - II Region,Manipur Division,Karong S.O,795007,PO,Delivery,SENAPATI,MANIPUR,25.325855,94.12465,25.325855,94.12465,ok,14,257,,,,,,,,,,,,,district_pip
-North Eastern Circle,North East - II Region,Manipur Division,Lamphelpat S.O,795004,PO,Delivery,IMPHAL WEST,MANIPUR,24.81855556,93.92566667,24.81855556,93.92566667,ok,14,256,,,,,,,,,,,,,district_pip
-North Eastern Circle,North East - II Region,Manipur Division,Manipur University S.O,795003,PO,Delivery,IMPHAL WEST,MANIPUR,24.750941,93.928189,24.750941,93.928189,ok,14,256,,,,,,,,,,,,,district_pip
-North Eastern Circle,North East - II Region,Manipur Division,Mantripukhri S.O,795002,PO,Delivery,IMPHAL WEST,MANIPUR,24.5102,93.5604,24.5102,93.5604,ok,14,254,,,,,,,,,,,,,district_pip
-North Eastern Circle,North East - II Region,Manipur Division,Maram S.O,795105,PO,Delivery,SENAPATI,MANIPUR,25.325855,94.12465,25.325855,94.12465,ok,14,257,,,,,,,,,,,,,district_pip
-North Eastern Circle,North East - II Region,Manipur Division,Saikul S.O,795118,PO,Delivery,KANGPOKPI,MANIPUR,24.333267,93.751896,24.333267,93.751896,ok,14,254,,,,,,,,,,,,,district_pip
-North Eastern Circle,North East - II Region,Manipur Division,Sekmai S.O,795136,PO,Delivery,IMPHAL WEST,MANIPUR,24.816532,93.952827,24.816532,93.952827,ok,14,255,,,,,,,,,,,,,district_pip
-North Eastern Circle,North East - II Region,Manipur Division,Senapati S.O,795106,PO,Delivery,SENAPATI,MANIPUR,25.325855,94.12465,25.325855,94.12465,ok,14,257,,,,,,,,,,,,,district_pip
-North Eastern Circle,North East - II Region,Manipur Division,Somdal S.O,795144,PO,Delivery,UKHRUL,MANIPUR,25.089516,94.363386,25.089516,94.363386,ok,14,260,,,,,,,,,,,,,district_pip
-North Eastern Circle,North East - II Region,Manipur Division,Sugnu S.O,795101,PO,Delivery,KAKCHING,MANIPUR,24.078468,93.999099,24.078468,93.999099,ok,14,253,,,,,,,,,,,,,district_pip
-North Eastern Circle,North East - II Region,Manipur Division,Tadubi S.O,795104,PO,Delivery,SENAPATI,MANIPUR,25.325855,94.12465,25.325855,94.12465,ok,14,257,,,,,,,,,,,,,district_pip
-North Eastern Circle,North East - II Region,Manipur Division,Tulihal S.O,795140,PO,Delivery,IMPHAL WEST,MANIPUR,24.816532,93.952827,24.816532,93.952827,ok,14,255,,,,,,,,,,,,,district_pip
-North Eastern Circle,North East - II Region,Manipur Division,Ukhrul S.O,795142,PO,Delivery,UKHRUL,MANIPUR,25.10911111,94.35922222,25.10911111,94.35922222,ok,14,260,,,,,,,,,,,,,district_pip
-North Eastern Circle,North East - II Region,Manipur Division,Wangjing S.O,795148,PO,Delivery,THOUBAL,MANIPUR,24.67,93.997435,24.67,93.997435,ok,14,259,,,,,,,,,,,,,district_pip
-North Eastern Circle,North East - II Region,Manipur Division,Wangoi S.O,795009,PO,Delivery,IMPHAL WEST,MANIPUR,24.8019722,93.9405278,24.8019722,93.9405278,ok,14,255,,,,,,,,,,,,,district_pip
 North Eastern Circle,North East - II Region,Manipur Division,Lamdangmei B.O,795126,BO,Delivery,KANGPOKPI,MANIPUR,24.7186148,93.6330884,24.7186148,93.6330884,ok,14,714,,,,,,,,,,,,,district_pip
 North Eastern Circle,North East - II Region,Manipur Division,Nungsai Chiru B.O,795126,BO,Delivery,KANGPOKPI,MANIPUR,24.6370026,93.710102,24.6370026,93.710102,ok,14,714,,,,,,,,,,,,,district_pip
 North Eastern Circle,North East - II Region,Manipur Division,Gobok B.O,795102,BO,Delivery,CHANDEL,MANIPUR,24.320213,93.896736,24.320213,93.896736,ok,14,711,,,,,,,,,,,,,district_pip

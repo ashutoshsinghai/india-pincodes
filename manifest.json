@@ -33,8 +33,8 @@
     "pincodes_enriched.csv": {
       "path": "data/pincodes_enriched.csv",
       "rows": 165627,
-      "bytes": 37592643,
-      "sha256": "5bc764a0bbc03d7490483c610fdb90ac8b3accc49d2eeb480dd030041d7bf970",
+      "bytes": 37280834,
+      "sha256": "ca39538f2c8b63fb4c6880cd3168ecd76bdcc6eb2824f4a6b720de290fa286c6",
       "description": "Enriched output. 28 columns: source + LGD codes + match provenance."
     }
   },
@@ -43,279 +43,279 @@
       "slug": "uttar-pradesh",
       "path": "data/states/uttar-pradesh.csv",
       "rows": 17348,
-      "bytes": 4078497,
-      "sha256": "71dd2f053cf54a7e7f4e43b3d903bfe54ceb2d9634d2ea1a7e6e914f17ec813f"
+      "bytes": 4030417,
+      "sha256": "eb6869fd3ec8fd10c855a7e4941ba9ea43fbfb80f297945bafad481faa445a1a"
     },
     {
       "slug": "maharashtra",
       "path": "data/states/maharashtra.csv",
       "rows": 14202,
-      "bytes": 3327561,
-      "sha256": "0de04c546d48c1d43a8eef1c4acefbbd7c21e12fc56ba7a63ac79581a804471d"
+      "bytes": 3310335,
+      "sha256": "4cd90228232de1aaae5c9015328ab716112c508330305206f034d5e85c801457"
     },
     {
       "slug": "tamil-nadu",
       "path": "data/states/tamil-nadu.csv",
       "rows": 11735,
-      "bytes": 2899837,
-      "sha256": "fa69fbcab763de09ef86cb21a3e5042526757f26336362ec7cec05d5aa002a52"
+      "bytes": 2872057,
+      "sha256": "bfb3f578199d746d409a8aba24049f553da07df41de06f6e9a298d28d3fb0d3e"
     },
     {
       "slug": "rajasthan",
       "path": "data/states/rajasthan.csv",
       "rows": 10998,
-      "bytes": 2375199,
-      "sha256": "fbd1268a6fedb5a8a058e1d921ab7672fa4e12883e50cb5ea587f0ec971400e1"
+      "bytes": 2363281,
+      "sha256": "f51baa3c8932abed8651a97e93253892e594d353f54b6c498d0090cf55750f69"
     },
     {
       "slug": "andhra-pradesh",
       "path": "data/states/andhra-pradesh.csv",
       "rows": 10618,
-      "bytes": 2497783,
-      "sha256": "a247d30f6f1db885b333bf32fc3d9806e56f81949e51253a795850630be2045a"
+      "bytes": 2481730,
+      "sha256": "46da5065b78a3c4b8fc42b104feee0821f3193a9ab22f6d05b52143c8ec9695e"
     },
     {
       "slug": "karnataka",
       "path": "data/states/karnataka.csv",
       "rows": 10142,
-      "bytes": 2356757,
-      "sha256": "ff5c41b193ac9c79ecfec81fe9b833521caace081faff6c86d29b4aa3089e977"
+      "bytes": 2355729,
+      "sha256": "467956e8a28c3e594acec66c9025c772e368e465e8d1e84b43d91f46959e1f6c"
     },
     {
       "slug": "madhya-pradesh",
       "path": "data/states/madhya-pradesh.csv",
       "rows": 9915,
-      "bytes": 2197814,
-      "sha256": "a7807dd60b83bd555e942b15bc3ed36a133ee27d02d1e5e072d42951126f5cff"
+      "bytes": 2171091,
+      "sha256": "7d56780d21621fc17f02bd7e6c67be9138d02d8bfce52201d664c9ea8da2e21a"
     },
     {
       "slug": "bihar",
       "path": "data/states/bihar.csv",
       "rows": 9047,
-      "bytes": 2082690,
-      "sha256": "f9aba36d7057ca8212196cf1480bd4b8f3d3718afe7b0c84bd0795401e9acf49"
+      "bytes": 2075544,
+      "sha256": "4849fbc5e05b0aa8d0db341c097e6085b4ffc7a2f5da621a5ee7cfb7ef32de8b"
     },
     {
       "slug": "odisha",
       "path": "data/states/odisha.csv",
       "rows": 9011,
-      "bytes": 2018020,
-      "sha256": "92e74722bdf768c9ba3409fcb95d240e6c5da55a4f938e342ac21111df770be7"
+      "bytes": 2005534,
+      "sha256": "068fd76ed5e08ff0b9081e34a937f4c6166a955d94a5f3307ea91e4d410fa29c"
     },
     {
       "slug": "gujarat",
       "path": "data/states/gujarat.csv",
       "rows": 8833,
-      "bytes": 1912324,
-      "sha256": "632184f874e5bdfc88fec8669a32670843de60833ce8d58476298078b94943b6"
+      "bytes": 1909028,
+      "sha256": "ac6a3bd99d3e26dfb18eef202f8b61663ba49c751d6cafbb2ac7f3e80462da9a"
     },
     {
       "slug": "west-bengal",
       "path": "data/states/west-bengal.csv",
-      "rows": 8819,
-      "bytes": 2087910,
-      "sha256": "03b9d7cba69931f350821ffdab9cda0f72473cd2911ba1541887da80a4762273"
+      "rows": 8818,
+      "bytes": 2056766,
+      "sha256": "c380b4c93348a6e05b35380f7ddc8cf2710dcf68b979bdf3ba44e1b5eeee97df"
     },
     {
       "slug": "telangana",
       "path": "data/states/telangana.csv",
       "rows": 6471,
-      "bytes": 1545624,
-      "sha256": "efbb48e9b490303959136b13eca6e941b11f9f4730360b10a3453aeaf817afd3"
+      "bytes": 1540702,
+      "sha256": "d9f7410b118d47e5bc4d0840006a7bc62f48cde7c00fdac62e4add11936e8a51"
     },
     {
       "slug": "chhattisgarh",
       "path": "data/states/chhattisgarh.csv",
       "rows": 5060,
-      "bytes": 1161946,
-      "sha256": "675f211af62d34521c4b6291b92f0ca5f8706d72c85c599923cb22c014250566"
+      "bytes": 1150692,
+      "sha256": "3a6df04736164207d6dea7a329c878d1d7b450ff27fac40011c91b442e79656c"
     },
     {
       "slug": "kerala",
       "path": "data/states/kerala.csv",
       "rows": 4859,
-      "bytes": 1097471,
-      "sha256": "63e005e9bbc12e90322f75ab5efb47cfd0d964cb17b5e01ee4e00ee93d8ed5a1"
+      "bytes": 1097411,
+      "sha256": "1954b1a153bf85339526813cc16ce89555cfc367c026a5626886ce52e1ccef32"
     },
     {
       "slug": "jharkhand",
       "path": "data/states/jharkhand.csv",
-      "rows": 4634,
-      "bytes": 1058029,
-      "sha256": "1bd9204278188b769d36768fcaa5830283973b34b6e5284d19f43f2cbbb3ca6e"
+      "rows": 4635,
+      "bytes": 1044412,
+      "sha256": "5255165274e0c973257f462179746fd683bc90a6e3a672f244eb13010840f2fb"
     },
     {
       "slug": "assam",
       "path": "data/states/assam.csv",
       "rows": 4003,
-      "bytes": 882822,
-      "sha256": "153e8d83a903e586f6c3d0579a34dc45bfbb443bd239f3628393de7863251b80"
+      "bytes": 855740,
+      "sha256": "51d66593ba9e26a2da4eb4b5dc63537a31d5426dd8651dc3088b6de172c36824"
     },
     {
       "slug": "punjab",
       "path": "data/states/punjab.csv",
       "rows": 3786,
-      "bytes": 869083,
-      "sha256": "5fb616bd2a828f7d89787b82c40941f7105d2a80bac096e05590708f79b4e64b"
+      "bytes": 864441,
+      "sha256": "e5bc72cc1f4269db182276beca3ee00e07d03cac197d6e7d8625f09ace265055"
     },
     {
       "slug": "himachal-pradesh",
       "path": "data/states/himachal-pradesh.csv",
       "rows": 2833,
       "bytes": 534487,
-      "sha256": "b1555069955461001b5bbb975ce6953f0486be6713def83d6fb663b48606af40"
+      "sha256": "67399447fff360a3d8445fbc683b9376251fefb6d7d830fa789993f1dbdea7d2"
     },
     {
       "slug": "uttarakhand",
       "path": "data/states/uttarakhand.csv",
       "rows": 2770,
-      "bytes": 632457,
-      "sha256": "c97e28d6275aab5df8a186d9b22d7e5cc80fa9346098b8a56a7597ab9c11b93b"
+      "bytes": 618758,
+      "sha256": "2034e17df0316c3a71275bf395d2c924b5451fd6fe8c4a8b04ee0c25a9254b31"
     },
     {
       "slug": "haryana",
       "path": "data/states/haryana.csv",
       "rows": 2727,
-      "bytes": 579294,
-      "sha256": "f6f0e9e9d4c2f976d25c874f569bbfeace6c7c75ff4fad04a71293ac89ec3b43"
+      "bytes": 578572,
+      "sha256": "b6f549c2e53b88a0973f62db71043dab006dc6e18fc2673155b546643c5c7c72"
     },
     {
       "slug": "jammu-and-kashmir",
       "path": "data/states/jammu-and-kashmir.csv",
       "rows": 1611,
       "bytes": 285046,
-      "sha256": "437303fcb334da4809b7c67666c3c0baa54b5c9caa3380e15c2de3ae204a373a"
+      "sha256": "43a78cc4dd1d401a5b87738b72d5ce3ca0e908fd367045c2f80cc7964d7107b0"
     },
     {
       "slug": "arunachal-pradesh",
       "path": "data/states/arunachal-pradesh.csv",
       "rows": 1063,
       "bytes": 216106,
-      "sha256": "528a26cabaed3af38178ffbe00a87fb0174cdfbd2d4a3b0a6165d9ae9e4b78b7"
+      "sha256": "43c77ad5912d616d8d2cf61d32ee1b3a0715643678b5b8ea710363530184edb8"
     },
     {
       "slug": "meghalaya",
       "path": "data/states/meghalaya.csv",
       "rows": 966,
       "bytes": 174204,
-      "sha256": "097295da44b6b38ffe3ef187ec2d6eef1b218efc0b3669a0f133a5b31625bae8"
+      "sha256": "e0b921e63058367094e63438a58a3a20370bff058f85b9844c8594ea8a713b09"
     },
     {
       "slug": "manipur",
       "path": "data/states/manipur.csv",
       "rows": 786,
       "bytes": 147604,
-      "sha256": "19db3502a89e190d4faecbb943496fc46172c177aada189dc4c5f90d5ece10f9"
+      "sha256": "9b3a9338d586a1e2c4eaa8f70caf58a0c812284dd3ec041232db757e226e6c07"
     },
     {
       "slug": "tripura",
       "path": "data/states/tripura.csv",
       "rows": 774,
-      "bytes": 137317,
-      "sha256": "68c11c5859a29bc206ea86a777c3209bbe6ae8a8bb0806b90ccf0de484f690e5"
+      "bytes": 136997,
+      "sha256": "869f5172240600b6260ee4871fed19ae8c02a2d7d1b1f00a23f5e2f8b0a032a7"
     },
     {
       "slug": "delhi",
       "path": "data/states/delhi.csv",
       "rows": 597,
-      "bytes": 156405,
-      "sha256": "e9a2b27784cf5e1dfee2e48b6de0aa5e35eecf2ba421d6d0319e6d392d0da6a8"
+      "bytes": 143515,
+      "sha256": "eb76c76088301f9bf5c1d8d901f9516105c3dd5521da8cb8f92af7b026282d0a"
     },
     {
       "slug": "mizoram",
       "path": "data/states/mizoram.csv",
       "rows": 493,
       "bytes": 89173,
-      "sha256": "bb36567b74504ee3be01ee533e0cb67eec136e8059059eabe7db5fb5a2fb44b3"
+      "sha256": "63dc6a5c009a6ace405ba0173f51fdbd4b44d5fbcd6ed223b2d7a25d36a262d7"
     },
     {
       "slug": "nagaland",
       "path": "data/states/nagaland.csv",
       "rows": 470,
       "bytes": 87202,
-      "sha256": "187e6d74b5852d78018d5b0bb40927ccab4fe255115809ac47fbe4fc84784907"
+      "sha256": "7b68232d6588716873da03e9ea1e1a2d3ade658a4352eab78b68924504bb410d"
     },
     {
       "slug": "goa",
       "path": "data/states/goa.csv",
       "rows": 303,
-      "bytes": 61831,
-      "sha256": "1b70c70944ed573d6819e2ba3b8ea323addbb1d1032a9bca77f18158936b0b54"
+      "bytes": 61732,
+      "sha256": "6a7f845dc84967b474bcd209623981c16e8c037e0dc08ed8891ea4292a59686c"
     },
     {
       "slug": "sikkim",
       "path": "data/states/sikkim.csv",
       "rows": 214,
       "bytes": 36576,
-      "sha256": "96dac6b4dcdf42136d82fd0bcb567abffaff0e3f1dfd30b7ed4f5db690de00e1"
+      "sha256": "5236338ef2f89f6dc835827fe5eebb055ee4d935d1c27df3ded640a274937453"
     },
     {
       "slug": "ladakh",
       "path": "data/states/ladakh.csv",
       "rows": 116,
       "bytes": 19455,
-      "sha256": "f4e1eb9e45b338208445f81f584a8d8e437f4d89d9cff448d1b9b62bf3b2ffad"
+      "sha256": "9b71134dffe6fa0733ffccb22ef72eb138e8d1f2bf342913206598382375924a"
     },
     {
       "slug": "unknown",
       "path": "data/states/unknown.csv",
       "rows": 113,
       "bytes": 14599,
-      "sha256": "ce297eacb3a7b37245975bb595e9817e735513899243d7caf0cb4596425cea95"
+      "sha256": "386906c2f3ea7a06cdd111fb484cca389065be985a8afaaf3ca0cceafbf8c0ad"
     },
     {
       "slug": "andaman-and-nicobar-islands",
       "path": "data/states/andaman-and-nicobar-islands.csv",
       "rows": 100,
-      "bytes": 20708,
-      "sha256": "9bfba6098d319c44dc53dbc0b3e88e4893e0a27bd32efb34906004ae0381ea4c"
+      "bytes": 20629,
+      "sha256": "638d5add35ea4acd9ff4e954e426ea13ee13b8951c9615ab7100c31cabce4e44"
     },
     {
       "slug": "puducherry",
       "path": "data/states/puducherry.csv",
       "rows": 94,
       "bytes": 23632,
-      "sha256": "86f1234e586ba4458fceb7cc71005423082a05a6d5665f00ce334905875a317d"
+      "sha256": "a9a75729540696a570d28468371d6fafac99e23696251076da29c55390922224"
     },
     {
       "slug": "the-dadra-and-nagar-haveli-and-daman-and-diu",
       "path": "data/states/the-dadra-and-nagar-haveli-and-daman-and-diu.csv",
       "rows": 63,
-      "bytes": 16947,
-      "sha256": "81204cf831228c6a03ddbf9ded2b4e9a921a02b58b7ab35f9aaa239e48c2628a"
+      "bytes": 16927,
+      "sha256": "d081a994c26e0cd7239548542109f0b4c8fdc4604de3c0cf1889e1700098f7f9"
     },
     {
       "slug": "chandigarh",
       "path": "data/states/chandigarh.csv",
       "rows": 43,
-      "bytes": 12718,
-      "sha256": "6460fe5c86f3609bb34bc9c2a9ad7f870806518f5d9bfdf6248c3c1489b743b8"
+      "bytes": 11170,
+      "sha256": "1ffe4a99aacdf9e81bd9124a70f4c42a02d8b72c3b28dfb277f9bc26828f8611"
     },
     {
       "slug": "lakshadweep",
       "path": "data/states/lakshadweep.csv",
       "rows": 10,
-      "bytes": 2563,
-      "sha256": "c6244d4c5e0ac7244f3d700e7a4ba918ad505e18243b6855438d6f7c15867958"
+      "bytes": 2178,
+      "sha256": "8348fa1a159697fe698050b0243e350ac7166b62cadc13670bceabbf49cfca96"
     }
   ],
   "match_methods": {
-    "village_pip": 119123,
-    "village+ward_pip": 23703,
+    "village_pip": 112908,
+    "village+ward_pip": 20737,
     "name_district": 14002,
-    "district_pip": 6464,
+    "district_pip": 12679,
+    "ward_pip": 3689,
     "name_state": 1499,
-    "ward_pip": 723,
     "unmatched": 113
   },
   "column_coverage": {
     "state_lgd": 165514,
     "district_lgd": 164015,
-    "subdistrict_lgd": 142826,
-    "block_lgd": 142826,
-    "village_lgd": 142826,
-    "gp_lgd": 142826,
-    "ulb_lgd": 24447,
+    "subdistrict_lgd": 133645,
+    "block_lgd": 133645,
+    "village_lgd": 133645,
+    "gp_lgd": 133645,
+    "ulb_lgd": 24446,
     "ward_lgd": 24394
   },
   "coord_quality": {

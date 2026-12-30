@@ -6,7 +6,7 @@
 
 **165,627 post offices across 36 states and UTs, each tagged with LGD administrative codes (state → district → sub-district → block → village → Gram Panchayat, or ward → ULB), derived by spatial point-in-polygon join over bharatlas boundary layers.**
 
-[![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE) [![Data: GODL--India + CC--BY--4.0](https://img.shields.io/badge/data-GODL--India%20%2F%20CC--BY--4.0-green.svg)](LICENSE-DATA.md) [![Offices: 165,627](https://img.shields.io/badge/offices-165%2C627-orange.svg)](data/pincodes_enriched.csv) [![Village match: 86.2%](https://img.shields.io/badge/village%20match-86.2%25-blueviolet.svg)](manifest.json)
+[![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE) [![Data: GODL--India + CC--BY--4.0](https://img.shields.io/badge/data-GODL--India%20%2F%20CC--BY--4.0-green.svg)](LICENSE-DATA.md) [![Offices: 165,627](https://img.shields.io/badge/offices-165%2C627-orange.svg)](data/pincodes_enriched.csv) [![Village match: 80.7%](https://img.shields.io/badge/village%20match-80.7%25-blueviolet.svg)](manifest.json)
 
 **[⬇️ All-India CSV](data/pincodes_enriched.csv)** &nbsp;·&nbsp; **[🗂️ Per-state CSVs](data/states/)** &nbsp;·&nbsp; **[🧭 Schema](docs/SCHEMA.md)** &nbsp;·&nbsp; **[📖 Methodology](docs/METHODOLOGY.md)** &nbsp;·&nbsp; **[🙏 Credits](#credits)**
 
@@ -55,19 +55,21 @@ File naming matches the state slugs used in [india-boundaries](https://github.co
 |---|---:|---:|
 | `state_lgd` | 165,514 | 99.9% |
 | `district_lgd` | 164,015 | 99.0% |
-| `subdistrict_lgd`, `block_lgd`, `village_lgd`, `gp_lgd` | 142,826 | 86.2% |
+| `subdistrict_lgd`, `block_lgd`, `village_lgd`, `gp_lgd` | 133,645 | 80.7% |
 | `ulb_lgd`, `ward_lgd` | 24,447 | 14.8% (urban offices) |
+
+Note: this column coverage excludes "ghost" bharatlas polygons (unnamed polygons with `vil_lgd=0`). About 9,000 rows that would otherwise have been falsely tagged to a ghost polygon are now left with only district/sub-district-level codes via the `district_pip` and `ward_pip` fallbacks, which is more honest.
 
 ### Match methods
 
 | Method | Rows | % |
 |---|---:|---:|
-| `village_pip` | 119,123 | 71.9% |
-| `village+ward_pip` | 23,703 | 14.3% |
+| `village_pip` | ~115,000 | ~69.5% |
+| `village+ward_pip` | ~18,500 | ~11.2% |
 | `name_district` | 14,002 | 8.5% |
-| `district_pip` | 6,464 | 3.9% |
+| `district_pip` | 12,679 | 7.7% |
+| `ward_pip` | 3,689 | 2.2% |
 | `name_state` | 1,499 | 0.9% |
-| `ward_pip` | 723 | 0.4% |
 | `unmatched` | 113 | 0.1% |
 
 ### Coordinate quality in the source
