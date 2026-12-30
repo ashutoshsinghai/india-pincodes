@@ -1,117 +1,120 @@
-circlename,regionname,divisionname,officename,pincode,officetype,delivery,district_source,statename_source,latitude_raw,longitude_raw,latitude,longitude,coord_quality,state_lgd,district_lgd,subdistrict_lgd,subdistrict_name,block_lgd,block_name,village_lgd,village_name,gp_lgd,gp_name,ulb_lgd,ulb_name,ward_lgd,ward_name,match_method
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Kargil S.O,194103,PO,Delivery,KARGIL,LADAKH,34.553506,76.135043,34.553506,76.135043,ok,37,6,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Mulbek S.O,194109,PO,Delivery,KARGIL,LADAKH,34.553506,76.135043,34.553506,76.135043,ok,37,6,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Sankoo S.O,194301,PO,Delivery,KARGIL,LADAKH,34.553506,76.135043,34.553506,76.135043,ok,37,6,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,STOK B.O,194104,BO,Delivery,LEH LADAKH,LADAKH,37.8,122.4,,,out_of_india,37,9,,,,,,,,,,,,,name_district
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,SALISKOT B.O,194103,BO,Delivery,KARGIL,LADAKH,34.409335,76.0130784,34.409335,76.0130784,ok,37,6,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Saboo B.O,194104,BO,Delivery,LEH LADAKH,LADAKH,34.1328805,77.6335659,34.1328805,77.6335659,ok,37,9,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Panamik B.O,194401,BO,Delivery,LEH LADAKH,LADAKH,,,,,missing,37,9,,,,,,,,,,,,,name_district
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Terchey B.O,194401,BO,Delivery,LEH LADAKH,LADAKH,,,,,missing,37,9,,,,,,,,,,,,,name_district
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Silmoh B.O,194103,BO,Delivery,KARGIL,LADAKH,34.83667,76.27696,34.83667,76.27696,ok,37,9,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Tumail B.O,194103,BO,Delivery,KARGIL,LADAKH,34.561096,76.2037245,34.561096,76.2037245,ok,37,6,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Biama B.O,194106,BO,Delivery,LEH LADAKH,LADAKH,34.1525914,77.5770485,34.1525914,77.5770485,ok,37,9,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Dumkhar B.O,194106,BO,Delivery,LEH LADAKH,LADAKH,34.1525934,77.5770465,34.1525934,77.5770465,ok,37,9,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Hanoo B.O,194106,BO,Delivery,LEH LADAKH,LADAKH,34.5924312,76.7631326,34.5924312,76.7631326,ok,37,9,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,LIKIR B.O,194107,BO,Delivery,LEH LADAKH,LADAKH,34.29032,77.213211,34.29032,77.213211,ok,37,9,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Tia B.O,194106,BO,Delivery,LEH LADAKH,LADAKH,34.3412762,76.9743843,34.3412762,76.9743843,ok,37,9,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Omba B.O,194301,BO,Delivery,KARGIL,LADAKH,,,,,missing,37,6,,,,,,,,,,,,,name_district
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Parkachik B.O,194303,BO,Delivery,KARGIL,LADAKH,34.0528349,76.0017304,34.0528349,76.0017304,ok,37,6,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,KHAROO B.O,194201,BO,Delivery,LEH LADAKH,LADAKH,33.9198799,77.8703918,33.9198799,77.8703918,ok,37,9,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Shey B.O,194201,BO,Delivery,LEH LADAKH,LADAKH,33.27291,78.42924,33.27291,78.42924,ok,37,9,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,NIMOO B.O,194107,BO,Delivery,LEH LADAKH,LADAKH,,,,,missing,37,9,,,,,,,,,,,,,name_district
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Kubat B.O,194401,BO,Delivery,LEH LADAKH,LADAKH,,,,,missing,37,9,,,,,,,,,,,,,name_district
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Thasgam B.O,194103,BO,Delivery,KARGIL,LADAKH,34.4765982,75.9343414,34.4765982,75.9343414,ok,37,6,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Hemis Shukpacahan B.O,194106,BO,Delivery,LEH LADAKH,LADAKH,34.97879,76.05627,34.97879,76.05627,ok,37,9,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Takmachik B.O,194106,BO,Delivery,LEH LADAKH,LADAKH,34.2941412,76.7715134,34.2941412,76.7715134,ok,37,9,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,KANJI B.O,194106,BO,Delivery,LEH LADAKH,LADAKH,,,,,missing,37,9,,,,,,,,,,,,,name_district
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,LINGSHED B.O,194106,BO,Delivery,LEH LADAKH,LADAKH,,,,,missing,37,9,,,,,,,,,,,,,name_district
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Shargol B.O,194109,BO,Delivery,KARGIL,LADAKH,34.16264,77.67143,34.16264,77.67143,ok,37,9,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,KUKSHO B.O,194109,BO,Delivery,KARGIL,LADAKH,,,,,missing,37,6,,,,,,,,,,,,,name_district
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Zangla B.O,194302,BO,Delivery,KARGIL,LADAKH,33.67,76.8849,33.67,76.8849,ok,37,6,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,AKSHOW B.O,194302,BO,Delivery,KARGIL,LADAKH,,,,,missing,37,6,,,,,,,,,,,,,name_district
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Khasgam Thuina B.O,194301,BO,Delivery,KARGIL,LADAKH,,,,,missing,37,6,,,,,,,,,,,,,name_district
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Lankarchey B.O,194301,BO,Delivery,KARGIL,LADAKH,,,,,missing,37,6,,,,,,,,,,,,,name_district
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Chumathang B.O,194202,BO,Delivery,LEH LADAKH,LADAKH,,,,,missing,37,9,,,,,,,,,,,,,name_district
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Hemis Changa B.O,194201,BO,Delivery,LEH LADAKH,LADAKH,33.27291,78.42924,33.27291,78.42924,ok,37,9,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Kairy B.O,194202,BO,Delivery,LEH LADAKH,LADAKH,46.93846,30.964417,,,out_of_india,37,9,,,,,,,,,,,,,name_district
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Sakti B.O,194201,BO,Delivery,LEH LADAKH,LADAKH,33.9978347,77.8167096,33.9978347,77.8167096,ok,37,9,,,,,,,,,,,,,district_pip
-Madhya Pradesh Circle,Indore Region,Indore Moffusil Division,Haldi B.O,454331,BO,Delivery,DHAR,MADHYA PRADESH,35.251506,76.420875,35.251506,76.420875,ok,37,9,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Padum S.O,194302,PO,Delivery,KARGIL,LADAKH,34.553506,76.135043,34.553506,76.135043,ok,37,6,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,NYOMA MUD,194202,PO,Delivery,LEH LADAKH,LADAKH,33.205916,78.648384,33.205916,78.648384,ok,37,9,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,JAMMU RN,Rajouri Division,Thanamandi SO,185212,PO,Delivery,RAJOURI,JAMMU AND KASHMIR,33.3228,77.2217,33.3228,77.2217,ok,37,6,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Baroo S.O,194105,PO,Delivery,KARGIL,LADAKH,34.553506,76.135043,34.553506,76.135043,ok,37,6,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Drass S.O,194102,PO,Delivery,KARGIL,LADAKH,34.553506,76.135043,34.553506,76.135043,ok,37,6,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,BASGO B.O,194107,BO,Delivery,LEH LADAKH,LADAKH,34.2169,77.2833,34.2169,77.2833,ok,37,9,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Chuchul B.O,194101,BO,Delivery,LEH LADAKH,LADAKH,33.6029517,78.6561795,33.6029517,78.6561795,ok,37,9,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,CHUCHOT YOKMA B.O,194104,BO,Delivery,LEH LADAKH,LADAKH,33.799,77.757,33.799,77.757,ok,37,9,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,MATHOO B.O,194104,BO,Delivery,LEH LADAKH,LADAKH,77.645,33.996,33.996,77.645,swapped,37,9,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Spituk B.O,194101,BO,Delivery,LEH LADAKH,LADAKH,34.1152816,77.55481,34.1152816,77.55481,ok,37,9,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Chuchot Gongma B.O,194104,BO,Delivery,LEH LADAKH,LADAKH,33.799694,77.5758582,33.799694,77.5758582,ok,37,9,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,MINJI B.O,194103,BO,Delivery,KARGIL,LADAKH,34.4449844,76.0945661,34.4449844,76.0945661,ok,37,6,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,TAMBIS B.O,194103,BO,Delivery,KARGIL,LADAKH,34.4270531,76.0508158,34.4270531,76.0508158,ok,37,6,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Khardong B.O,194401,BO,Delivery,LEH LADAKH,LADAKH,34.4020402,77.6579077,34.4020402,77.6579077,ok,37,9,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Turtuk B.O,194401,BO,Delivery,LEH LADAKH,LADAKH,,,,,missing,37,9,,,,,,,,,,,,,name_district
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,BOGDANG B.O,194401,BO,Delivery,LEH LADAKH,LADAKH,,,,,missing,37,9,,,,,,,,,,,,,name_district
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,TANGYAR B.O,194401,BO,Delivery,LEH LADAKH,LADAKH,,,,,missing,37,9,,,,,,,,,,,,,name_district
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Matayan B.O,194102,BO,Delivery,KARGIL,LADAKH,,,,,missing,37,6,,,,,,,,,,,,,name_district
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Pandrass B.O,194102,BO,Delivery,KARGIL,LADAKH,,,,,missing,37,6,,,,,,,,,,,,,name_district
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Akchamal B.O,194103,BO,Delivery,KARGIL,LADAKH,34.5556665,76.1624331,34.5556665,76.1624331,ok,37,6,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Chanigund B.O,194103,BO,Delivery,KARGIL,LADAKH,34.5967281,76.0584023,34.5967281,76.0584023,ok,37,6,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Hardas B.O,194103,BO,Delivery,KARGIL,LADAKH,42.9777851,83.777627,,,out_of_india,37,6,,,,,,,,,,,,,name_district
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Shaimshakharboo B.O,194103,BO,Delivery,KARGIL,LADAKH,34.83667,76.27696,34.83667,76.27696,ok,37,9,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Tumail Colony B.O,194103,BO,Delivery,KARGIL,LADAKH,,,,,missing,37,6,,,,,,,,,,,,,name_district
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Alchi B.O,194107,BO,Delivery,LEH LADAKH,LADAKH,,,,,missing,37,9,,,,,,,,,,,,,name_district
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Temisgam B.O,194106,BO,Delivery,LEH LADAKH,LADAKH,34.3231277,76.9894996,34.3231277,76.9894996,ok,37,9,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Chiktan B.O,194109,BO,Delivery,KARGIL,LADAKH,34.4669059,76.5119628,34.4669059,76.5119628,ok,37,6,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Safi B.O,194109,BO,Delivery,KARGIL,LADAKH,34.2965661,76.2492484,34.2965661,76.2492484,ok,37,6,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Samray B.O,194109,BO,Delivery,KARGIL,LADAKH,34.16264,77.67143,34.16264,77.67143,ok,37,9,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,LAMSUSANDO B.O,194109,BO,Delivery,KARGIL,LADAKH,,,,,missing,37,6,,,,,,,,,,,,,name_district
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Karsha B.O,194302,BO,Delivery,KARGIL,LADAKH,33.5319456,76.9041612,33.5319456,76.9041612,ok,37,6,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Barsoo B.O,194301,BO,Delivery,KARGIL,LADAKH,,,,,missing,37,6,,,,,,,,,,,,,name_district
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,PURTAKCHEY B.O,194303,BO,Delivery,KARGIL,LADAKH,34.99447,78.78784,34.99447,78.78784,ok,37,9,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Yuljuk B.O,194303,BO,Delivery,KARGIL,LADAKH,34.1568282,75.9200149,34.1568282,75.9200149,ok,37,6,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Igoo B.O,194201,BO,Delivery,LEH LADAKH,LADAKH,33.832323,77.865038,33.832323,77.865038,ok,37,9,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,MARKHA B.O,194107,BO,Delivery,LEH LADAKH,LADAKH,,,,,missing,37,9,,,,,,,,,,,,,name_district
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Leh City S.O,194101,PO,Non Delivery,LEH LADAKH,LADAKH,,,,,missing,37,9,,,,,,,,,,,,,name_district
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Panikhar S.O,194303,PO,Delivery,KARGIL,LADAKH,34.553506,76.135043,34.553506,76.135043,ok,37,6,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Durbuk B.O,194101,BO,Delivery,LEH LADAKH,LADAKH,78.228,34.02,34.02,78.228,swapped,37,9,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Faing B.O,194101,BO,Delivery,LEH LADAKH,LADAKH,34.1839116,77.490315,34.1839116,77.490315,ok,37,9,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,CHUCHOT SHAMMA B.O,194104,BO,Delivery,LEH LADAKH,LADAKH,77.35864,33.96195,33.96195,77.35864,swapped,37,9,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Horzey B.O,194101,BO,Delivery,LEH LADAKH,LADAKH,34.2051016,77.0699921,34.2051016,77.0699921,ok,37,9,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Ney B.O,194107,BO,Delivery,LEH LADAKH,LADAKH,,,,,missing,37,9,,,,,,,,,,,,,name_district
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,CHOSKORE B.O,194103,BO,Delivery,KARGIL,LADAKH,34.4655817,76.1232976,34.4655817,76.1232976,ok,37,6,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Hunder B.O,194401,BO,Delivery,LEH LADAKH,LADAKH,34.5752836,77.4988753,34.5752836,77.4988753,ok,37,9,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Tiger Sumur B.O,194401,BO,Delivery,LEH LADAKH,LADAKH,,,,,missing,37,9,,,,,,,,,,,,,name_district
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Bhimbat B.O,194102,BO,Delivery,KARGIL,LADAKH,34.4320118,75.817805,34.4320118,75.817805,ok,37,6,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Mushkoo B.O,194102,BO,Delivery,KARGIL,LADAKH,34.13288,77.63356,34.13288,77.63356,ok,37,9,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Batalik B.O,194103,BO,Delivery,KARGIL,LADAKH,34.6537381,76.3434678,34.6537381,76.3434678,ok,37,6,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Karkitchoo B.O,194103,BO,Delivery,KARGIL,LADAKH,34.83667,76.27696,34.83667,76.27696,ok,37,9,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Lamayuru B.O,194106,BO,Delivery,LEH LADAKH,LADAKH,34.97879,76.05627,34.97879,76.05627,ok,37,9,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Bodhkharboo B.O,194109,BO,Delivery,KARGIL,LADAKH,34.2553363,76.6350519,34.2553363,76.6350519,ok,37,6,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Shakar B.O,194109,BO,Delivery,KARGIL,LADAKH,34.4147551,76.4427889,34.4147551,76.4427889,ok,37,6,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,CHA-LUNGNAK B.O,194302,BO,Delivery,KARGIL,LADAKH,,,,,missing,37,6,,,,,,,,,,,,,name_district
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,ABRAN B.O,194302,BO,Delivery,KARGIL,LADAKH,,,,,missing,37,6,,,,,,,,,,,,,name_district
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Hemiya B.O,194202,BO,Delivery,LEH LADAKH,LADAKH,,,,,missing,37,9,,,,,,,,,,,,,name_district
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Shara B.O,194201,BO,Delivery,LEH LADAKH,LADAKH,33.776658,78.0715512,33.776658,78.0715512,ok,37,9,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,KARZOK B.O,194202,BO,Delivery,LEH LADAKH,LADAKH,,,,,missing,37,9,,,,,,,,,,,,,name_district
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,SASPOL S.O,194107,PO,Delivery,LEH LADAKH,LADAKH,34.35191,77.170334,34.35191,77.170334,ok,37,9,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Trespone B.O,194103,BO,Delivery,KARGIL,LADAKH,34.4225847,76.0454428,34.4225847,76.0454428,ok,37,6,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,HUNDER DOK B.O,194401,BO,Delivery,LEH LADAKH,LADAKH,,,,,missing,37,9,,,,,,,,,,,,,name_district
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Chokiyal B.O,194102,BO,Delivery,KARGIL,LADAKH,,,,,missing,37,6,,,,,,,,,,,,,name_district
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Garkon B.O,194103,BO,Delivery,KARGIL,LADAKH,34.5646858,76.4817273,34.5646858,76.4817273,ok,37,6,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Pashkum B.O,194103,BO,Delivery,KARGIL,LADAKH,34.5116344,76.192857,34.5116344,76.192857,ok,37,6,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Yurbaltik B.O,194103,BO,Delivery,KARGIL,LADAKH,34.83667,76.27696,34.83667,76.27696,ok,37,9,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Nurla B.O,194106,BO,Delivery,LEH LADAKH,LADAKH,34.3020364,76.9837427,34.3020364,76.9837427,ok,37,9,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Skurbuchan B.O,194106,BO,Delivery,LEH LADAKH,LADAKH,34.4350386,76.70911,34.4350386,76.70911,ok,37,9,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Wanla B.O,194106,BO,Delivery,LEH LADAKH,LADAKH,34.97879,76.05627,34.97879,76.05627,ok,37,9,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Karamba B.O,194109,BO,Delivery,KARGIL,LADAKH,34.16264,77.67143,34.16264,77.67143,ok,37,9,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Lochum B.O,194109,BO,Delivery,KARGIL,LADAKH,34.16264,77.67143,34.16264,77.67143,ok,37,9,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Tache B.O,194109,BO,Delivery,KARGIL,LADAKH,34.16264,77.67143,34.16264,77.67143,ok,37,9,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Wakha B.O,194109,BO,Delivery,KARGIL,LADAKH,34.16264,77.67143,34.16264,77.67143,ok,37,9,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,KHANGRAL B.O,194109,BO,Delivery,KARGIL,LADAKH,,,,,missing,37,6,,,,,,,,,,,,,name_district
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Namsuru B.O,194303,BO,Delivery,KARGIL,LADAKH,34.99447,78.78784,34.99447,78.78784,ok,37,9,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Sangra B.O,194301,BO,Delivery,KARGIL,LADAKH,34.99447,78.78784,34.99447,78.78784,ok,37,9,,,,,,,,,,,,,district_pip
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Tikat B.O,194301,BO,Delivery,KARGIL,LADAKH,,,,,missing,37,6,,,,,,,,,,,,,name_district
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Chamray B.O,194201,BO,Delivery,LEH LADAKH,LADAKH,49.074146,1.30831,,,out_of_india,37,9,,,,,,,,,,,,,name_district
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Gia Meru B.O,194201,BO,Delivery,LEH LADAKH,LADAKH,,,,,missing,37,9,,,,,,,,,,,,,name_district
-Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Kungyam B.O,194202,BO,Delivery,LEH LADAKH,LADAKH,,,,,missing,37,9,,,,,,,,,,,,,name_district
+circlename,regionname,divisionname,officename,pincode,officetype,delivery,district_source,statename_source,latitude_dgov,longitude_dgov,latitude,longitude,coord_quality,coord_source,office_id,office_class,ho_name,so_name,working_hours,working_days,state_lgd,district_lgd,subdistrict_lgd,subdistrict_name,block_lgd,block_name,village_lgd,village_name,gp_lgd,gp_name,ulb_lgd,ulb_name,ward_lgd,ward_name,match_method
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Kargil S.O,194103,PO,Delivery,KARGIL,LADAKH,34.553506,76.135043,34.560171,76.1237,ok,isb,19660111,B,Leh H.O,,09:00-17:00,6,37,6,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Mulbek S.O,194109,PO,Delivery,KARGIL,LADAKH,34.553506,76.135043,34.381052,76.355988,ok,isb,19660114,C,Leh H.O,,09:00-17:00,6,37,6,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Sankoo S.O,194301,PO,Delivery,KARGIL,LADAKH,34.553506,76.135043,34.288457,75.962362,ok,isb,19660118,C,Leh H.O,,09:00-17:00,6,37,6,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,STOK B.O,194104,BO,Delivery,LEH LADAKH,LADAKH,37.8,122.4,,,missing,none,,,,,,,37,9,,,,,,,,,,,,,name_district
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,SALISKOT B.O,194103,BO,Delivery,KARGIL,LADAKH,34.409335,76.0130784,34.409335,76.0130784,ok,data.gov.in,,,,,,,37,6,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Saboo B.O,194104,BO,Delivery,LEH LADAKH,LADAKH,34.1328805,77.6335659,34.135129,77.636969,ok,isb,19100595,TRCA-I,Leh H.O,Chuglamsar S.O,10:00-14:00,6,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Panamik B.O,194401,BO,Delivery,LEH LADAKH,LADAKH,,,34.804862,77.524489,ok,isb,19100590,TRCA-I,Leh H.O,Diskit S.O,09:00-13:00,6,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Terchey B.O,194401,BO,Delivery,LEH LADAKH,LADAKH,,,34.662061,77.327835,ok,isb,19100615,TRCA-I,Leh H.O,Diskit S.O,09:00-13:00,6,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Silmoh B.O,194103,BO,Delivery,KARGIL,LADAKH,34.83667,76.27696,34.62911,76.323911,ok,isb,19100606,TRCA-I,Leh H.O,Kargil S.O,08:00-12:00,6,37,6,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Tumail B.O,194103,BO,Delivery,KARGIL,LADAKH,34.561096,76.2037245,34.56133,76.20382,ok,isb,19100621,TRCA-I,Leh H.O,Kargil S.O,10:00-14:00,6,37,6,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Biama B.O,194106,BO,Delivery,LEH LADAKH,LADAKH,34.1525914,77.5770485,34.605725,76.508355,ok,isb,19100533,TRCA-I,Leh H.O,Khalsi S.O,08:00-12:00,6,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Dumkhar B.O,194106,BO,Delivery,LEH LADAKH,LADAKH,34.1525934,77.5770465,34.39084,76.758722,ok,isb,19100547,TRCA-I,Leh H.O,Khalsi S.O,10:00-14:00,6,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Hanoo B.O,194106,BO,Delivery,LEH LADAKH,LADAKH,34.5924312,76.7631326,34.506687,76.626309,ok,isb,19100552,TRCA-I,Leh H.O,Khalsi S.O,09:00-13:00,6,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,LIKIR B.O,194107,BO,Delivery,LEH LADAKH,LADAKH,34.29032,77.213211,34.29032,77.213211,ok,data.gov.in,,,,,,,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Tia B.O,194106,BO,Delivery,LEH LADAKH,LADAKH,34.3412762,76.9743843,34.345288,76.969971,ok,isb,19100617,TRCA-I,Leh H.O,Khalsi S.O,08:30-13:20,6,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Omba B.O,194301,BO,Delivery,KARGIL,LADAKH,,,34.304199,75.9163,ok,isb,19100589,TRCA-I,Leh H.O,Sankoo S.O,10:00-14:00,6,37,6,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Parkachik B.O,194303,BO,Delivery,KARGIL,LADAKH,34.0528349,76.0017304,34.089993,75.991531,ok,isb,19100592,TRCA-I,Leh H.O,Panikhar S.O,08:00-12:00,6,37,6,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,KHAROO B.O,194201,BO,Delivery,LEH LADAKH,LADAKH,33.9198799,77.8703918,33.9198799,77.8703918,ok,data.gov.in,,,,,,,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Shey B.O,194201,BO,Delivery,LEH LADAKH,LADAKH,33.27291,78.42924,34.063824,77.650548,ok,isb,19100605,TRCA-I,Leh H.O,Thiksay S.O,12:00-16:00,6,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,NIMOO B.O,194107,BO,Delivery,LEH LADAKH,LADAKH,,,,,missing,none,,,,,,,37,9,,,,,,,,,,,,,name_district
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Kubat B.O,194401,BO,Delivery,LEH LADAKH,LADAKH,,,34.8397,77.4838,ok,isb,19100571,TRCA-I,Leh H.O,Diskit S.O,08:30-12:30,6,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Thasgam B.O,194103,BO,Delivery,KARGIL,LADAKH,34.4765982,75.9343414,34.477646,75.933952,ok,isb,19100616,TRCA-I,Leh H.O,Kargil S.O,09:00-13:00,6,37,6,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Hemis Shukpacahan B.O,194106,BO,Delivery,LEH LADAKH,LADAKH,34.97879,76.05627,34.97879,76.05627,ok,data.gov.in,,,,,,,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Takmachik B.O,194106,BO,Delivery,LEH LADAKH,LADAKH,34.2941412,76.7715134,34.382152,76.762835,ok,isb,19100611,TRCA-I,Leh H.O,Khalsi S.O,09:00-13:00,6,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,KANJI B.O,194106,BO,Delivery,LEH LADAKH,LADAKH,,,,,missing,none,,,,,,,37,9,,,,,,,,,,,,,name_district
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,LINGSHED B.O,194106,BO,Delivery,LEH LADAKH,LADAKH,,,,,missing,none,,,,,,,37,9,,,,,,,,,,,,,name_district
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Shargol B.O,194109,BO,Delivery,KARGIL,LADAKH,34.16264,77.67143,34.396487,76.306202,ok,isb,19100604,TRCA-I,Leh H.O,Mulbek S.O,09:00-13:00,6,37,6,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,KUKSHO B.O,194109,BO,Delivery,KARGIL,LADAKH,,,,,missing,none,,,,,,,37,6,,,,,,,,,,,,,name_district
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Zangla B.O,194302,BO,Delivery,KARGIL,LADAKH,33.67,76.8849,33.655469,76.990808,ok,isb,19100628,TRCA-I,Leh H.O,Padum S.O,10:00-14:00,6,37,6,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,AKSHOW B.O,194302,BO,Delivery,KARGIL,LADAKH,,,,,missing,none,,,,,,,37,6,,,,,,,,,,,,,name_district
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Khasgam Thuina B.O,194301,BO,Delivery,KARGIL,LADAKH,,,,,missing,none,,,,,,,37,6,,,,,,,,,,,,,name_district
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Lankarchey B.O,194301,BO,Delivery,KARGIL,LADAKH,,,34.321407,75.959675,ok,isb,19100576,TRCA-I,Leh H.O,Sankoo S.O,10:00-14:00,6,37,6,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Chumathang B.O,194202,BO,Delivery,LEH LADAKH,LADAKH,,,33.360069,78.341552,ok,isb,19100546,TRCA-I,Leh H.O,Nyoma Mud,10:00-14:00,6,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Hemis Changa B.O,194201,BO,Delivery,LEH LADAKH,LADAKH,33.27291,78.42924,33.913235,77.709493,ok,isb,19100554,TRCA-I,Leh H.O,Thiksay S.O,10:00-14:00,6,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Kairy B.O,194202,BO,Delivery,LEH LADAKH,LADAKH,46.93846,30.964417,,,missing,none,,,,,,,37,9,,,,,,,,,,,,,name_district
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Sakti B.O,194201,BO,Delivery,LEH LADAKH,LADAKH,33.9978347,77.8167096,33.99753,77.816101,ok,isb,19100597,TRCA-I,Leh H.O,Thiksay S.O,10:00-14:00,6,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Khalsi S.O,194106,PO,Delivery,LEH LADAKH,LADAKH,34.152838,77.577038,34.321389,76.879333,ok,isb,19660112,C,Leh H.O,,09:00-17:00,6,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Padum S.O,194302,PO,Delivery,KARGIL,LADAKH,34.553506,76.135043,33.473079,76.883865,ok,isb,19660116,C,Leh H.O,,09:00-17:00,6,37,6,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,NYOMA MUD,194202,PO,Delivery,LEH LADAKH,LADAKH,33.205916,78.648384,33.205916,78.648384,ok,data.gov.in,,,,,,,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Baroo S.O,194105,PO,Delivery,KARGIL,LADAKH,34.553506,76.135043,34.553506,76.135043,ok,data.gov.in,,,,,,,37,6,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Chuglamsar S.O,194104,PO,Delivery,LEH LADAKH,LADAKH,34.152838,77.577038,34.097667,77.603472,ok,isb,19660108,C,Leh H.O,,09:00-17:00,6,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Drass S.O,194102,PO,Delivery,KARGIL,LADAKH,34.553506,76.135043,34.429869,75.756996,ok,isb,19660110,C,Leh H.O,,09:00-17:00,6,37,6,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,BASGO B.O,194107,BO,Delivery,LEH LADAKH,LADAKH,34.2169,77.2833,34.2169,77.2833,ok,data.gov.in,,,,,,,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Chuchul B.O,194101,BO,Delivery,LEH LADAKH,LADAKH,33.6029517,78.6561795,33.601563,78.641757,ok,isb,19100545,TRCA-I,Leh H.O,,08:00-12:00,6,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,CHUCHOT YOKMA B.O,194104,BO,Delivery,LEH LADAKH,LADAKH,33.799,77.757,33.799,77.757,ok,data.gov.in,,,,,,,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,MATHOO B.O,194104,BO,Delivery,LEH LADAKH,LADAKH,77.645,33.996,33.996,77.645,ok,data.gov.in,,,,,,,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Spituk B.O,194101,BO,Delivery,LEH LADAKH,LADAKH,34.1152816,77.55481,34.125529,77.52789,ok,isb,19100608,TRCA-I,Leh H.O,,10:00-14:00,6,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Chuchot Gongma B.O,194104,BO,Delivery,LEH LADAKH,LADAKH,33.799694,77.5758582,34.030702,77.65892,ok,isb,19100542,TRCA-I,Leh H.O,Chuglamsar S.O,10:00-14:00,6,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,MINJI B.O,194103,BO,Delivery,KARGIL,LADAKH,34.4449844,76.0945661,34.4449844,76.0945661,ok,data.gov.in,,,,,,,37,6,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,TAMBIS B.O,194103,BO,Delivery,KARGIL,LADAKH,34.4270531,76.0508158,34.4270531,76.0508158,ok,data.gov.in,,,,,,,37,6,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Khardong B.O,194401,BO,Delivery,LEH LADAKH,LADAKH,34.4020402,77.6579077,34.400654,77.655983,ok,isb,19100568,TRCA-I,Leh H.O,Diskit S.O,08:00-12:00,6,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Turtuk B.O,194401,BO,Delivery,LEH LADAKH,LADAKH,,,34.847169,76.824446,ok,isb,19100623,TRCA-I,Leh H.O,Diskit S.O,11:00-15:00,6,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,BOGDANG B.O,194401,BO,Delivery,LEH LADAKH,LADAKH,,,,,missing,none,,,,,,,37,9,,,,,,,,,,,,,name_district
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,TANGYAR B.O,194401,BO,Delivery,LEH LADAKH,LADAKH,,,,,missing,none,,,,,,,37,9,,,,,,,,,,,,,name_district
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Matayan B.O,194102,BO,Delivery,KARGIL,LADAKH,,,34.370122,75.590838,ok,isb,19100581,TRCA-I,Leh H.O,Drass S.O,09:00-13:00,6,37,6,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Pandrass B.O,194102,BO,Delivery,KARGIL,LADAKH,,,34.41155,75.632394,ok,isb,19100591,TRCA-I,Leh H.O,Drass S.O,09:00-13:00,6,37,6,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Akchamal B.O,194103,BO,Delivery,KARGIL,LADAKH,34.5556665,76.1624331,34.55547,76.162799,ok,isb,19100526,TRCA-I,Leh H.O,Kargil S.O,09:00-13:00,6,37,6,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Chanigund B.O,194103,BO,Delivery,KARGIL,LADAKH,34.5967281,76.0584023,34.595815,76.057546,ok,isb,19100538,TRCA-I,Leh H.O,Kargil S.O,08:00-12:00,6,37,6,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Hardas B.O,194103,BO,Delivery,KARGIL,LADAKH,42.9777851,83.777627,34.393369,76.94353,ok,isb,19100553,TRCA-I,Leh H.O,Kargil S.O,12:30-16:30,6,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Shaimshakharboo B.O,194103,BO,Delivery,KARGIL,LADAKH,34.83667,76.27696,34.540793,75.990622,ok,isb,19100601,TRCA-I,Leh H.O,Kargil S.O,08:00-12:00,6,37,6,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Tumail Colony B.O,194103,BO,Delivery,KARGIL,LADAKH,,,34.54442,76.15407,ok,isb,19100622,TRCA-I,Leh H.O,Kargil S.O,08:00-12:00,6,37,6,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Alchi B.O,194107,BO,Delivery,LEH LADAKH,LADAKH,,,34.224798,77.171555,ok,isb,19100528,TRCA-I,Leh H.O,Saspol S.O,11:00-15:00,6,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Temisgam B.O,194106,BO,Delivery,LEH LADAKH,LADAKH,34.3231277,76.9894996,34.526619,77.176232,ok,isb,19100614,TRCA-I,Leh H.O,Khalsi S.O,10:00-14:00,6,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Chiktan B.O,194109,BO,Delivery,KARGIL,LADAKH,34.4669059,76.5119628,34.466474,76.512432,ok,isb,19100539,TRCA-I,Leh H.O,Mulbek S.O,08:00-12:00,6,37,6,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Safi B.O,194109,BO,Delivery,KARGIL,LADAKH,34.2965661,76.2492484,34.2965661,76.2492484,ok,data.gov.in,,,,,,,37,6,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Samray B.O,194109,BO,Delivery,KARGIL,LADAKH,34.16264,77.67143,34.412053,76.522526,ok,isb,19100599,TRCA-I,Leh H.O,Mulbek S.O,08:00-12:00,6,37,6,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,LAMSUSANDO B.O,194109,BO,Delivery,KARGIL,LADAKH,,,,,missing,none,,,,,,,37,6,,,,,,,,,,,,,name_district
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Karsha B.O,194302,BO,Delivery,KARGIL,LADAKH,33.5319456,76.9041612,33.531789,76.903984,ok,isb,19100565,TRCA-I,Leh H.O,Padum S.O,08:30-12:30,6,37,6,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Barsoo B.O,194301,BO,Delivery,KARGIL,LADAKH,,,34.256068,76.048764,ok,isb,19100529,TRCA-I,Leh H.O,Sankoo S.O,10:00-14:00,6,37,6,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,PURTAKCHEY B.O,194303,BO,Delivery,KARGIL,LADAKH,34.99447,78.78784,34.99447,78.78784,ok,data.gov.in,,,,,,,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Yuljuk B.O,194303,BO,Delivery,KARGIL,LADAKH,34.1568282,75.9200149,34.14142,75.95274,ok,isb,19100626,TRCA-I,Leh H.O,Panikhar S.O,10:00-14:00,6,37,6,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Igoo B.O,194201,BO,Delivery,LEH LADAKH,LADAKH,33.832323,77.865038,33.900643,77.804492,ok,isb,19100560,TRCA-I,Leh H.O,Thiksay S.O,10:00-14:00,6,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,MARKHA B.O,194107,BO,Delivery,LEH LADAKH,LADAKH,,,,,missing,none,,,,,,,37,9,,,,,,,,,,,,,name_district
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Diskit S.O,194401,PO,Delivery,LEH LADAKH,LADAKH,34.152838,77.577038,34.550342,77.551444,ok,isb,19660109,C,Leh H.O,,09:00-17:00,6,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Leh City S.O,194101,PO,Non Delivery,LEH LADAKH,LADAKH,,,34.163769,77.585465,ok,isb,19660113,C,Leh H.O,,09:00-17:00,6,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Panikhar S.O,194303,PO,Delivery,KARGIL,LADAKH,34.553506,76.135043,34.115523,75.950038,ok,isb,19660117,C,Leh H.O,,09:00-17:00,6,37,6,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Durbuk B.O,194101,BO,Delivery,LEH LADAKH,LADAKH,78.228,34.02,34.033748,78.168734,ok,isb,19100548,TRCA-I,Leh H.O,,10:00-14:00,6,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Faing B.O,194101,BO,Delivery,LEH LADAKH,LADAKH,34.1839116,77.490315,34.1839116,77.490315,ok,data.gov.in,,,,,,,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,CHUCHOT SHAMMA B.O,194104,BO,Delivery,LEH LADAKH,LADAKH,77.35864,33.96195,33.96195,77.35864,ok,data.gov.in,,,,,,,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Horzey B.O,194101,BO,Delivery,LEH LADAKH,LADAKH,34.2051016,77.0699921,34.179423,77.589925,ok,isb,19100557,TRCA-I,Leh H.O,,10:00-14:00,6,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Ney B.O,194107,BO,Delivery,LEH LADAKH,LADAKH,,,34.273165,77.298192,ok,isb,19100586,TRCA-I,Leh H.O,Saspol S.O,08:00-12:00,6,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,CHOSKORE B.O,194103,BO,Delivery,KARGIL,LADAKH,34.4655817,76.1232976,34.4655817,76.1232976,ok,data.gov.in,,,,,,,37,6,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Hunder B.O,194401,BO,Delivery,LEH LADAKH,LADAKH,34.5752836,77.4988753,34.582892,77.477501,ok,isb,19100558,TRCA-I,Leh H.O,Diskit S.O,08:00-12:00,6,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Tiger Sumur B.O,194401,BO,Delivery,LEH LADAKH,LADAKH,,,,,missing,none,,,,,,,37,9,,,,,,,,,,,,,name_district
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Bhimbat B.O,194102,BO,Delivery,KARGIL,LADAKH,34.4320118,75.817805,34.432046,75.817659,ok,isb,19100532,TRCA-I,Leh H.O,Drass S.O,08:00-12:00,6,37,6,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Mushkoo B.O,194102,BO,Delivery,KARGIL,LADAKH,34.13288,77.63356,34.436962,75.66835,ok,isb,19100584,TRCA-I,Leh H.O,Drass S.O,08:30-12:30,6,37,6,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Batalik B.O,194103,BO,Delivery,KARGIL,LADAKH,34.6537381,76.3434678,34.656029,76.341395,ok,isb,19100531,TRCA-I,Leh H.O,Kargil S.O,08:00-12:00,6,37,6,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Karkitchoo B.O,194103,BO,Delivery,KARGIL,LADAKH,34.83667,76.27696,34.602,76.047237,ok,isb,19100564,TRCA-I,Leh H.O,Kargil S.O,09:00-13:00,6,37,6,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Lamayuru B.O,194106,BO,Delivery,LEH LADAKH,LADAKH,34.97879,76.05627,34.282775,76.773085,ok,isb,19100574,TRCA-I,Leh H.O,Khalsi S.O,10:00-14:00,6,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Bodhkharboo B.O,194109,BO,Delivery,KARGIL,LADAKH,34.2553363,76.6350519,34.336797,76.568375,ok,isb,19100534,TRCA-I,Leh H.O,Mulbek S.O,08:00-12:00,6,37,6,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Shakar B.O,194109,BO,Delivery,KARGIL,LADAKH,34.4147551,76.4427889,34.507995,76.455185,ok,isb,19100602,TRCA-I,Leh H.O,Mulbek S.O,10:00-14:00,6,37,6,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,CHA-LUNGNAK B.O,194302,BO,Delivery,KARGIL,LADAKH,,,,,missing,none,,,,,,,37,6,,,,,,,,,,,,,name_district
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,ABRAN B.O,194302,BO,Delivery,KARGIL,LADAKH,,,,,missing,none,,,,,,,37,6,,,,,,,,,,,,,name_district
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Hemiya B.O,194202,BO,Delivery,LEH LADAKH,LADAKH,,,33.653175,78.013534,ok,isb,19100556,TRCA-I,Leh H.O,Nyoma Mud,10:00-14:00,6,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Shara B.O,194201,BO,Delivery,LEH LADAKH,LADAKH,33.776658,78.0715512,33.814672,77.907004,ok,isb,19100603,TRCA-I,Leh H.O,Thiksay S.O,08:00-12:00,6,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,KARZOK B.O,194202,BO,Delivery,LEH LADAKH,LADAKH,,,,,missing,none,,,,,,,37,9,,,,,,,,,,,,,name_district
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Thiksay S.O,194201,PO,Delivery,LEH LADAKH,LADAKH,34.152838,77.577038,34.052349,77.666854,ok,isb,19660120,C,Leh H.O,,09:00-17:00,6,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,SASPOL S.O,194107,PO,Delivery,LEH LADAKH,LADAKH,34.35191,77.170334,34.35191,77.170334,ok,data.gov.in,,,,,,,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Leh H.O,194101,HO,Delivery,LEH LADAKH,LADAKH,34.152838,77.577038,34.149038,77.57428,ok,isb,19360005,HSG-I,,,09:00-17:00,6,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Trespone B.O,194103,BO,Delivery,KARGIL,LADAKH,34.4225847,76.0454428,34.422565,76.047015,ok,isb,19100620,TRCA-I,Leh H.O,Kargil S.O,10:00-14:00,6,37,6,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,HUNDER DOK B.O,194401,BO,Delivery,LEH LADAKH,LADAKH,,,,,missing,none,,,,,,,37,9,,,,,,,,,,,,,name_district
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Chokiyal B.O,194102,BO,Delivery,KARGIL,LADAKH,,,34.423038,75.890164,ok,isb,19100540,TRCA-I,Leh H.O,Drass S.O,08:30-12:30,6,37,6,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Garkon B.O,194103,BO,Delivery,KARGIL,LADAKH,34.5646858,76.4817273,34.634604,76.442839,ok,isb,19100550,TRCA-I,Leh H.O,Kargil S.O,11:00-15:00,6,37,6,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Pashkum B.O,194103,BO,Delivery,KARGIL,LADAKH,34.5116344,76.192857,34.519994,76.187161,ok,isb,19100593,TRCA-I,Leh H.O,Kargil S.O,08:30-12:30,6,37,6,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Yurbaltik B.O,194103,BO,Delivery,KARGIL,LADAKH,34.83667,76.27696,34.83667,76.27696,ok,data.gov.in,,,,,,,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Nurla B.O,194106,BO,Delivery,LEH LADAKH,LADAKH,34.3020364,76.9837427,34.301167,76.981064,ok,isb,19100588,TRCA-I,Leh H.O,Khalsi S.O,11:00-15:00,6,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Skurbuchan B.O,194106,BO,Delivery,LEH LADAKH,LADAKH,34.4350386,76.70911,34.433799,76.708657,ok,isb,19100607,TRCA-I,Leh H.O,Khalsi S.O,10:00-14:00,6,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Wanla B.O,194106,BO,Delivery,LEH LADAKH,LADAKH,34.97879,76.05627,34.247898,76.830836,ok,isb,19100625,TRCA-I,Leh H.O,Khalsi S.O,10:00-12:00,6,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Karamba B.O,194109,BO,Delivery,KARGIL,LADAKH,34.16264,77.67143,34.386158,76.250729,ok,isb,19100563,TRCA-I,Leh H.O,Mulbek S.O,08:00-12:00,6,37,6,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Lochum B.O,194109,BO,Delivery,KARGIL,LADAKH,34.16264,77.67143,34.466026,76.256059,ok,isb,19100579,TRCA-I,Leh H.O,Mulbek S.O,09:00-13:00,6,37,6,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Tache B.O,194109,BO,Delivery,KARGIL,LADAKH,34.16264,77.67143,34.16264,77.67143,ok,data.gov.in,,,,,,,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Wakha B.O,194109,BO,Delivery,KARGIL,LADAKH,34.16264,77.67143,34.379402,76.395211,ok,isb,19100624,TRCA-I,Leh H.O,Mulbek S.O,09:30-13:30,6,37,6,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,KHANGRAL B.O,194109,BO,Delivery,KARGIL,LADAKH,,,,,missing,none,,,,,,,37,6,,,,,,,,,,,,,name_district
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Namsuru B.O,194303,BO,Delivery,KARGIL,LADAKH,34.99447,78.78784,34.134085,75.96327,ok,isb,19100585,TRCA-I,Leh H.O,Panikhar S.O,08:30-12:30,6,37,6,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Sangra B.O,194301,BO,Delivery,KARGIL,LADAKH,34.99447,78.78784,34.222347,75.97328,ok,isb,19100600,TRCA-I,Leh H.O,Sankoo S.O,10:00-14:00,6,37,6,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Tikat B.O,194301,BO,Delivery,KARGIL,LADAKH,,,34.236888,76.089011,ok,isb,19100619,TRCA-I,Leh H.O,Sankoo S.O,10:00-14:00,6,37,6,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Chamray B.O,194201,BO,Delivery,LEH LADAKH,LADAKH,49.074146,1.30831,33.948286,77.781478,ok,isb,19100537,TRCA-I,Leh H.O,Thiksay S.O,10:00-14:00,6,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Gia Meru B.O,194201,BO,Delivery,LEH LADAKH,LADAKH,,,33.652636,77.736425,ok,isb,19100551,TRCA-I,Leh H.O,Thiksay S.O,11:00-15:00,6,37,9,,,,,,,,,,,,,district_pip
+Jammu Kashmir Circle,Srinagar HQ Region,Leh Division,Kungyam B.O,194202,BO,Delivery,LEH LADAKH,LADAKH,,,33.534846,78.338211,ok,isb,19100573,TRCA-I,Leh H.O,Nyoma Mud,10:00-14:00,6,37,9,,,,,,,,,,,,,district_pip

@@ -19,7 +19,7 @@ import duckdb
 ROOT = Path(__file__).resolve().parent.parent
 HOME = Path(os.environ["HOME"])
 
-PIN = ROOT / "data" / "pincode_source.csv"
+PIN = ROOT / "data" / "pincode_merged.csv"
 OUT = ROOT / "data" / "pincodes_enriched.csv"
 
 BHARATLAS = HOME / "Downloads" / "bharatlas" / "originals"
@@ -48,14 +48,23 @@ def main():
 
     t0 = time.time()
     con.execute(f"""
+      CREATE TABLE src_raw AS
+      SELECT * FROM read_csv('{args.pin}', header=true, all_varchar=true, nullstr='NA')
+    """)
+    con.execute("""
       CREATE TABLE src AS
       SELECT ROW_NUMBER() OVER () AS rid,
-             circlename, regionname, divisionname, officename, pincode,
+             circlename, regionname, divisionname, officename,
+             TRY_CAST(pincode AS INTEGER) AS pincode,
              officetype, delivery, district, statename,
-             TRY_CAST(latitude  AS DOUBLE) AS lat_raw,
-             TRY_CAST(longitude AS DOUBLE) AS lon_raw
-      FROM read_csv('{args.pin}', header=true, nullstr='NA',
-                    types={{'latitude':'VARCHAR','longitude':'VARCHAR'}})
+             TRY_CAST(latitude  AS DOUBLE) AS orig_dg_lat,
+             TRY_CAST(longitude AS DOUBLE) AS orig_dg_lon,
+             TRY_CAST(latitude_final  AS DOUBLE) AS lat_raw,
+             TRY_CAST(longitude_final AS DOUBLE) AS lon_raw,
+             coord_source,
+             office_id, office_class, ho_name, so_name,
+             working_hours, working_days
+      FROM src_raw
     """)
     print(f"[{time.time()-t0:4.1f}s] loaded source: {con.execute('SELECT COUNT(*) FROM src').fetchone()[0]:,} rows")
 
@@ -185,9 +194,11 @@ def main():
           sc.officename, sc.pincode, sc.officetype, sc.delivery,
           sc.district  AS district_source,
           sc.statename AS statename_source,
-          sc.lat_raw AS latitude_raw, sc.lon_raw AS longitude_raw,
+          sc.orig_dg_lat AS latitude_dgov, sc.orig_dg_lon AS longitude_dgov,
           sc.lat     AS latitude,     sc.lon     AS longitude,
-          sc.coord_quality,
+          sc.coord_quality, sc.coord_source,
+          sc.office_id, sc.office_class, sc.ho_name, sc.so_name,
+          sc.working_hours, sc.working_days,
           COALESCE(v.state_lgd,    TRY_CAST(w.ward_state_lgd    AS INTEGER), d.state_lgd,    n.state_lgd_nm)    AS state_lgd,
           COALESCE(v.district_lgd, TRY_CAST(w.ward_district_lgd AS INTEGER), d.district_lgd, n.district_lgd_nm) AS district_lgd,
           v.subdistrict_lgd, v.subdistrict_name,

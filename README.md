@@ -6,7 +6,7 @@
 
 **165,627 post offices across 36 states and UTs, each tagged with LGD administrative codes (state → district → sub-district → block → village → Gram Panchayat, or ward → ULB), derived by spatial point-in-polygon join over bharatlas boundary layers.**
 
-[![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE) [![Data: GODL--India + CC--BY--4.0](https://img.shields.io/badge/data-GODL--India%20%2F%20CC--BY--4.0-green.svg)](LICENSE-DATA.md) [![Offices: 165,627](https://img.shields.io/badge/offices-165%2C627-orange.svg)](data/pincodes_enriched.csv) [![Village match: 80.7%](https://img.shields.io/badge/village%20match-80.7%25-blueviolet.svg)](manifest.json)
+[![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE) [![Data: GODL + ODC--By + CC--BY](https://img.shields.io/badge/data-GODL--India%20%2F%20ODC--By%20%2F%20CC--BY--4.0-green.svg)](LICENSE-DATA.md) [![Offices: 165,627](https://img.shields.io/badge/offices-165%2C627-orange.svg)](data/pincodes_enriched.csv) [![Village match: 89.5%](https://img.shields.io/badge/village%20match-89.5%25-blueviolet.svg)](manifest.json) [![Coord coverage: 99.0%](https://img.shields.io/badge/coord%20coverage-99.0%25-brightgreen.svg)](manifest.json)
 
 **[⬇️ All-India CSV](data/pincodes_enriched.csv)** &nbsp;·&nbsp; **[🗂️ Per-state CSVs](data/states/)** &nbsp;·&nbsp; **[🧭 Schema](docs/SCHEMA.md)** &nbsp;·&nbsp; **[📖 Methodology](docs/METHODOLOGY.md)** &nbsp;·&nbsp; **[🙏 Credits](#credits)**
 
@@ -23,29 +23,24 @@ This repo builds it, once, and publishes the result.
 - **One row per post office**, same count as the source (165,627).
 - **LGD codes attached** by spatial point-in-polygon over the bharatlas boundary layers.
 - **Match provenance recorded** on every row — you can see whether a code came from a village PIP, a ward PIP, a district PIP, or a name-only fallback.
-- **Coordinate hygiene** built in — rows with missing, swapped or out-of-India coords are flagged, not silently mislocated.
+- **Per-row coordinate provenance** — `coord_source` tells you whether a row's coord came from data.gov.in or ISB's India Data Portal. Pick a subset by license if you need to.
+- **Coordinate hygiene** built in — bad coords (wrong state/district on data.gov's side) are adjudicated by district PIP against the claimed district.
 
 ## What is in `data/pincodes_enriched.csv`
 
-Twenty-eight columns per row. Full reference in [docs/SCHEMA.md](docs/SCHEMA.md).
+Thirty-six columns per row. Full reference in [docs/SCHEMA.md](docs/SCHEMA.md).
 
 | Group | Columns |
 |---|---|
-| Source (data.gov.in) | `circlename`, `regionname`, `divisionname`, `officename`, `pincode`, `officetype`, `delivery`, `district_source`, `statename_source`, `latitude_raw`, `longitude_raw` |
-| Cleaned | `latitude`, `longitude`, `coord_quality` |
+| Source (data.gov.in) | `circlename`, `regionname`, `divisionname`, `officename`, `pincode`, `officetype`, `delivery`, `district_source`, `statename_source` |
+| Coordinates | `latitude_dgov`, `longitude_dgov`, `latitude`, `longitude`, `coord_quality`, `coord_source` |
+| Operational (ISB IDP, ODC-By 1.0) | `office_id`, `office_class`, `ho_name`, `so_name`, `working_hours`, `working_days` |
 | LGD admin codes | `state_lgd`, `district_lgd`, `subdistrict_lgd`, `subdistrict_name`, `block_lgd`, `block_name`, `village_lgd`, `village_name`, `gp_lgd`, `gp_name`, `ulb_lgd`, `ulb_name`, `ward_lgd`, `ward_name` |
 | Provenance | `match_method` |
 
-Sample rows:
-
-```csv
-Madhya Pradesh Circle,Indore Region,Indore Moffusil Division,Bijwad B.O,455440,BO,Delivery,DEWAS,MADHYA PRADESH,22.706868,76.569052,22.706868,76.569052,ok,23,402,3527,Kannod,3812,KANNOD,473725,Bijwad,136943,BIJWAD,,,,,village_pip
-Madhya Pradesh Circle,Indore Region,Indore Moffusil Division,Bhamar,455459,BO,Delivery,DEWAS,MADHYA PRADESH,22.535499,76.684583,22.535499,76.684583,ok,23,402,3528,Satwas,3812,KANNOD,802252,Satwas (NP),0,"",802252,Satwas,6,Lal Bahadur Shastri Ward,village+ward_pip
-```
-
 ## Per-state CSVs
 
-For users who only need one state, the same schema is also published split by state under [`data/states/`](data/states/) — 36 LGD-canonical buckets plus `unknown.csv` for the 113 rows with no state information in the source. The split is lossless: the row counts add back to 165,627.
+For users who only need one state, the same schema is also published split by state under [`data/states/`](data/states/) — 36 LGD-canonical buckets plus `unknown.csv` for the few rows with no state information in the source. The split is lossless: the row counts add back to 165,627.
 
 File naming matches the state slugs used in [india-boundaries](https://github.com/ashutoshsinghai/india-boundaries) and [lgd-india](https://github.com/ashutoshsinghai/lgd-india), so a state can be joined across all three repositories by its slug.
 
@@ -53,35 +48,34 @@ File naming matches the state slugs used in [india-boundaries](https://github.co
 
 | Column | Rows populated | % |
 |---|---:|---:|
-| `state_lgd` | 165,514 | 99.9% |
-| `district_lgd` | 164,015 | 99.0% |
-| `subdistrict_lgd`, `block_lgd`, `village_lgd`, `gp_lgd` | 133,645 | 80.7% |
-| `ulb_lgd`, `ward_lgd` | 24,447 | 14.8% (urban offices) |
+| `state_lgd` | 165,558 | 100.0% |
+| `district_lgd` | 165,405 | 99.9% |
+| `subdistrict_lgd`, `block_lgd`, `village_lgd`, `gp_lgd` | 148,255 | 89.5% |
+| `ulb_lgd`, `ward_lgd` | 14,628 | 8.8% (urban offices) |
 
-Note: this column coverage excludes "ghost" bharatlas polygons (unnamed polygons with `vil_lgd=0`). About 9,000 rows that would otherwise have been falsely tagged to a ghost polygon are now left with only district/sub-district-level codes via the `district_pip` and `ward_pip` fallbacks, which is more honest.
+Note: coord coverage is 99.0% (164,982 rows have a valid lat/long), up from 91.6% in data.gov.in alone. The lift comes from filling 13,853 rows whose data.gov.in coord was null or out-of-India with ISB India Data Portal's geocoded coord. For rows where both sources had a coord but they disagreed by >10 km, district-PIP adjudication was used and ISB was chosen for 15,905 of those cases.
 
 ### Match methods
 
 | Method | Rows | % |
 |---|---:|---:|
-| `village_pip` | 112,908 | 68.2% |
-| `village+ward_pip` | 20,737 | 12.5% |
-| `name_district` | 14,002 | 8.5% |
-| `district_pip` | 12,679 | 7.7% |
-| `ward_pip` | 3,689 | 2.2% |
-| `name_state` | 1,499 | 0.9% |
-| `unmatched` | 113 | 0.1% |
+| `village_pip` | 136,040 | 82.1% |
+| `district_pip` | 13,204 | 8.0% |
+| `village+ward_pip` | 12,215 | 7.4% |
+| `ward_pip` | 2,397 | 1.4% |
+| `name_district` | 1,549 | 0.9% |
+| `name_state` | 153 | 0.1% |
+| `unmatched` | 69 | 0.0% |
 
-### Coordinate quality in the source
+### Coordinate provenance (`coord_source`)
 
-| Bucket | Rows |
-|---|---:|
-| `ok` (inside India bbox) | 150,983 |
-| `missing` (null lat or lon) | 12,015 |
-| `out_of_india` (bad values) | 1,838 |
-| `swapped` (lat/lon exchanged in source) | 791 |
+| Source | Rows | % | Terms |
+|---|---:|---:|---|
+| `isb` (India Data Portal) | 151,183 | 91.3% | ODC-By 1.0 |
+| `data.gov.in` | 12,799 | 7.7% | GODL-India |
+| `none` (neither source had a coord) | 1,645 | 1.0% | — |
 
-The 791 `swapped` rows are auto-corrected before PIP. The `missing` and `out_of_india` rows fall back to state/district name-match.
+To use only coords under GODL-India terms, filter `coord_source = 'data.gov.in'`.
 
 ## How to use
 
@@ -115,10 +109,12 @@ WHERE gp_name = 'BIJWAD';
 pip install duckdb
 # Make sure these local inputs exist:
 #   data/pincode_source.csv                           (in this repo)
-#   ~/Desktop/Open Source/lgd-india/data/lgd.sqlite  (from github.com/ashutoshsinghai/lgd-india)
-#   ~/Downloads/bharatlas/originals/*.parquet         (from bharatlas.com)
+#   data/sources/isb_slim.csv                         (in this repo — 9-column slim of ISB IDP, ODC-By 1.0)
+#   ~/Desktop/Open Source/lgd-india/data/lgd.sqlite   (from github.com/ashutoshsinghai/lgd-india)
+#   ~/Downloads/bharatlas/originals/*.parquet          (from bharatlas.com)
 
-python scripts/enrich.py          # ~3 min end-to-end
+python scripts/merge_isb.py       # merges data.gov.in + ISB with per-row provenance (~15 s)
+python scripts/enrich.py          # PIP + name-join (~3 min)
 python scripts/split.py           # splits enriched output into data/states/
 python scripts/verify.py          # exits 0 on clean build
 python scripts/build_manifest.py  # updates manifest.json
@@ -137,31 +133,37 @@ README.md             this page
 manifest.json         source provenance, file SHA-256, match stats, schema
 data/
   pincode_source.csv    the data.gov.in input (committed for reproducibility)
+  pincode_merged.csv    data.gov.in + ISB merged source (intermediate, committed)
   pincodes_enriched.csv the enriched output (all-India, one row per office)
+  sources/
+    isb_slim.csv        slim 9-column copy of ISB IDP (ODC-By 1.0), committed for reproducibility
   states/               the enriched output split by state (36 + unknown.csv)
   verify-report.json    per-check PASS/FAIL from the last verify run
 scripts/
+  merge_isb.py        merges data.gov.in + ISB with district-PIP adjudication
   enrich.py           the PIP + name-join pipeline
   verify.py           invariant checks
+  split.py            splits into per-state CSVs
   build_manifest.py   regenerates manifest.json
 docs/
   SCHEMA.md           every column, type, source step
   METHODOLOGY.md      how the enrichment is actually built
 LICENSE               MIT, for the code
-LICENSE-DATA.md       the three data licences this derivative combines
-ATTRIBUTION.md        how to credit the three publishers
+LICENSE-DATA.md       the four data licences this derivative combines
+ATTRIBUTION.md        how to credit the four publishers
 ```
 
 ## Licence
 
 - **Code and documentation:** [MIT](LICENSE).
-- **Data:** a derivative of three Government of India open datasets. Redistributed under the most-restrictive upstream licence (**CC-BY-4.0**, from the bharatlas districts layer). Details in [LICENSE-DATA.md](LICENSE-DATA.md).
+- **Data:** a derivative of four Government of India + academic open datasets. Redistributed under **CC-BY-4.0**, which is compatible with the four upstream licences (GODL-India, ODC-By 1.0, and CC-BY-4.0). Details in [LICENSE-DATA.md](LICENSE-DATA.md).
 
-This project is **not affiliated** with the Department of Posts, the Ministry of Panchayati Raj, the Ministry of Housing and Urban Affairs, NIC, bharatlas, or any Government of India body.
+This project is **not affiliated** with the Department of Posts, the Ministry of Panchayati Raj, the Ministry of Housing and Urban Affairs, NIC, bharatlas, the Indian School of Business, or any other body.
 
 ## Related
 
 - **[data.gov.in — All India Pincode Directory](https://data.gov.in/resources/all-india-pincode-directory-latitude-longitude)** — the raw 11-column source without admin codes.
+- **[India Data Portal — Post Office Details](https://indiadataportal.com/p/india-post/r/moc-post_office_details-pl-ot-pnc)** — ISB's enriched version. We take only coords + operational fields from it, not their full file.
 - **[lgd-india](https://github.com/ashutoshsinghai/lgd-india)** — this repo's LGD code lookup. Every LGD code here is cross-checkable there.
 - **[india-boundaries](https://github.com/ashutoshsinghai/india-boundaries)** — the bharatlas polygons, cut state by state, that drive the spatial joins here.
 
@@ -170,6 +172,7 @@ This project is **not affiliated** with the Department of Posts, the Ministry of
 All the data is other people's work. This project only joins it.
 
 - **[Department of Posts](https://www.indiapost.gov.in/)**, Ministry of Communications, Government of India — the pincode directory with coordinates.
+- **[India Data Portal](https://indiadataportal.com/)**, Bharti Institute of Public Policy, Indian School of Business — enriched coordinates and operational metadata (office_id, ho_name, so_name, office_class, working hours).
 - **[Local Government Directory](https://lgdirectory.gov.in/)**, Ministry of Panchayati Raj, Government of India — the canonical administrative codes and names.
 - **[NIC Bharatmaps](https://bharatmaps.gov.in/)** and **[Swachh Bharat Mission (Urban)](https://sbmurban.org/)**, MoHUA — the boundary polygons.
 - **[bharatlas](https://bharatlas.com)** — gathering the above geometry and publishing it in open formats.

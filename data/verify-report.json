@@ -2,29 +2,27 @@
   "source_rows": 165627,
   "enriched_rows": 165627,
   "coord_quality": {
-    "ok": 150983,
-    "missing": 12015,
-    "out_of_india": 1838,
-    "swapped": 791
+    "ok": 163982,
+    "missing": 1645
   },
   "match_methods": {
-    "village_pip": 112908,
-    "village+ward_pip": 20737,
-    "name_district": 14002,
-    "district_pip": 12679,
-    "ward_pip": 3689,
-    "name_state": 1499,
-    "unmatched": 113
+    "village_pip": 136040,
+    "district_pip": 13204,
+    "village+ward_pip": 12215,
+    "ward_pip": 2397,
+    "name_district": 1549,
+    "name_state": 153,
+    "unmatched": 69
   },
   "column_coverage": {
-    "state_lgd": 165514,
-    "district_lgd": 164015,
-    "subdistrict_lgd": 133645,
-    "block_lgd": 133645,
-    "village_lgd": 133645,
-    "gp_lgd": 133645,
-    "ulb_lgd": 24446,
-    "ward_lgd": 24394
+    "state_lgd": 165558,
+    "district_lgd": 165405,
+    "subdistrict_lgd": 148255,
+    "block_lgd": 148255,
+    "village_lgd": 148255,
+    "gp_lgd": 148255,
+    "ulb_lgd": 14628,
+    "ward_lgd": 14590
   },
   "checks": [
     {

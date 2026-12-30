@@ -7,6 +7,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "data" / "pincode_source.csv"
+ISB = ROOT / "data" / "sources" / "isb_slim.csv"
+MERGED = ROOT / "data" / "pincode_merged.csv"
 OUT = ROOT / "data" / "pincodes_enriched.csv"
 REPORT = ROOT / "data" / "verify-report.json"
 MANIFEST = ROOT / "manifest.json"
@@ -37,6 +39,14 @@ def main():
                 "portal": "https://data.gov.in/resources/all-india-pincode-directory-latitude-longitude",
                 "licence": "GODL-India",
             },
+            "isb_idp_post_office_details": {
+                "name": "Post Office Details",
+                "publisher": "India Data Portal, Bharti Institute of Public Policy, Indian School of Business",
+                "portal": "https://indiadataportal.com/p/india-post/r/moc-post_office_details-pl-ot-pnc",
+                "licence": "ODC-By 1.0",
+                "licence_url": "https://opendatacommons.org/licenses/by/1-0/",
+                "used_for": ["coords (where coord_source='isb')", "office_id", "office_class", "ho_name", "so_name", "working_hours", "working_days"],
+            },
             "lgd_codes": {
                 "name": "Local Government Directory",
                 "publisher": "Ministry of Panchayati Raj, Government of India",
@@ -59,12 +69,26 @@ def main():
                 "sha256": sha256(SRC),
                 "description": "Source file downloaded from data.gov.in. 11 columns, no admin codes.",
             },
+            "isb_slim.csv": {
+                "path": "data/sources/isb_slim.csv",
+                "rows": rows(ISB),
+                "bytes": ISB.stat().st_size,
+                "sha256": sha256(ISB),
+                "description": "Slim 10-column slice of ISB IDP Post Office Details (ODC-By 1.0): office_name, pincode, office_id, office_class, ho_name, so_name, working_hours, working_days, latitude, longitude.",
+            },
+            "pincode_merged.csv": {
+                "path": "data/pincode_merged.csv",
+                "rows": rows(MERGED),
+                "bytes": MERGED.stat().st_size,
+                "sha256": sha256(MERGED),
+                "description": "Intermediate: data.gov.in + ISB merged with district-PIP adjudication and per-row coord_source.",
+            },
             "pincodes_enriched.csv": {
                 "path": "data/pincodes_enriched.csv",
                 "rows": rows(OUT),
                 "bytes": OUT.stat().st_size,
                 "sha256": sha256(OUT),
-                "description": "Enriched output. 28 columns: source + LGD codes + match provenance.",
+                "description": "Enriched output. 35 columns: source + ISB operational fields + LGD codes + match provenance.",
             },
         },
         "states": sorted(
@@ -97,11 +121,18 @@ def main():
             {"name": "delivery",         "from": "source", "type": "string"},
             {"name": "district_source",  "from": "source", "type": "string", "description": "District name as India Post labels it (not an LGD canonical name)"},
             {"name": "statename_source", "from": "source", "type": "string"},
-            {"name": "latitude_raw",     "from": "source", "type": "double"},
-            {"name": "longitude_raw",    "from": "source", "type": "double"},
-            {"name": "latitude",         "from": "cleaned", "type": "double", "description": "Normalised latitude; null if coord_quality != ok/swapped"},
-            {"name": "longitude",        "from": "cleaned", "type": "double"},
+            {"name": "latitude_dgov",    "from": "source", "type": "double", "description": "data.gov.in's lat as published"},
+            {"name": "longitude_dgov",   "from": "source", "type": "double"},
+            {"name": "latitude",         "from": "merged", "type": "double", "description": "Chosen lat (see coord_source)"},
+            {"name": "longitude",        "from": "merged", "type": "double"},
             {"name": "coord_quality",    "from": "cleaned", "type": "enum", "values": ["ok", "swapped", "missing", "out_of_india"]},
+            {"name": "coord_source",     "from": "merged", "type": "enum", "values": ["data.gov.in", "isb", "none"], "description": "Per-row provenance of the chosen coord"},
+            {"name": "office_id",        "from": "isb_idp", "type": "string", "description": "India Post internal unique office ID"},
+            {"name": "office_class",     "from": "isb_idp", "type": "string"},
+            {"name": "ho_name",          "from": "isb_idp", "type": "string"},
+            {"name": "so_name",          "from": "isb_idp", "type": "string"},
+            {"name": "working_hours",    "from": "isb_idp", "type": "string"},
+            {"name": "working_days",     "from": "isb_idp", "type": "string"},
             {"name": "state_lgd",        "from": "pip|name", "type": "integer", "description": "LGD state code"},
             {"name": "district_lgd",     "from": "pip|name", "type": "integer"},
             {"name": "subdistrict_lgd",  "from": "pip",     "type": "integer"},
