@@ -1,0 +1,419 @@
+{
+  "built": "2026-12-30",
+  "source": "https://www.indiapost.gov.in/rti/pincodelist",
+  "circles": 23,
+  "total_rows": 156925,
+  "union": {
+    "path": "data/all_india_pincodes.csv",
+    "rows": 156925,
+    "bytes": 13683410,
+    "sha256": "0beff91519a57c65d53d5cddeb66a7648a945d0a05552b55eb8dd084bf45be52"
+  },
+  "schema": [
+    {
+      "name": "office_name",
+      "type": "string",
+      "description": "Post office name, e.g. 'Seoni H.O'"
+    },
+    {
+      "name": "pincode",
+      "type": "string",
+      "description": "6-digit Indian postal index number"
+    },
+    {
+      "name": "delivery_status",
+      "type": "string",
+      "description": "'Delivery' or 'Non-Delivery'"
+    },
+    {
+      "name": "office_type",
+      "type": "string",
+      "description": "HO, SO, BO, PO, EDSO, EDBO, SPCC, BPC, RMS"
+    },
+    {
+      "name": "circle",
+      "type": "string",
+      "description": "India Post circle (state-level)"
+    },
+    {
+      "name": "region",
+      "type": "string",
+      "description": "India Post region within a circle"
+    },
+    {
+      "name": "division",
+      "type": "string",
+      "description": "India Post division (district-level)"
+    }
+  ],
+  "states": [
+    {
+      "state": "Maharashtra",
+      "slug": "maharashtra",
+      "source_url": "https://www.indiapost.gov.in/api/documents/file/10071hz2nkld3moex3agr90hc7a0e4be0sj630eiiz3ivpx04oi20likz38lqd",
+      "pdf": {
+        "path": "pdfs/maharashtra.pdf",
+        "bytes": 9132783,
+        "sha256": "1c12f008b195b451f69bddceafc15dbc3f89879e710e3d2cbc91481ae86fc0f0"
+      },
+      "csv": {
+        "path": "data/states/maharashtra.csv",
+        "rows": 13013,
+        "bytes": 1134324,
+        "sha256": "4a082ddaf1c2e103039e7a2cf75ebd1295083d7969f31491d48ed8884a428379"
+      }
+    },
+    {
+      "state": "Delhi",
+      "slug": "delhi",
+      "source_url": "https://www.indiapost.gov.in/api/documents/file/1002tzw2l62v3h3bt3kaqe369dy01fk80sj5w3hhe336ads08gln0cnrq062gz",
+      "pdf": {
+        "path": "pdfs/delhi.pdf",
+        "bytes": 793470,
+        "sha256": "8ac265201533938fd3c8f361123d1c61bca4f74c2fa6fc26b8e8dda873215dd2"
+      },
+      "csv": {
+        "path": "data/states/delhi.csv",
+        "rows": 562,
+        "bytes": 50971,
+        "sha256": "b8181a1c3a62cafbbefd05c0fd692fa7cddc35f3373cf28311a24bafe159a020"
+      }
+    },
+    {
+      "state": "Madhya Pradesh",
+      "slug": "madhya_pradesh",
+      "source_url": "https://www.indiapost.gov.in/api/documents/file/10000062nk280ejo938lxd0abd234etq0s5j80e43v3db0x3d8po0fgpe0fgg1",
+      "pdf": {
+        "path": "pdfs/madhya_pradesh.pdf",
+        "bytes": 5959940,
+        "sha256": "17c85034cbd33f017b01cbf4ce7d30ef767397b6988f90f56b49216d15d1bc88"
+      },
+      "csv": {
+        "path": "data/states/madhya_pradesh.csv",
+        "rows": 8282,
+        "bytes": 733796,
+        "sha256": "c421b82b10b95b6f479f51d83c51b895191d2cd2e703b8ba41466689951f7305"
+      }
+    },
+    {
+      "state": "Kerala",
+      "slug": "kerala",
+      "source_url": "https://www.indiapost.gov.in/api/documents/file/10072al0pa800fimx34e0z00hdy3bu580s5e93mnnv34dor02uj23pil002t58",
+      "pdf": {
+        "path": "pdfs/kerala.pdf",
+        "bytes": 3828375,
+        "sha256": "36f08bebdc359e3b19bfd9ad2deb4e90c81032dc97290507394503065d7d3b3f"
+      },
+      "csv": {
+        "path": "data/states/kerala.csv",
+        "rows": 5073,
+        "bytes": 423526,
+        "sha256": "d1f8033953401e7e3431e0b5c0e41a4f90ab339d90b91c2c4ed0bc2abfdbc0df"
+      }
+    },
+    {
+      "state": "Karnataka",
+      "slug": "karnataka",
+      "source_url": "https://www.indiapost.gov.in/api/documents/file/1004ok02s6s50jo6134uf737nye34e1b0sj853lo3v04nwy34dn10l5383d8pj",
+      "pdf": {
+        "path": "pdfs/karnataka.pdf",
+        "bytes": 6898049,
+        "sha256": "538716ca9ab1eeee79974f3c7b7f38b0de79257ebd61d180354a85f71d803b46"
+      },
+      "csv": {
+        "path": "data/states/karnataka.csv",
+        "rows": 9668,
+        "bytes": 896243,
+        "sha256": "24d6e4813ddd4b8e1a26c4b4e4b8094b0ab4fe49736b638305ca1ba21dfbb37b"
+      }
+    },
+    {
+      "state": "Himachal Pradesh",
+      "slug": "himachal_pradesh",
+      "source_url": "https://www.indiapost.gov.in/api/documents/file/1004ow52qdqj0jnyx34emd0hc7a3cu190s5li3phe304q4g3e8sr0hatc34flx",
+      "pdf": {
+        "path": "pdfs/himachal_pradesh.pdf",
+        "bytes": 2281467,
+        "sha256": "fc3cdebb41965b4605ff1211b99c16915718a1ac39be057e7d757a72b0a3ca1b"
+      },
+      "csv": {
+        "path": "data/states/himachal_pradesh.csv",
+        "rows": 2796,
+        "bytes": 251397,
+        "sha256": "4179164a0fb11fb4c7ba68124e9fa32ed3ad404d59f2a1164f624ec674f0e869"
+      }
+    },
+    {
+      "state": "Haryana",
+      "slug": "haryana",
+      "source_url": "https://www.indiapost.gov.in/api/documents/file/1038mkz0tj683hjbt378lx369dy0e1vl0s5ef3h1zf3ivpu3d9tt3px04049qu",
+      "pdf": {
+        "path": "pdfs/haryana.pdf",
+        "bytes": 2217834,
+        "sha256": "dcbd4fc1f8f30bd9f4925604d7098bfa420b2c2540232a4e700cb2bc9aac5164"
+      },
+      "csv": {
+        "path": "data/states/haryana.csv",
+        "rows": 2701,
+        "bytes": 222878,
+        "sha256": "6459fa2c97522f379ddf7ffe4705cfa64e94ec1ee206ffa42a1ba93ac313eeff"
+      }
+    },
+    {
+      "state": "Gujarat",
+      "slug": "gujarat",
+      "source_url": "https://www.indiapost.gov.in/api/documents/file/10062j90pc780baxl3bfnl08wsm07i3f0sjrf3pgsr3buon08vo93kah335s9i",
+      "pdf": {
+        "path": "pdfs/gujarat.pdf",
+        "bytes": 6372329,
+        "sha256": "72d2c9dec9372243568055664eeba86d59ea44d1f30f5b3867208adfd13f929c"
+      },
+      "csv": {
+        "path": "data/states/gujarat.csv",
+        "rows": 8907,
+        "bytes": 728620,
+        "sha256": "8ed471febb51940c93316dcc7050a733a6ff1cf64cf0a85ac800dcc3a78a1eda"
+      }
+    },
+    {
+      "state": "Chattisgarh",
+      "slug": "chattisgarh",
+      "source_url": "https://www.indiapost.gov.in/api/documents/file/1034eoj2nj0n3mpsp3k9om07i8605m9t0s5c50gv2j34ufp3d9u101etx0e230",
+      "pdf": {
+        "path": "pdfs/chattisgarh.pdf",
+        "bytes": 3131586,
+        "sha256": "f409fb4aa9a2c9625aa0535dd1c6eb6ad578f42aca90525561c77f7a4b788b25"
+      },
+      "csv": {
+        "path": "data/states/chattisgarh.csv",
+        "rows": 4082,
+        "bytes": 330869,
+        "sha256": "23fcd0b81400e9d617101477dc265acf3655db0ba0971c25bd327177385e3942"
+      }
+    },
+    {
+      "state": "Bihar",
+      "slug": "bihar",
+      "source_url": "https://www.indiapost.gov.in/api/documents/file/10000us0vdjl0hd093bv9g0iqrq08wld0s5ee3mo9734ua20aars0d36a0e3ut",
+      "pdf": {
+        "path": "pdfs/bihar.pdf",
+        "bytes": 6516347,
+        "sha256": "4138e8ee7d683b68d985bc8ef930371ed6c4efa913547bfb0ad6506fd1ebb78e"
+      },
+      "csv": {
+        "path": "data/states/bihar.csv",
+        "rows": 9114,
+        "bytes": 773901,
+        "sha256": "7c0f14224ac3be6f10b670afe288303c4e6124d29e0600cfbd7565e4dc1b3c4d"
+      }
+    },
+    {
+      "state": "Andhra Pradesh",
+      "slug": "andhra_pradesh",
+      "source_url": "https://www.indiapost.gov.in/api/documents/file/100a9uf2wf2o3iwwp39zrp3da8634e3e0s5ea0iaff37n0i07h1p3ifie38ndd",
+      "pdf": {
+        "path": "pdfs/andhra_pradesh.pdf",
+        "bytes": 7532779,
+        "sha256": "483f73a69564f912092f31d68771cfe77db1a1d6d1c65894ec30d84918f8540e"
+      },
+      "csv": {
+        "path": "data/states/andhra_pradesh.csv",
+        "rows": 10581,
+        "bytes": 1006206,
+        "sha256": "e690f41761cc508cb3634b3a42545778557f1739d35a8039e50edb21868a5b9e"
+      }
+    },
+    {
+      "state": "West Bengal",
+      "slug": "west_bengal",
+      "source_url": "https://www.indiapost.gov.in/api/documents/file/103780n0tjwj0e3vd01ukm03aiu0eio80s5jf0gw23377lv3e7t40hatg0e29s",
+      "pdf": {
+        "path": "pdfs/west_bengal.pdf",
+        "bytes": 6519613,
+        "sha256": "09a8fb11a7d93a4c461379794886449bd3e5278e9d408f0be51bee285852750f"
+      },
+      "csv": {
+        "path": "data/states/west_bengal.csv",
+        "rows": 9088,
+        "bytes": 823192,
+        "sha256": "b9a709a1d692c8e7d2c724a5c3ef8eee415a0fb4f18df204a862123336bf3f9b"
+      }
+    },
+    {
+      "state": "Uttarakhand",
+      "slug": "uttarakhand",
+      "source_url": "https://www.indiapost.gov.in/api/documents/file/103oin10mxol0cp3t35slj0hc7a00gsv0s5lj34fuz001fk35u1m0l3df38llj",
+      "pdf": {
+        "path": "pdfs/uttarakhand.pdf",
+        "bytes": 2230059,
+        "sha256": "7646d8cdc412a0df3aa174146e566ea74e3ce7e51753aedccd10b64409211942"
+      },
+      "csv": {
+        "path": "data/states/uttarakhand.csv",
+        "rows": 2723,
+        "bytes": 230201,
+        "sha256": "b0712c263e2746830b4f6149f51d6eb9391c775544de01025fc7b676778cddd2"
+      }
+    },
+    {
+      "state": "Punjab",
+      "slug": "punjab",
+      "source_url": "https://www.indiapost.gov.in/api/documents/file/103buo10nwua0k6c93bfgr04p3a0ab650sj5v3ig5n00h05038y73pglx3e8st",
+      "pdf": {
+        "path": "pdfs/punjab.pdf",
+        "bytes": 3016510,
+        "sha256": "f1805ab47d266342ab11394f2c09938304e3d5233f10c2e0251474a4c5ff05d5"
+      },
+      "csv": {
+        "path": "data/states/punjab.csv",
+        "rows": 3881,
+        "bytes": 337969,
+        "sha256": "5e257f29fa6312946354e9c0e1d8e9f3775f771e00ebc830dd85bed8c31c3cdc"
+      }
+    },
+    {
+      "state": "Jharkhand",
+      "slug": "jharkhand",
+      "source_url": "https://www.indiapost.gov.in/api/documents/file/10001g12jqx001wd53igcy04p3a09url0sj8635t8r0aatm08w7d0e24x04oyf",
+      "pdf": {
+        "path": "pdfs/jharkhand.pdf",
+        "bytes": 2884128,
+        "sha256": "1c98e17c6432b812cfbb1c507065cc6975e8af0c0dd4b93c8f8bcc455554ca0f"
+      },
+      "csv": {
+        "path": "data/states/jharkhand.csv",
+        "rows": 3756,
+        "bytes": 303488,
+        "sha256": "50535562d4122d134c262bec0a501d3452c11fda0c3ef07f270838e97c262978"
+      }
+    },
+    {
+      "state": "Uttar Pradesh",
+      "slug": "uttar_pradesh",
+      "source_url": "https://www.indiapost.gov.in/api/documents/file/10070u90uyqe0irrt3bgg50abd20fitm0sj873fn7v35set3e8sg0d45t071mo",
+      "pdf": {
+        "path": "pdfs/uttar_pradesh.pdf",
+        "bytes": 12255137,
+        "sha256": "461695f8156b640de639577434fb4ed63151d44385b6c8bae9ba84c75b70a23e"
+      },
+      "csv": {
+        "path": "data/states/uttar_pradesh.csv",
+        "rows": 17692,
+        "bytes": 1562885,
+        "sha256": "e020f11be973c9fb183b4973a6bb3c066324cf8bc8ee504e7980826a3406f512"
+      }
+    },
+    {
+      "state": "Telangana",
+      "slug": "telangana",
+      "source_url": "https://www.indiapost.gov.in/api/documents/file/103oi692vyaf3kbo908vv900hdy3e7m30s5c13o28b05mir07hw90hc2d34eog",
+      "pdf": {
+        "path": "pdfs/telangana.pdf",
+        "bytes": 4314484,
+        "sha256": "592736418267cff4584ce4f815c7b16862f5e7a2590150be64455df28922444c"
+      },
+      "csv": {
+        "path": "data/states/telangana.csv",
+        "rows": 5813,
+        "bytes": 518819,
+        "sha256": "815564bfb1e912688bb10a6771e83c46b07d63c674e0d3f3b89c97605bc45d9a"
+      }
+    },
+    {
+      "state": "Tamilnadu",
+      "slug": "tamilnadu",
+      "source_url": "https://www.indiapost.gov.in/api/documents/file/10391040mhhi0jpqx01gsx07i8609wf20sjr63hgsr04owg04owf01f5t0fif8",
+      "pdf": {
+        "path": "pdfs/tamilnadu.pdf",
+        "bytes": 8422505,
+        "sha256": "b617fd15dd5f7a5d719a8824aaaef3bad33d363645b99592fc6a1129587b9b42"
+      },
+      "csv": {
+        "path": "data/states/tamilnadu.csv",
+        "rows": 11880,
+        "bytes": 1205356,
+        "sha256": "1537c4e2271d14ca9099804288906926c643447cc746e98f4369e99bf91dc37d"
+      }
+    },
+    {
+      "state": "Rajasthan",
+      "slug": "rajasthan",
+      "source_url": "https://www.indiapost.gov.in/api/documents/file/103ep8x2jb460bqc938mbr369dy03abw0s5c23o2173cu9w3910b0009m0ehok",
+      "pdf": {
+        "path": "pdfs/rajasthan.pdf",
+        "bytes": 7316627,
+        "sha256": "2aa0b17ee62dac14eaa1e1f4ed16c807fb280c9c60d08bfa11548fd938c4e364"
+      },
+      "csv": {
+        "path": "data/states/rajasthan.csv",
+        "rows": 10312,
+        "bytes": 854234,
+        "sha256": "856b52d301c8f20bbf3a53d8c095674defbcd80d6cc293b6ec3aa350d9c43bcd"
+      }
+    },
+    {
+      "state": "Jammu Kashmir",
+      "slug": "jammu_kashmir",
+      "source_url": "https://www.indiapost.gov.in/api/documents/file/103o1g52rsav0baqh3a1qv34uti08fod0sjtj3igjv3agjv04nkq3l8b934um9",
+      "pdf": {
+        "path": "pdfs/jammu_kashmir.pdf",
+        "bytes": 1548298,
+        "sha256": "fc6a2114226f288ccfc616f8ce66bed6af13ea398806bea2204965e8508ee0b7"
+      },
+      "csv": {
+        "path": "data/states/jammu_kashmir.csv",
+        "rows": 1702,
+        "bytes": 149900,
+        "sha256": "535aacd0c3bcd7b4b0867df459d49fa45eaa1ef3860e6066da97a8a7257944d1"
+      }
+    },
+    {
+      "state": "Assam",
+      "slug": "assam",
+      "source_url": "https://www.indiapost.gov.in/api/documents/file/10039530mj9j3ifbt34uf43bvnq0ehqy0sjrf3ifyj37mdx3agp43pg7r01ff6",
+      "pdf": {
+        "path": "pdfs/assam.pdf",
+        "bytes": 3103205,
+        "sha256": "9fcb79b092e205fcfdfa5c57be07c15ead30ed94b1ceed37f7913fd950fa1654"
+      },
+      "csv": {
+        "path": "data/states/assam.csv",
+        "rows": 4010,
+        "bytes": 306083,
+        "sha256": "663ebb18ab113d01f1d42757eaf4b96c192b7e8d458de6f120e72d1cba92b615"
+      }
+    },
+    {
+      "state": "Odisha",
+      "slug": "odisha",
+      "source_url": "https://www.indiapost.gov.in/api/documents/file/103924n2xets0irkp05ngq369dy3687c0sj853o3t73jtq800gv10joxw38lzk",
+      "pdf": {
+        "path": "pdfs/odisha.pdf",
+        "bytes": 5954828,
+        "sha256": "ac8b0af18e5f7e905e6f894433c46893ed8f8b79caea98c2166674c188469522"
+      },
+      "csv": {
+        "path": "data/states/odisha.csv",
+        "rows": 8264,
+        "bytes": 711362,
+        "sha256": "912e38eac9ce996d20b63a9c9cd11efa861ff8a5acebfeb5cc919d30de84561b"
+      }
+    },
+    {
+      "state": "North Eastern",
+      "slug": "north_eastern",
+      "source_url": "https://www.indiapost.gov.in/api/documents/file/10062xi0tiky0k5qx3juo003aiu3ct1n0sjr63pw7f0aaza049vw0fhp204ok5",
+      "pdf": {
+        "path": "pdfs/north_eastern.pdf",
+        "bytes": 2438159,
+        "sha256": "c605533e8c1775b2b8c5130137b286b80a5d6640a721bd5eab805d052802cf16"
+      },
+      "csv": {
+        "path": "data/states/north_eastern.csv",
+        "rows": 3025,
+        "bytes": 285699,
+        "sha256": "891c451f6c98e4e863d39f6c1d9abb8ab6caf4d05729b4248d1f7419ebe86b54"
+      }
+    }
+  ]
+}

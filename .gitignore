@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Intermediate pdftotext output — regenerated from pdfs/*.pdf on every parse run
+pdfs/*.txt

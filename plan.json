@@ -1,0 +1,117 @@
+[
+  {
+    "state": "Maharashtra",
+    "slug": "maharashtra",
+    "url": "https://www.indiapost.gov.in/api/documents/file/10071hz2nkld3moex3agr90hc7a0e4be0sj630eiiz3ivpx04oi20likz38lqd"
+  },
+  {
+    "state": "Delhi",
+    "slug": "delhi",
+    "url": "https://www.indiapost.gov.in/api/documents/file/1002tzw2l62v3h3bt3kaqe369dy01fk80sj5w3hhe336ads08gln0cnrq062gz"
+  },
+  {
+    "state": "Madhya Pradesh",
+    "slug": "madhya_pradesh",
+    "url": "https://www.indiapost.gov.in/api/documents/file/10000062nk280ejo938lxd0abd234etq0s5j80e43v3db0x3d8po0fgpe0fgg1"
+  },
+  {
+    "state": "Kerala",
+    "slug": "kerala",
+    "url": "https://www.indiapost.gov.in/api/documents/file/10072al0pa800fimx34e0z00hdy3bu580s5e93mnnv34dor02uj23pil002t58"
+  },
+  {
+    "state": "Karnataka",
+    "slug": "karnataka",
+    "url": "https://www.indiapost.gov.in/api/documents/file/1004ok02s6s50jo6134uf737nye34e1b0sj853lo3v04nwy34dn10l5383d8pj"
+  },
+  {
+    "state": "Himachal Pradesh",
+    "slug": "himachal_pradesh",
+    "url": "https://www.indiapost.gov.in/api/documents/file/1004ow52qdqj0jnyx34emd0hc7a3cu190s5li3phe304q4g3e8sr0hatc34flx"
+  },
+  {
+    "state": "Haryana",
+    "slug": "haryana",
+    "url": "https://www.indiapost.gov.in/api/documents/file/1038mkz0tj683hjbt378lx369dy0e1vl0s5ef3h1zf3ivpu3d9tt3px04049qu"
+  },
+  {
+    "state": "Gujarat",
+    "slug": "gujarat",
+    "url": "https://www.indiapost.gov.in/api/documents/file/10062j90pc780baxl3bfnl08wsm07i3f0sjrf3pgsr3buon08vo93kah335s9i"
+  },
+  {
+    "state": "Chattisgarh",
+    "slug": "chattisgarh",
+    "url": "https://www.indiapost.gov.in/api/documents/file/1034eoj2nj0n3mpsp3k9om07i8605m9t0s5c50gv2j34ufp3d9u101etx0e230"
+  },
+  {
+    "state": "Bihar",
+    "slug": "bihar",
+    "url": "https://www.indiapost.gov.in/api/documents/file/10000us0vdjl0hd093bv9g0iqrq08wld0s5ee3mo9734ua20aars0d36a0e3ut"
+  },
+  {
+    "state": "Andhra Pradesh",
+    "slug": "andhra_pradesh",
+    "url": "https://www.indiapost.gov.in/api/documents/file/100a9uf2wf2o3iwwp39zrp3da8634e3e0s5ea0iaff37n0i07h1p3ifie38ndd"
+  },
+  {
+    "state": "West Bengal",
+    "slug": "west_bengal",
+    "url": "https://www.indiapost.gov.in/api/documents/file/103780n0tjwj0e3vd01ukm03aiu0eio80s5jf0gw23377lv3e7t40hatg0e29s"
+  },
+  {
+    "state": "Uttarakhand",
+    "slug": "uttarakhand",
+    "url": "https://www.indiapost.gov.in/api/documents/file/103oin10mxol0cp3t35slj0hc7a00gsv0s5lj34fuz001fk35u1m0l3df38llj"
+  },
+  {
+    "state": "Punjab",
+    "slug": "punjab",
+    "url": "https://www.indiapost.gov.in/api/documents/file/103buo10nwua0k6c93bfgr04p3a0ab650sj5v3ig5n00h05038y73pglx3e8st"
+  },
+  {
+    "state": "Jharkhand",
+    "slug": "jharkhand",
+    "url": "https://www.indiapost.gov.in/api/documents/file/10001g12jqx001wd53igcy04p3a09url0sj8635t8r0aatm08w7d0e24x04oyf"
+  },
+  {
+    "state": "Uttar Pradesh",
+    "slug": "uttar_pradesh",
+    "url": "https://www.indiapost.gov.in/api/documents/file/10070u90uyqe0irrt3bgg50abd20fitm0sj873fn7v35set3e8sg0d45t071mo"
+  },
+  {
+    "state": "Telangana",
+    "slug": "telangana",
+    "url": "https://www.indiapost.gov.in/api/documents/file/103oi692vyaf3kbo908vv900hdy3e7m30s5c13o28b05mir07hw90hc2d34eog"
+  },
+  {
+    "state": "Tamilnadu",
+    "slug": "tamilnadu",
+    "url": "https://www.indiapost.gov.in/api/documents/file/10391040mhhi0jpqx01gsx07i8609wf20sjr63hgsr04owg04owf01f5t0fif8"
+  },
+  {
+    "state": "Rajasthan",
+    "slug": "rajasthan",
+    "url": "https://www.indiapost.gov.in/api/documents/file/103ep8x2jb460bqc938mbr369dy03abw0s5c23o2173cu9w3910b0009m0ehok"
+  },
+  {
+    "state": "Jammu Kashmir",
+    "slug": "jammu_kashmir",
+    "url": "https://www.indiapost.gov.in/api/documents/file/103o1g52rsav0baqh3a1qv34uti08fod0sjtj3igjv3agjv04nkq3l8b934um9"
+  },
+  {
+    "state": "Assam",
+    "slug": "assam",
+    "url": "https://www.indiapost.gov.in/api/documents/file/10039530mj9j3ifbt34uf43bvnq0ehqy0sjrf3ifyj37mdx3agp43pg7r01ff6"
+  },
+  {
+    "state": "Odisha",
+    "slug": "odisha",
+    "url": "https://www.indiapost.gov.in/api/documents/file/103924n2xets0irkp05ngq369dy3687c0sj853o3t73jtq800gv10joxw38lzk"
+  },
+  {
+    "state": "North Eastern",
+    "slug": "north_eastern",
+    "url": "https://www.indiapost.gov.in/api/documents/file/10062xi0tiky0k5qx3juo003aiu3ct1n0sjr63pw7f0aaza049vw0fhp204ok5"
+  }
+]
