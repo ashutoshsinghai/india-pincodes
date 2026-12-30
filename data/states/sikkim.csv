@@ -1,0 +1,215 @@
+circlename,regionname,divisionname,officename,pincode,officetype,delivery,district_source,statename_source,latitude_raw,longitude_raw,latitude,longitude,coord_quality,state_lgd,district_lgd,subdistrict_lgd,subdistrict_name,block_lgd,block_name,village_lgd,village_name,gp_lgd,gp_name,ulb_lgd,ulb_name,ward_lgd,ward_name,match_method
+West Bengal Circle,North Bengal Region,Darjeeling Division,Singtam BO,734104,BO,Delivery,DARJEELING,WEST BENGAL,27.1364,88.3931,27.1364,88.3931,ok,11,227,,,,,,,,,,,,,district_pip
+West Bengal Circle,North Bengal Region,Darjeeling Division,Peshok BO,734312,BO,Delivery,DARJEELING,WEST BENGAL,27.738,88.394,27.738,88.394,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Rakdong BO,737107,BO,Delivery,EAST DISTRICT,SIKKIM,27.38,88.52,27.38,88.52,ok,11,225,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Rangship BO,737111,BO,Delivery,WEST DISTRICT,SIKKIM,27.28,88.28,27.28,88.28,ok,11,227,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Rinchenpong BO,737111,BO,Delivery,WEST DISTRICT,SIKKIM,27.24,88.27,27.24,88.27,ok,11,742,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Sinek BO,737111,BO,Delivery,WEST DISTRICT,SIKKIM,27.53,88.51,27.53,88.51,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Men Rong Rong BO,737116,BO,Delivery,NORTH DISTRICT,SIKKIM,27.53,88.51,27.53,88.51,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Ramthang BO,737116,BO,Delivery,NORTH DISTRICT,SIKKIM,27.41,88.54,27.41,88.54,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Singhik BO,737116,BO,Delivery,NORTH DISTRICT,SIKKIM,27.51,88.55,27.51,88.55,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Kabi BO,737116,BO,Delivery,NORTH DISTRICT,SIKKIM,27.4,88.61,27.4,88.61,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Nandugaon BO,737126,BO,Delivery,SOUTH DISTRICT,SIKKIM,27.16,88.3,27.16,88.3,ok,11,227,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Rong BO,737126,BO,Delivery,SOUTH DISTRICT,SIKKIM,27.11,88.36,27.11,88.36,ok,11,227,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Zoom BO,737121,BO,Delivery,WEST DISTRICT,SIKKIM,27.14,88.26,27.14,88.26,ok,11,742,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Singrangpung,737113,BO,Delivery,WEST DISTRICT,SIKKIM,27.338385,88.163525,27.338385,88.163525,ok,11,228,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Dentam BO,737113,BO,Delivery,WEST DISTRICT,SIKKIM,27.25,88.13,27.25,88.13,ok,11,228,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Thingling BO,737113,BO,Delivery,WEST DISTRICT,SIKKIM,27.53,88.51,27.53,88.51,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Phadamchen BO,737131,BO,Delivery,Pakyong,SIKKIM,27.23,88.76,27.23,88.76,ok,11,741,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Rolep BO,737131,BO,Delivery,Pakyong,SIKKIM,27.27,88.72,27.27,88.72,ok,11,741,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Middle Camp BO,737135,BO,Delivery,EAST DISTRICT,SIKKIM,27.26,88.56,27.26,88.56,ok,11,741,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Rauteyrumtek BO,737135,BO,Delivery,EAST DISTRICT,SIKKIM,27.3,88.57,27.3,88.57,ok,11,225,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Amba BO,737133,BO,Delivery,Pakyong,SIKKIM,27.21,88.63,27.21,88.63,ok,11,741,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Upper Khamdong BO,737133,BO,Delivery,Pakyong,SIKKIM,27.17,88.66,27.17,88.66,ok,11,741,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Dipudara Nhpc Complex BO,737134,BO,Delivery,EAST DISTRICT,SIKKIM,27.25,88.46,27.25,88.46,ok,11,227,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Khamdong BO,737134,BO,Delivery,EAST DISTRICT,SIKKIM,27.26,88.48,27.26,88.48,ok,11,225,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Lunsing BO,737139,BO,Delivery,SOUTH DISTRICT,SIKKIM,27.53,88.51,27.53,88.51,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Tarku BO,737134,BO,Delivery,SOUTH DISTRICT,SIKKIM,27.254,88.438,27.254,88.438,ok,11,227,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Samdur BO,737102,BO,Delivery,EAST DISTRICT,SIKKIM,27.29,88.59,27.29,88.59,ok,11,225,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Chungthang SO,737120,PO,Delivery,NORTH DISTRICT,SIKKIM,27.5184494,88.5371958,27.5184494,88.5371958,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Mangan SO,737116,PO,Delivery,NORTH DISTRICT,SIKKIM,27.5166667,88.5333333,27.5166667,88.5333333,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Pakyong SO,737106,PO,Delivery,Pakyong,SIKKIM,27.339833,88.655049,27.339833,88.655049,ok,11,225,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Rajbhawan SO East Sikkim,737103,PO,Delivery,EAST DISTRICT,SIKKIM,27.339833,88.655049,27.339833,88.655049,ok,11,225,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Rhenock SO,737133,PO,Delivery,Pakyong,SIKKIM,27.339833,88.655049,27.339833,88.655049,ok,11,225,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Sichey Gaon SO,737101,PO,Non Delivery,EAST DISTRICT,SIKKIM,27.33,88.6,27.33,88.6,ok,11,244,,,,,,,,,801421,Gangtok Municipal Corporation,3,Lower Sichey,ward_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Shipgyare BO,737120,BO,Delivery,NORTH DISTRICT,SIKKIM,27.53,88.51,27.53,88.51,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Lumlingthyang BO,737107,BO,Delivery,EAST DISTRICT,SIKKIM,27.53,88.51,27.53,88.51,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Arithang BO,737111,BO,Delivery,WEST DISTRICT,SIKKIM,27.33,88.61,27.33,88.61,ok,11,244,,,,,,,,,801421,Gangtok Municipal Corporation,10,Arithang-Ii,ward_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Bhaluthang BO,737111,BO,Delivery,WEST DISTRICT,SIKKIM,27.31,88.25,27.31,88.25,ok,11,228,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Chingthang BO,737111,BO,Delivery,WEST DISTRICT,SIKKIM,27.25,88.27,27.25,88.27,ok,11,228,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Gerathang BO,737111,BO,Delivery,WEST DISTRICT,SIKKIM,27.35,88.24,27.35,88.24,ok,11,228,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Yangthang BO,737111,BO,Delivery,WEST DISTRICT,SIKKIM,27.28,88.23,27.28,88.23,ok,11,228,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Sakyong-Pentong,737116,BO,Delivery,NORTH DISTRICT,SIKKIM,27.5166667,88.5333333,27.5166667,88.5333333,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Rateypani BO,737128,BO,Delivery,SOUTH DISTRICT,SIKKIM,27.13,88.43,27.13,88.43,ok,11,227,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Sadam BO,737128,BO,Delivery,SOUTH DISTRICT,SIKKIM,27.11,88.42,27.11,88.42,ok,11,227,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Mic Khola BO,737126,BO,Delivery,SOUTH DISTRICT,SIKKIM,27.53,88.51,27.53,88.51,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Pabong BO,737126,BO,Delivery,SOUTH DISTRICT,SIKKIM,27.2,88.36,27.2,88.36,ok,11,227,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Budang BO,737121,BO,Delivery,WEST DISTRICT,SIKKIM,27.27,88.47,27.27,88.47,ok,11,225,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Majitar BO,737121,BO,Delivery,SOUTH DISTRICT,SIKKIM,27.18,88.49,27.18,88.49,ok,11,227,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Pipalay BO,737121,BO,Delivery,WEST DISTRICT,SIKKIM,27.15,88.28,27.15,88.28,ok,11,742,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Sanganath BO,737121,BO,Delivery,WEST DISTRICT,SIKKIM,27.53,88.51,27.53,88.51,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Sri Badam BO,737121,BO,Delivery,WEST DISTRICT,SIKKIM,27.2,88.2,27.2,88.2,ok,11,742,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Suldung BO,737121,BO,Delivery,WEST DISTRICT,SIKKIM,27.53,88.51,27.53,88.51,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Khechuperi BO,737113,BO,Delivery,WEST DISTRICT,SIKKIM,27.34,88.18,27.34,88.18,ok,11,228,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Namphu BO,737113,BO,Delivery,WEST DISTRICT,SIKKIM,27.53,88.51,27.53,88.51,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Radhu Khandu BO,737113,BO,Delivery,WEST DISTRICT,SIKKIM,27.53,88.51,27.53,88.51,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Uttarey BO,737113,BO,Delivery,WEST DISTRICT,SIKKIM,27.26,88.09,27.26,88.09,ok,11,228,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Yuksom BO,737113,BO,Delivery,WEST DISTRICT,SIKKIM,27.37,88.22,27.37,88.22,ok,11,228,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Chujachen BO,737131,BO,Delivery,Pakyong,SIKKIM,27.2,88.7,27.2,88.7,ok,11,741,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Latuk BO,737131,BO,Delivery,Pakyong,SIKKIM,27.28,88.7,27.28,88.7,ok,11,741,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Maney Dara BO,737132,BO,Delivery,SOUTH DISTRICT,SIKKIM,27.53,88.51,27.53,88.51,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Namthang BO,737132,BO,Delivery,SOUTH DISTRICT,SIKKIM,27.16,88.47,27.16,88.47,ok,11,227,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Rumtek BO,737135,BO,Delivery,EAST DISTRICT,SIKKIM,27.28,88.56,27.28,88.56,ok,11,225,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Barfung BO,737139,BO,Delivery,SOUTH DISTRICT,SIKKIM,27.29,88.34,27.29,88.34,ok,11,227,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Berang BO,737139,BO,Delivery,SOUTH DISTRICT,SIKKIM,27.32,88.34,27.32,88.34,ok,11,227,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Tinkitam BO,737139,BO,Delivery,SOUTH DISTRICT,SIKKIM,27.22,88.5,27.22,88.5,ok,11,225,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Rorathang BO,737133,BO,Delivery,Pakyong,SIKKIM,27.19,88.61,27.19,88.61,ok,11,741,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Taza BO,737133,BO,Delivery,Pakyong,SIKKIM,27.2,88.61,27.2,88.61,ok,11,741,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Upper Dalapchand BO,737133,BO,Delivery,Pakyong,SIKKIM,27.19,88.67,27.19,88.67,ok,11,741,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Lingzey BO,737134,BO,Delivery,EAST DISTRICT,SIKKIM,27.301,88.475,27.301,88.475,ok,11,225,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Namphing BO,737134,BO,Delivery,SOUTH DISTRICT,SIKKIM,27.22,88.48,27.22,88.48,ok,11,227,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Sakhu Busty BO,737134,BO,Delivery,EAST DISTRICT,SIKKIM,27.2,88.51,27.2,88.51,ok,11,225,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Sangkhola BO,737134,BO,Delivery,EAST DISTRICT,SIKKIM,27.24,88.52,27.24,88.52,ok,11,225,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Tumin BO,737134,BO,Delivery,EAST DISTRICT,SIKKIM,27.532,88.512,27.532,88.512,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,West Pendam BO,737134,BO,Delivery,EAST DISTRICT,SIKKIM,27.218,88.511,27.218,88.511,ok,11,225,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Yangyang BO,737134,BO,Delivery,SOUTH DISTRICT,SIKKIM,27.292,88.418,27.292,88.418,ok,11,227,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Dhajey BO,737102,BO,Delivery,EAST DISTRICT,SIKKIM,27.53,88.51,27.53,88.51,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Lingdum BO,737102,BO,Delivery,EAST DISTRICT,SIKKIM,27.33,88.57,27.33,88.57,ok,11,225,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Dikchu SO,737107,PO,Delivery,EAST DISTRICT,SIKKIM,27.339833,88.655049,27.339833,88.655049,ok,11,225,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Majitar SO,737136,PO,Delivery,EAST DISTRICT,SIKKIM,27.339833,88.655049,27.339833,88.655049,ok,11,225,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Melli Bazar SO,737128,PO,Delivery,SOUTH DISTRICT,SIKKIM,27.124402,88.412175,27.124402,88.412175,ok,11,227,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Namchi SO,737126,PO,Delivery,SOUTH DISTRICT,SIKKIM,27.166546,88.360689,27.166546,88.360689,ok,11,243,,,,,,,,,801419,Namchi Municipal Council,1,Gangyap,ward_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Pelling SO,737113,PO,Delivery,WEST DISTRICT,SIKKIM,27.338385,88.163525,27.338385,88.163525,ok,11,228,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Rangli Bazar SO,737131,PO,Delivery,Pakyong,SIKKIM,27.339833,88.655049,27.339833,88.655049,ok,11,225,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Singtam SO,737134,PO,Delivery,EAST DISTRICT,SIKKIM,27.232395,88.496684,27.232395,88.496684,ok,11,244,,,,,,,,,801422,Singtam Nagar Panchayat,1,Pipal Dara,ward_pip
+Rajasthan Circle,DivReportingCircle,Bharatpur Division,Ladamka B.O,321204,BO,Delivery,BHARATPUR,RAJASTHAN,27.625374,88.25367,27.625374,88.25367,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,North Bengal Region,Cooch Behar Division,Kanfata BO,736146,BO,Delivery,COOCHBEHAR,WEST BENGAL,27.74,88.39,27.74,88.39,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Naga BO,737120,BO,Delivery,NORTH DISTRICT,SIKKIM,27.53,88.62,27.53,88.62,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Rangrang BO,737116,BO,Delivery,NORTH DISTRICT,SIKKIM,27.47,88.52,27.47,88.52,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Sangkalan BO,737116,BO,Delivery,NORTH DISTRICT,SIKKIM,27.53,88.51,27.53,88.51,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Turuk BO,737128,BO,Delivery,SOUTH DISTRICT,SIKKIM,27.1,88.4,27.1,88.4,ok,11,227,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Damthang BO,737126,BO,Delivery,SOUTH DISTRICT,SIKKIM,27.23,88.38,27.23,88.38,ok,11,227,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Arubotay BO,737121,BO,Delivery,WEST DISTRICT,SIKKIM,27.53,88.51,27.53,88.51,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Sanchabarey Daramdim BO,737121,BO,Delivery,WEST DISTRICT,SIKKIM,27.13,88.16,27.13,88.16,ok,11,742,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Sombaria BO,737121,BO,Delivery,WEST DISTRICT,SIKKIM,27.14,88.14,27.14,88.14,ok,11,742,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Takuthang BO,737121,BO,Delivery,WEST DISTRICT,SIKKIM,27.19,88.28,27.19,88.28,ok,11,742,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Namcheybong BO,737106,BO,Delivery,Pakyong,SIKKIM,27.53,88.51,27.53,88.51,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Tshalamthang BO,737106,BO,Delivery,Pakyong,SIKKIM,27.21,88.47,27.21,88.47,ok,11,227,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Pachey Sansung BO,737106,BO,Delivery,Pakyong,SIKKIM,27.53,88.51,27.53,88.51,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Hee Gaon BO,737113,BO,Delivery,Soreng,SIKKIM,27.25,88.19,27.25,88.19,ok,11,228,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Karmatar BO,737113,BO,Delivery,WEST DISTRICT,SIKKIM,27.29,88.09,27.29,88.09,ok,11,228,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Rimbi BO,737113,BO,Delivery,WEST DISTRICT,SIKKIM,27.31,88.18,27.31,88.18,ok,11,228,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Luing BO,737103,BO,Delivery,EAST DISTRICT,SIKKIM,27.36,88.59,27.36,88.59,ok,11,225,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Penlong BO,737103,BO,Delivery,NORTH DISTRICT,SIKKIM,27.37,88.62,27.37,88.62,ok,11,225,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Chongey BO,737103,BO,Delivery,EAST DISTRICT,SIKKIM,27.34,88.65,27.34,88.65,ok,11,225,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Lingtam BO,737131,BO,Delivery,Pakyong,SIKKIM,27.23,88.75,27.23,88.75,ok,11,741,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Parkha BO,737106,BO,Delivery,Pakyong,SIKKIM,27.24,88.66,27.24,88.66,ok,11,741,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Duga BO,737132,BO,Delivery,Pakyong,SIKKIM,27.19,88.53,27.19,88.53,ok,11,225,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Assam Lingzey BO,737135,BO,Delivery,EAST DISTRICT,SIKKIM,27.26,88.66,27.26,88.66,ok,11,741,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Nandok BO,737135,BO,Delivery,EAST DISTRICT,SIKKIM,27.29,88.61,27.29,88.61,ok,11,225,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Raymindu BO,737135,BO,Delivery,EAST DISTRICT,SIKKIM,27.53,88.51,27.53,88.51,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Ben BO,737139,BO,Delivery,SOUTH DISTRICT,SIKKIM,27.25,88.42,27.25,88.42,ok,11,227,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Kewzing BO,737139,BO,Delivery,SOUTH DISTRICT,SIKKIM,27.27,88.31,27.27,88.31,ok,11,227,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Sada,737139,BO,Delivery,SOUTH DISTRICT,SIKKIM,27.124402,88.412175,27.124402,88.412175,ok,11,227,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Gangkha Busty BO,737134,BO,Delivery,EAST DISTRICT,SIKKIM,27.33,88.6,27.33,88.6,ok,11,244,,,,,,,,,801421,Gangtok Municipal Corporation,3,Lower Sichey,ward_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Lingee BO,737134,BO,Delivery,EAST DISTRICT,SIKKIM,27.37,88.44,27.37,88.44,ok,11,227,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Nazitam BO,737134,BO,Delivery,EAST DISTRICT,SIKKIM,27.26,88.52,27.26,88.52,ok,11,225,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Neya BO,737134,BO,Delivery,SOUTH DISTRICT,SIKKIM,27.53,88.51,27.53,88.51,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,SANG BO,737134,BO,Delivery,EAST DISTRICT,SIKKIM,27.25,88.5,27.25,88.5,ok,11,225,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Sumin BO,737134,BO,Delivery,EAST DISTRICT,SIKKIM,27.53,88.51,27.53,88.51,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Temi Tarku BO,737134,BO,Delivery,SOUTH DISTRICT,SIKKIM,27.239,88.427,27.239,88.427,ok,11,227,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Makha BO,737134,BO,Delivery,EAST DISTRICT,SIKKIM,27.315,88.457,27.315,88.457,ok,11,225,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Kupup BO,737102,BO,Delivery,EAST DISTRICT,SIKKIM,27.34,88.84,27.34,88.84,ok,11,225,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Gangtok HO,737101,HO,Delivery,EAST DISTRICT,SIKKIM,27.33225,88.6140278,27.33225,88.6140278,ok,11,244,,,,,,,,,801421,Gangtok Municipal Corporation,8,Diesel Power House,ward_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Naya Bazar SO West Sikkim,737121,PO,Delivery,WEST DISTRICT,SIKKIM,27.338385,88.163525,27.338385,88.163525,ok,11,228,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Rangpo SO,737132,PO,Delivery,Pakyong,SIKKIM,27.339833,88.655049,27.339833,88.655049,ok,11,225,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Ravangla SO,737139,PO,Delivery,SOUTH DISTRICT,SIKKIM,27.124402,88.412175,27.124402,88.412175,ok,11,227,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Tadong SO,737102,PO,Delivery,EAST DISTRICT,SIKKIM,27.7306273,88.633784,27.7306273,88.633784,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Tashiling SO,737103,PO,Non Delivery,EAST DISTRICT,SIKKIM,27.34,88.64,27.34,88.64,ok,11,225,,,,,,,,,,,,,district_pip
+West Bengal Circle,North Bengal Region,Cooch Behar Division,Jorepatki BO,736146,BO,Delivery,COOCHBEHAR,WEST BENGAL,27.72,88.37,27.72,88.37,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Lachen BO,737120,BO,Delivery,NORTH DISTRICT,SIKKIM,27.71,88.55,27.71,88.55,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Gor BO,737107,BO,Delivery,NORTH DISTRICT,SIKKIM,27.43,88.49,27.43,88.49,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Raley Khesey BO,737107,BO,Delivery,EAST DISTRICT,SIKKIM,27.53,88.51,27.53,88.51,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Samdong BO,737107,BO,Delivery,EAST DISTRICT,SIKKIM,27.35,88.49,27.35,88.49,ok,11,225,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Legship BO,737111,BO,Delivery,WEST DISTRICT,SIKKIM,27.27,88.27,27.27,88.27,ok,11,228,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Lingchom BO,737111,BO,Delivery,WEST DISTRICT,SIKKIM,27.53,88.51,27.53,88.51,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Tashiding BO,737111,BO,Delivery,WEST DISTRICT,SIKKIM,27.3,88.29,27.3,88.29,ok,11,228,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Yangtey BO,737111,BO,Delivery,WEST DISTRICT,SIKKIM,27.29,88.27,27.29,88.27,ok,11,228,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Lingdem BO,737116,BO,Delivery,NORTH DISTRICT,SIKKIM,27.54,88.45,27.54,88.45,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Lower Dzongu BO,737116,BO,Delivery,NORTH DISTRICT,SIKKIM,27.5,88.43,27.5,88.43,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Namok BO,737116,BO,Delivery,NORTH DISTRICT,SIKKIM,27.44,88.53,27.44,88.53,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Tingchim BO,737116,BO,Delivery,NORTH DISTRICT,SIKKIM,27.53,88.51,27.53,88.51,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Tingvong BO,737116,BO,Delivery,NORTH DISTRICT,SIKKIM,27.55,88.47,27.55,88.47,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Phensong BO,737116,BO,Delivery,NORTH DISTRICT,SIKKIM,27.41,88.6,27.41,88.6,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Manpur BO,737128,BO,Delivery,SOUTH DISTRICT,SIKKIM,27.11,88.37,27.11,88.37,ok,11,227,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Kitam BO,737126,BO,Delivery,SOUTH DISTRICT,SIKKIM,27.12,88.35,27.12,88.35,ok,11,227,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Maniram BO,737126,BO,Delivery,SOUTH DISTRICT,SIKKIM,27.15,88.4,27.15,88.4,ok,11,227,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Perbing BO,737126,BO,Delivery,SOUTH DISTRICT,SIKKIM,27.17,88.4,27.17,88.4,ok,11,227,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Phalidara BO,737126,BO,Delivery,SOUTH DISTRICT,SIKKIM,27.16,88.38,27.16,88.38,ok,11,227,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Singhithang BO,737126,BO,Delivery,SOUTH DISTRICT,SIKKIM,27.53,88.51,27.53,88.51,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Sorok BO,737126,BO,Delivery,SOUTH DISTRICT,SIKKIM,27.12,88.34,27.12,88.34,ok,11,227,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Wok BO,737126,BO,Delivery,SOUTH DISTRICT,SIKKIM,27.32,88.61,27.32,88.61,ok,11,225,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Buriakhop BO,737121,BO,Delivery,WEST DISTRICT,SIKKIM,27.17,88.15,27.17,88.15,ok,11,742,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Chakung BO,737121,BO,Delivery,WEST DISTRICT,SIKKIM,27.15,88.24,27.15,88.24,ok,11,742,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Okharey BO,737121,BO,Delivery,WEST DISTRICT,SIKKIM,27.14,88.1,27.14,88.1,ok,11,742,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Soreng BO,737121,BO,Delivery,WEST DISTRICT,SIKKIM,27.16,88.19,27.16,88.19,ok,11,742,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Tharpu BO,737121,BO,Delivery,WEST DISTRICT,SIKKIM,27.14,88.19,27.14,88.19,ok,11,742,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Karthok BO,737106,BO,Delivery,Pakyong,SIKKIM,27.16,88.17,27.16,88.17,ok,11,742,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Linkey BO,737106,BO,Delivery,Pakyong,SIKKIM,27.23,88.65,27.23,88.65,ok,11,741,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Pacheykhani BO,737106,BO,Delivery,Pakyong,SIKKIM,27.21,88.6,27.21,88.6,ok,11,741,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Bermiok BO,737113,BO,Delivery,Soreng,SIKKIM,27.25,88.23,27.25,88.23,ok,11,228,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Darap BO,737113,BO,Delivery,WEST DISTRICT,SIKKIM,27.3,88.18,27.3,88.18,ok,11,228,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Bhusuk BO,737103,BO,Delivery,EAST DISTRICT,SIKKIM,27.35,88.67,27.35,88.67,ok,11,225,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Bojoghari BO,737103,BO,Delivery,NORTH DISTRICT,SIKKIM,27.37,88.61,27.37,88.61,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Lingdok BO,737103,BO,Delivery,NORTH DISTRICT,SIKKIM,27.38,88.57,27.38,88.57,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Dalapchand BO,737131,BO,Delivery,Pakyong,SIKKIM,27.19,88.67,27.19,88.67,ok,11,741,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,North Regu BO,737131,BO,Delivery,Pakyong,SIKKIM,27.53,88.51,27.53,88.51,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,East Pendam BO,737132,BO,Delivery,Pakyong,SIKKIM,27.2,88.56,27.2,88.56,ok,11,225,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Kateng Bokrang BO,737132,BO,Delivery,SOUTH DISTRICT,SIKKIM,27.12,88.46,27.12,88.46,ok,11,227,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Mamring BO,737132,BO,Delivery,SOUTH DISTRICT,SIKKIM,27.16,88.51,27.16,88.51,ok,11,227,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Turung BO,737132,BO,Delivery,SOUTH DISTRICT,SIKKIM,27.14,88.49,27.14,88.49,ok,11,227,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Samlickmarchak BO,737135,BO,Delivery,EAST DISTRICT,SIKKIM,27.28,88.58,27.28,88.58,ok,11,225,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Upper Martam BO,737135,BO,Delivery,EAST DISTRICT,SIKKIM,27.26,88.55,27.26,88.55,ok,11,225,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Phamtam BO,737139,BO,Delivery,SOUTH DISTRICT,SIKKIM,27.28,88.39,27.28,88.39,ok,11,227,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Aritar BO,737133,BO,Delivery,Pakyong,SIKKIM,27.18,88.67,27.18,88.67,ok,11,741,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Shivalaya Mandir Lingsey BO,737133,BO,Delivery,Pakyong,SIKKIM,27.24,88.66,27.24,88.66,ok,11,741,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Lingmoo BO,737134,BO,Delivery,SOUTH DISTRICT,SIKKIM,27.335,88.477,27.335,88.477,ok,11,227,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Kyanglasha BO,737102,BO,Delivery,EAST DISTRICT,SIKKIM,27.53,88.51,27.53,88.51,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Pabyiok BO,737102,BO,Delivery,EAST DISTRICT,SIKKIM,27.53,88.51,27.53,88.51,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Gayzing SO,737111,PO,Delivery,WEST DISTRICT,SIKKIM,27.7306273,88.533784,27.7306273,88.533784,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Ranipool SO,737135,PO,Delivery,EAST DISTRICT,SIKKIM,27.339833,88.655049,27.339833,88.655049,ok,11,225,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,SMUSikkim Manipal University,737102,PO,Non Delivery,EAST DISTRICT,SIKKIM,27.33225,88.6140278,27.33225,88.6140278,ok,11,244,,,,,,,,,801421,Gangtok Municipal Corporation,8,Diesel Power House,ward_pip
+Rajasthan Circle,DivReportingCircle,Bharatpur Division,Dhoolet B.O,321204,BO,Delivery,BHARATPUR,RAJASTHAN,27.255374,88.25367,27.255374,88.25367,ok,11,228,,,,,,,,,,,,,district_pip
+Rajasthan Circle,DivReportingCircle,Bharatpur Division,Khandeola B.O,321204,BO,Delivery,BHARATPUR,RAJASTHAN,27.125374,88.24467,27.125374,88.24467,ok,11,742,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Lachung BO,737120,BO,Delivery,NORTH DISTRICT,SIKKIM,27.68,88.74,27.68,88.74,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Karjee BO,737111,BO,Delivery,WEST DISTRICT,SIKKIM,27.53,88.51,27.53,88.51,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Lingthem BO,737116,BO,Delivery,NORTH DISTRICT,SIKKIM,27.52,88.5,27.52,88.5,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Manul BO,737116,BO,Delivery,NORTH DISTRICT,SIKKIM,27.51,88.58,27.51,88.58,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Phamtam BO,737116,BO,Delivery,NORTH DISTRICT,SIKKIM,27.82,88.55,27.82,88.55,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Phudong BO,737116,BO,Delivery,NORTH DISTRICT,SIKKIM,27.4,88.57,27.4,88.57,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Lungchuk BO,737128,BO,Delivery,SOUTH DISTRICT,SIKKIM,27.39,88.6,27.39,88.6,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Melli Dara BO,737128,BO,Delivery,SOUTH DISTRICT,SIKKIM,27.1,88.42,27.1,88.42,ok,11,227,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Payiong BO,737128,BO,Delivery,SOUTH DISTRICT,SIKKIM,27.53,88.51,27.53,88.51,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Assangthang BO,737126,BO,Delivery,SOUTH DISTRICT,SIKKIM,27.14,88.33,27.14,88.33,ok,11,227,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Poklok BO,737126,BO,Delivery,SOUTH DISTRICT,SIKKIM,27.16,88.32,27.16,88.32,ok,11,227,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Chumbong BO,737121,BO,Delivery,WEST DISTRICT,SIKKIM,27.13,88.23,27.13,88.23,ok,11,742,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Reshi BO,737121,BO,Delivery,WEST DISTRICT,SIKKIM,27.18,88.65,27.18,88.65,ok,11,741,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Timburbong BO,737121,BO,Delivery,WEST DISTRICT,SIKKIM,27.17,88.19,27.17,88.19,ok,11,742,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Bering BO,737106,BO,Delivery,Pakyong,SIKKIM,27.22,88.66,27.22,88.66,ok,11,741,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Changayshanti BO,737106,BO,Delivery,Pakyong,SIKKIM,27.53,88.51,27.53,88.51,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Kaluk BO,737113,BO,Delivery,Soreng,SIKKIM,27.23,88.25,27.23,88.25,ok,11,742,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Mechi Aching BO,737113,BO,Delivery,WEST DISTRICT,SIKKIM,27.53,88.51,27.53,88.51,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,South Regu BO,737131,BO,Delivery,Pakyong,SIKKIM,27.53,88.51,27.53,88.51,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Upper Pendam BO,737132,BO,Delivery,Pakyong,SIKKIM,27.21,88.51,27.21,88.51,ok,11,225,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Ahoo Busty BO,737135,BO,Delivery,EAST DISTRICT,SIKKIM,27.53,88.51,27.53,88.51,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Ralang BO,737139,BO,Delivery,SOUTH DISTRICT,SIKKIM,27.32,88.34,27.32,88.34,ok,11,227,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Sangmoo BO,737139,BO,Delivery,SOUTH DISTRICT,SIKKIM,27.53,88.51,27.53,88.51,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Tingmoo BO,737139,BO,Delivery,SOUTH DISTRICT,SIKKIM,27.33,88.47,27.33,88.47,ok,11,227,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Sudunglakha BO,737133,BO,Delivery,Pakyong,SIKKIM,27.19,88.65,27.19,88.65,ok,11,741,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Bardang BO,737134,BO,Delivery,EAST DISTRICT,SIKKIM,27.21,88.49,27.21,88.49,ok,11,227,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Bermiok BO,737134,BO,Delivery,SOUTH DISTRICT,SIKKIM,27.24,88.23,27.24,88.23,ok,11,742,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Beyong BO,737134,BO,Delivery,EAST DISTRICT,SIKKIM,27.53,88.51,27.53,88.51,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Kokalay BO,737134,BO,Delivery,EAST DISTRICT,SIKKIM,27.53,88.51,27.53,88.51,ok,11,226,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Sinchuthang BO,737134,BO,Delivery,EAST DISTRICT,SIKKIM,27.26,88.43,27.26,88.43,ok,11,227,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Sherathang BO,737102,BO,Delivery,EAST DISTRICT,SIKKIM,27.37,88.81,27.37,88.81,ok,11,225,,,,,,,,,,,,,district_pip
+West Bengal Circle,DivReportingCircle,Sikkim Division,Deorali SO,737102,PO,Non Delivery,EAST DISTRICT,SIKKIM,27.31,88.6,27.31,88.6,ok,11,244,,,,,,,,,801421,Gangtok Municipal Corporation,14,Deorali-Upper Syari,ward_pip

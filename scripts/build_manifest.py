@@ -64,9 +64,22 @@ def main():
                 "rows": rows(OUT),
                 "bytes": OUT.stat().st_size,
                 "sha256": sha256(OUT),
-                "description": "Enriched output. 24 columns: source + LGD codes + match provenance.",
+                "description": "Enriched output. 28 columns: source + LGD codes + match provenance.",
             },
         },
+        "states": sorted(
+            [
+                {
+                    "slug": p.stem,
+                    "path": f"data/states/{p.name}",
+                    "rows": rows(p),
+                    "bytes": p.stat().st_size,
+                    "sha256": sha256(p),
+                }
+                for p in (ROOT / "data" / "states").glob("*.csv")
+            ],
+            key=lambda x: -x["rows"],
+        ),
         "match_methods": report["match_methods"],
         "column_coverage": report["column_coverage"],
         "coord_quality": report["coord_quality"],

@@ -8,7 +8,7 @@
 
 [![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE) [![Data: GODL--India + CC--BY--4.0](https://img.shields.io/badge/data-GODL--India%20%2F%20CC--BY--4.0-green.svg)](LICENSE-DATA.md) [![Offices: 165,627](https://img.shields.io/badge/offices-165%2C627-orange.svg)](data/pincodes_enriched.csv) [![Village match: 86.2%](https://img.shields.io/badge/village%20match-86.2%25-blueviolet.svg)](manifest.json)
 
-**[⬇️ Download the enriched CSV](data/pincodes_enriched.csv)** &nbsp;·&nbsp; **[🧭 Schema](docs/SCHEMA.md)** &nbsp;·&nbsp; **[📖 Methodology](docs/METHODOLOGY.md)** &nbsp;·&nbsp; **[🙏 Credits](#credits)**
+**[⬇️ All-India CSV](data/pincodes_enriched.csv)** &nbsp;·&nbsp; **[🗂️ Per-state CSVs](data/states/)** &nbsp;·&nbsp; **[🧭 Schema](docs/SCHEMA.md)** &nbsp;·&nbsp; **[📖 Methodology](docs/METHODOLOGY.md)** &nbsp;·&nbsp; **[🙏 Credits](#credits)**
 
 </div>
 
@@ -42,6 +42,12 @@ Sample rows:
 Madhya Pradesh Circle,Indore Region,Indore Moffusil Division,Bijwad B.O,455440,BO,Delivery,DEWAS,MADHYA PRADESH,22.706868,76.569052,22.706868,76.569052,ok,23,402,3527,Kannod,3812,KANNOD,473725,Bijwad,136943,BIJWAD,,,,,village_pip
 Madhya Pradesh Circle,Indore Region,Indore Moffusil Division,Bhamar,455459,BO,Delivery,DEWAS,MADHYA PRADESH,22.535499,76.684583,22.535499,76.684583,ok,23,402,3528,Satwas,3812,KANNOD,802252,Satwas (NP),0,"",802252,Satwas,6,Lal Bahadur Shastri Ward,village+ward_pip
 ```
+
+## Per-state CSVs
+
+For users who only need one state, the same schema is also published split by state under [`data/states/`](data/states/) — 36 LGD-canonical buckets plus `unknown.csv` for the 113 rows with no state information in the source. The split is lossless: the row counts add back to 165,627.
+
+File naming matches the state slugs used in [india-boundaries](https://github.com/ashutoshsinghai/india-boundaries) and [lgd-india](https://github.com/ashutoshsinghai/lgd-india), so a state can be joined across all three repositories by its slug.
 
 ## How well it joins
 
@@ -111,6 +117,7 @@ pip install duckdb
 #   ~/Downloads/bharatlas/originals/*.parquet         (from bharatlas.com)
 
 python scripts/enrich.py          # ~3 min end-to-end
+python scripts/split.py           # splits enriched output into data/states/
 python scripts/verify.py          # exits 0 on clean build
 python scripts/build_manifest.py  # updates manifest.json
 ```
@@ -128,7 +135,8 @@ README.md             this page
 manifest.json         source provenance, file SHA-256, match stats, schema
 data/
   pincode_source.csv    the data.gov.in input (committed for reproducibility)
-  pincodes_enriched.csv the enriched output
+  pincodes_enriched.csv the enriched output (all-India, one row per office)
+  states/               the enriched output split by state (36 + unknown.csv)
   verify-report.json    per-check PASS/FAIL from the last verify run
 scripts/
   enrich.py           the PIP + name-join pipeline

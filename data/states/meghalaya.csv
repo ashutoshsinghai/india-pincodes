@@ -1,0 +1,967 @@
+circlename,regionname,divisionname,officename,pincode,officetype,delivery,district_source,statename_source,latitude_raw,longitude_raw,latitude,longitude,coord_quality,state_lgd,district_lgd,subdistrict_lgd,subdistrict_name,block_lgd,block_name,village_lgd,village_name,gp_lgd,gp_name,ulb_lgd,ulb_name,ward_lgd,ward_name,match_method
+Assam Circle,Dibrugarh Region,Nagaon Division,Tengelijan B.O,782470,BO,Delivery,KARBI ANGLONG,ASSAM,25.3219,92.1619,25.3219,92.1619,ok,17,275,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Borsora B.O,793106,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Munai B.O,793106,BO,Delivery,SOUTH WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,658,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rongasora B.O,793106,BO,Delivery,SOUTH WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,658,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Sarin B.O,793114,BO,Delivery,SOUTH WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,658,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Sonatola B.O,793106,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Telsora B.O,793106,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Umshru,793101,BO,Delivery,RI BHOI,MEGHALAYA,25.952112,91.553527,25.952112,91.553527,ok,17,276,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Belahari,793101,BO,Delivery,RI BHOI,MEGHALAYA,25.825317,91.480581,25.825317,91.480581,ok,17,276,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Sohkyrbam Rim,793101,BO,Delivery,RI BHOI,MEGHALAYA,25.868033,91.614282,25.868033,91.614282,ok,17,276,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongwah Mawlein,793101,BO,Delivery,RI BHOI,MEGHALAYA,25.866964,91.678677,25.866964,91.678677,ok,17,276,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Umtngar,793101,BO,Delivery,RI BHOI,MEGHALAYA,25.813261,91.707364,25.813261,91.707364,ok,17,740,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawkdok B.O,793108,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Wahlong B.O,793108,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Lamin B.O,793109,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.2143576,92.0279262,25.2143576,92.0279262,ok,17,275,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Pongtung B.O,793110,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Wahkdait B.O,793110,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Barato B.O,793150,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,275,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongryngkoh B.O,793150,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,275,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Thadmuthlong B.O,793150,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,275,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Yooksi B.O,793150,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,275,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mynska,793150,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.4533,92.444179,25.4533,92.444179,ok,17,275,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Huroi B.O,793200,BO,Delivery,EAST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,657,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Khatdum B.O,793210,BO,Delivery,EAST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,657,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dein Satlang,793200,BO,Delivery,EAST JAINTIA HILLS,MEGHALAYA,25.279538,92.309602,25.279538,92.309602,ok,17,657,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Saphak,793200,BO,Delivery,EAST JAINTIA HILLS,MEGHALAYA,25.31142,92.775082,25.31142,92.775082,ok,17,657,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Pomlakrai B.O,793010,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Kynton   U   Mon B.O,793021,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawshut B.O,793120,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,279,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongum B.O,793120,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,279,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Umkrem B.O,793120,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,279,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Umthlong B.O,793120,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,279,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Marshiang,793120,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.7438809,91.422348,25.7438809,91.422348,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawsnar,793120,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.249276,91.708661,25.249276,91.708661,ok,17,274,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawthapdoh B.O,793114,BO,Delivery,SOUTH WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,658,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Phlang Kynshi B.O,793114,BO,Delivery,SOUTH WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,658,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Diengpasoh B.O,793012,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawreng B.O,793121,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Pongkung B.O,793121,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rangshken B.O,793121,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongladew B.O,793102,BO,Delivery,RI BHOI,MEGHALAYA,,,,,missing,17,276,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Umdihar B.O,793102,BO,Delivery,RI BHOI,MEGHALAYA,,,,,missing,17,276,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Shakoi Kuna,793102,BO,Delivery,RI BHOI,MEGHALAYA,25.982209,91.86601,25.982209,91.86601,ok,17,276,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Maweitlyngngam B.O,793119,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,279,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawthengkut B.O,793119,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,279,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongkasen B.O,793119,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,279,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rambrai B.O,793119,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,279,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Shallang B.O,793119,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,279,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Umyap B.O,793119,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,279,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Langshonthiang,793119,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.598867,91.056927,25.598867,91.056927,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawdong,793119,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.717453,91.422851,25.717453,91.422851,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Umsiej,793119,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.67857,91.35965,25.67857,91.35965,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Iewmawiong B.O,793110,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Langkyrdem B.O,793110,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Umniuh   Tmar B.O,793110,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawlynnong B.O,793110,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.2,91.91,25.2,91.91,ok,17,274,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Disong B.O,793112,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Kalatak B.O,793112,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongkrem B.O,793015,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Ryngibah B.O,793015,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Kharang,793015,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.470803,92.011705,25.470803,92.011705,ok,17,274,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Krang B.O,793115,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.32,91.79,25.32,91.79,ok,17,274,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Namdong B.O,793151,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,275,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Bamkamar,793151,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.617681,92.14276,25.617681,92.14276,ok,17,275,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongkhroh,793151,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.591295,92.13147,25.591295,92.13147,ok,17,275,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Madanpohkseh,793151,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.484558,92.566174,25.484558,92.566174,ok,17,275,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Umktieh B.O,793103,BO,Delivery,RI BHOI,MEGHALAYA,,,,,missing,17,276,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Kyrdem Kulai B.O,793105,BO,Delivery,RI BHOI,MEGHALAYA,,,,,missing,17,276,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawhati B.O,793105,BO,Delivery,RI BHOI,MEGHALAYA,,,,,missing,17,276,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Sanidon B.O,793105,BO,Delivery,RI BHOI,MEGHALAYA,,,,,missing,17,276,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongrim Umksih,793105,BO,Delivery,RI BHOI,MEGHALAYA,25.793867,91.816006,25.793867,91.816006,ok,17,276,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongumlong B.O,793005,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Umtngam,793116,BO,Delivery,RI BHOI,MEGHALAYA,25.766894,92.130327,25.766894,92.130327,ok,17,276,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongdubir,793126,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,25.782342,91.027509,25.782342,91.027509,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nonghawei,793126,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,25.791399,91.056536,25.791399,91.056536,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dilbot,793126,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,25.787082,91.118986,25.787082,91.118986,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongjri,793126,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,25.699897,91.022234,25.699897,91.022234,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Domsynrang,793126,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,25.51469,91.352376,25.51469,91.352376,ok,17,740,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Borkhe,793126,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,25.669332,90.943428,25.669332,90.943428,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Thawkhong,793126,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,25.599068,91.001601,25.599068,91.001601,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Wahthre,793126,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,25.523217,90.899878,25.523217,90.899878,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Bokchung,793126,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,25.476929,90.831873,25.476929,90.831873,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nagolpara,794115,BO,Delivery,SOUTH WEST GARO HILLS,MEGHALAYA,25.401344,90.016921,25.401344,90.016921,ok,17,663,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Gambarigre,794101,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.653438,90.19481,25.653438,90.19481,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Balsalgiri B.O,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.71995,90.15192,25.71995,90.15192,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nilwalgiri B.O,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.72003,90.152,25.72003,90.152,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nolbari,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.928655,90.678062,25.928655,90.678062,ok,17,656,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Bandarigre,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.448519,90.381447,25.448519,90.381447,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dengkandi Bolsalgittim,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.508434,90.761089,25.508434,90.761089,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Siju Ganga Awe,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.381451,90.720248,25.381451,90.720248,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Emangre,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.356136,90.600038,25.356136,90.600038,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Gara Songgital,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.285085,90.600668,25.285085,90.600668,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Balkal Asim,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.284346,90.613429,25.284346,90.613429,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Darit Asim,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.289137,90.629788,25.289137,90.629788,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Karukol Adinggre,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.292092,90.678368,25.292092,90.678368,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Upper Dosogre,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.265204,90.633518,25.265204,90.633518,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Malengma,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.314446,90.741201,25.314446,90.741201,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rangtangsora,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.224585,90.92141,25.224585,90.92141,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Wachal Chiring,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.196503,90.790979,25.196503,90.790979,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Kanai,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.192061,90.852731,25.192061,90.852731,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Gachuapara B.O,794103,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Ganchudari B.O,794103,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Purakhasia B.O,794103,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Sasengpara B.O,794103,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Silkhigiri B.O,794103,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.26631,90.19354,25.26631,90.19354,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dhopgiri B.O,794005,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Gambigre B.O,794005,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Sanjeng Nokat,794005,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.368419,90.119573,25.368419,90.119573,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Bholarbhita B.O,794104,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Gumaijhora B.O,794104,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,New Bhaitbari B.O,794104,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Paham B.O,794104,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rombazar B.O,794104,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Doldenggre,794104,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.876178,90.211574,25.876178,90.211574,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Melliam B.O,794105,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Achitchonggiri B.O,794002,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Matchakgiri B.O,794002,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.52178,90.21908,25.52178,90.21908,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dabakgre,794002,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.696156,90.119914,25.696156,90.119914,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Danang Bisa,794002,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.715706,90.3239059,25.715706,90.3239059,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rengsangre,794002,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.56311,90.056381,25.56311,90.056381,ok,17,663,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Balurghat B.O,794106,BO,Delivery,SOUTH WEST GARO HILLS,MEGHALAYA,,,,,missing,17,663,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Gopinath Killa B.O,794106,BO,Delivery,SOUTH WEST GARO HILLS,MEGHALAYA,,,,,missing,17,663,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nogorpara B.O,794106,BO,Delivery,SOUTH WEST GARO HILLS,MEGHALAYA,25.35917,89.93547,25.35917,89.93547,ok,17,663,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Chotcholja,794112,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.900551,90.914939,25.900551,90.914939,ok,17,656,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Haluapara B.O,794108,BO,Delivery,NORTH GARO HILLS,MEGHALAYA,,,,,missing,17,656,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Kakkunanggre,794108,BO,Delivery,NORTH GARO HILLS,MEGHALAYA,25.877063,90.688125,25.877063,90.688125,ok,17,656,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Chidoreng,794108,BO,Delivery,NORTH GARO HILLS,MEGHALAYA,25.899487,90.716775,25.899487,90.716775,ok,17,656,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Chidimit Nengsat,794108,BO,Delivery,NORTH GARO HILLS,MEGHALAYA,25.782838,90.696252,25.782838,90.696252,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dalbot Kongkil,794108,BO,Delivery,NORTH GARO HILLS,MEGHALAYA,25.84922,90.712189,25.84922,90.712189,ok,17,656,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Chidimit Namesa,794108,BO,Delivery,NORTH GARO HILLS,MEGHALAYA,25.793734,90.695427,25.793734,90.695427,ok,17,656,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mangsang B.O,794110,BO,Delivery,EAST GARO HILLS,MEGHALAYA,,,,,missing,17,273,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Wagachi B.O,794113,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.8101,90.4361,25.8101,90.4361,ok,17,656,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Gulutgittim,794113,BO,Delivery,EAST GARO HILLS,MEGHALAYA,,,,,missing,17,273,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Jalwagiri Songgitcham,794110,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.740773,90.817629,25.740773,90.817629,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Bolkret,794110,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.676641,90.799143,25.676641,90.799143,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongbak Chichra,794110,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.773244,90.928207,25.773244,90.928207,ok,17,656,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mandadrop,794113,BO,Delivery,EAST GARO HILLS,MEGHALAYA,,,,,missing,17,273,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Geru Apal,794110,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.711824,90.590396,25.711824,90.590396,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Sokdam Banggna,794110,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.704691,90.607812,25.704691,90.607812,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Samin Sembukol,794110,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.693492,90.699091,25.693492,90.699091,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Bolmoram Agalgre,794110,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.598338,90.719001,25.598338,90.719001,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mahesh Khola B.O,794114,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.2452,90.614,25.2452,90.614,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Batlaban,794114,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.188514,90.8924,25.188514,90.8924,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rambil Gittim,794114,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.189814,90.965003,25.189814,90.965003,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Borjhora B.O,794109,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Halloidanga B.O,794109,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Jengrapara B.O,794109,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rongsakgiri B.O,794111,BO,Delivery,EAST GARO HILLS,MEGHALAYA,,,,,missing,17,273,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Sakhadongiri B.O,794111,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.57282,90.4142,25.57282,90.4142,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dawagre B.O,794111,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.5728,90.41425,25.5728,90.41425,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Danal Apal,794111,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.66428,90.555532,25.66428,90.555532,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dorakgre,794111,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.550047,90.538357,25.550047,90.538357,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Daribokgre,794111,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.493122,90.324617,25.493122,90.324617,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rongchek Manda,794111,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.506088,90.50015,25.506088,90.50015,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nengkra Awe,794111,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.525939,90.737838,25.525939,90.737838,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rongbinggre (A),794111,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.450966,90.684273,25.450966,90.684273,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Paromgre,794005,BO,Delivery,EAST GARO HILLS,MEGHALAYA,,,,,missing,17,273,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mandagre,794004,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.464372,90.131157,25.464372,90.131157,ok,17,663,,,,,,,,,,,,,district_pip
+Assam Circle,DivReportingCircle,Goalpara Division,Athiabari B.O,783346,BO,Delivery,KOKRAJHAR,ASSAM,25.887299,90.984457,25.887299,90.984457,ok,17,656,,,,,,,,,,,,,district_pip
+Assam Circle,DivReportingCircle,Guwahati Division,Kalubari B.O,781127,BO,Delivery,KAMRUP,ASSAM,25.2627,92.1817,25.2627,92.1817,ok,17,275,,,,,,,,,,,,,district_pip
+Assam Circle,DivReportingCircle,Guwahati Division,Palahartari B.O,781127,BO,Delivery,KAMRUP,ASSAM,25.2627,92.1817,25.2627,92.1817,ok,17,275,,,,,,,,,,,,,district_pip
+Assam Circle,DivReportingCircle,Guwahati Division,Pathimari B.O,781127,BO,Delivery,KAMRUP,ASSAM,25.2627,92.1817,25.2627,92.1817,ok,17,275,,,,,,,,,,,,,district_pip
+Assam Circle,DivReportingCircle,Guwahati Division,Pachia B.O,781135,BO,Delivery,KAMRUP,ASSAM,25.5638,91.0924,25.5638,91.0924,ok,17,279,,,,,,,,,,,,,district_pip
+Assam Circle,DivReportingCircle,Goalpara Division,Rangjuli S.O,783130,PO,Delivery,GOALPARA,ASSAM,25.5807,90.5607,25.5807,90.5607,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Laitkor Peak S.O,793010,PO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.5739167,91.8848611,25.5739167,91.8848611,ok,17,274,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Oakland S.O,793001,PO,Non Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Smit S.O,793015,PO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.5739167,91.8848611,25.5739167,91.8848611,ok,17,274,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dobasipara S.O,794005,PO,Delivery,WEST GARO HILLS,MEGHALAYA,25.5124722,90.2206389,25.5124722,90.2206389,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Garobadha S.O,794105,PO,Delivery,WEST GARO HILLS,MEGHALAYA,25.5124722,90.2206389,25.5124722,90.2206389,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mahendraganj S.O (West Garo Hills),794106,PO,Delivery,SOUTH WEST GARO HILLS,MEGHALAYA,25.5124722,90.2206389,25.5124722,90.2206389,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Williamnagar S.O,794111,PO,Delivery,EAST GARO HILLS,MEGHALAYA,25.607616,90.614548,25.607616,90.614548,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dadenggre S.O,794003,PO,Delivery,WEST GARO HILLS,MEGHALAYA,25.5124722,90.2206389,25.5124722,90.2206389,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dholai B.O,793106,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Makali B.O,793106,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawput B.O,793106,BO,Delivery,SOUTH WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,658,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Pyndeng Sohsaw B.O,793106,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rongdanggai,793106,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.255388,91.052558,25.255388,91.052558,ok,17,658,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Kampilgre,793106,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.228685,91.007928,25.228685,91.007928,ok,17,658,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Ganganagar B,793106,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.185455,90.980235,25.185455,90.980235,ok,17,658,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Killing Centre B.O,793101,BO,Delivery,RI BHOI,MEGHALAYA,,,,,missing,17,276,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Laitryngew B.O,793108,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawblang B.O,793108,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Sohkmie B.O,793108,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Naljuri B.O,793109,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,275,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Padu B.O,793109,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,275,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Pamshutia B.O,793110,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Sohkha B.O,793109,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,275,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Syndai B.O,793109,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,275,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Umsyiem B.O,793109,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,275,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Iawthymmai B.O,793150,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,275,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Jarain B.O,793150,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,275,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Kyndong Tuber B.O,793150,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,275,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Iong-u-Lang,793150,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.541912,92.524834,25.541912,92.524834,ok,17,275,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rata Cherra B.O,793210,BO,Delivery,EAST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,657,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Sutnga B.O,793200,BO,Delivery,EAST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,657,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Umkiang B.O,793200,BO,Delivery,EAST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,657,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Sakwa,793200,BO,Delivery,EAST JAINTIA HILLS,MEGHALAYA,25.238273,92.692609,25.238273,92.692609,ok,17,657,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Salain,793200,BO,Delivery,EAST JAINTIA HILLS,MEGHALAYA,25.551075,92.293109,25.551075,92.293109,ok,17,275,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Tlangmoi,793200,BO,Delivery,EAST JAINTIA HILLS,MEGHALAYA,25.170398,92.623872,25.170398,92.623872,ok,17,657,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Lawsohtun B.O,793004,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rymbai B.O,793160,BO,Delivery,EAST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,657,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Sham Sham B.O,793160,BO,Delivery,EAST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,657,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Tuber Kmaishnong B.O,793160,BO,Delivery,EAST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,657,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Sheruphie B.O,793210,BO,Delivery,EAST JAINTIA HILLS,MEGHALAYA,25.60601,92.43494,25.60601,92.43494,ok,17,275,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Khlieh Lyngkhoi B.O,793120,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Laitdombah B.O,793120,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,279,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Manai B.O,793120,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,279,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Pariong B.O,793120,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,279,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Laitnongrim B.O,793114,BO,Delivery,SOUTH WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,658,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawlyngwir B.O,793114,BO,Delivery,SOUTH WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,658,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Phudjaud B.O,793114,BO,Delivery,SOUTH WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,658,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rangthong B.O,793114,BO,Delivery,SOUTH WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,658,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Sngimawlein B.O,793114,BO,Delivery,SOUTH WEST KHASI HILLS,MEGHALAYA,25.34633,91.4423,25.34633,91.4423,ok,17,658,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Kyrdum,793119,BO,Delivery,SOUTH WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,658,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawthong,793114,BO,Delivery,SOUTH WEST KHASI HILLS,MEGHALAYA,25.431857,91.45892,25.431857,91.45892,ok,17,740,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawpun B.O,793121,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongspung B.O,793121,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Weiloi B.O,793121,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Phlangwanbroi B.O,793113,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Syntein B.O,793113,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Tynger B.O,793113,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Kynton Massar B.O,793022,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawklot B.O,793009,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Lailad B.O,793102,BO,Delivery,RI BHOI,MEGHALAYA,,,,,missing,17,276,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Umshakhon Mathon B.O,793102,BO,Delivery,RI BHOI,MEGHALAYA,,,,,missing,17,276,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Byrki B.O,793119,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,279,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Langdongdai B.O,793119,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,279,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawkohngei B.O,793119,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,279,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawthungkper B.O,793119,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,279,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongthynniew B.O,793119,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,279,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Phlangdiloin B.O,793119,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,279,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rangblang B.O,793119,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,279,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Jukisil,793119,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.469563,91.530406,25.469563,91.530406,ok,17,740,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Thiepkseh,793119,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.632,91.217789,25.632,91.217789,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Sohmynthar,793119,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.749092,91.363533,25.749092,91.363533,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Khynrin,793119,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.705634,91.328847,25.705634,91.328847,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawdet,793119,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.740032,91.349609,25.740032,91.349609,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawlangstieh,793119,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.704397,91.410049,25.704397,91.410049,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Urkhli,793119,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.690306,91.40197,25.690306,91.40197,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawmluh II,793119,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.257946,91.707176,25.257946,91.707176,ok,17,274,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawlangriang,793119,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.499495,91.2352219,25.499495,91.2352219,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Porla,793119,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.484856,91.030823,25.484856,91.030823,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Umwein,793119,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.608621,91.180138,25.608621,91.180138,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Umjakoid,793119,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.565249,91.470726,25.565249,91.470726,ok,17,740,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawroh B.O,793008,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawbeh B.O,793110,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Wahshiarkhmut B.O,793110,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawbawein,793110,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.280631,91.751576,25.280631,91.751576,ok,17,274,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Umkdait B.O,793006,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongriat,793112,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.250951,91.6720881,25.250951,91.6720881,ok,17,274,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Lynshing B.O,793015,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Umsawwar,793015,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.375595,92.062974,25.375595,92.062974,ok,17,274,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawlang,793015,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.662515,91.84039,25.662515,91.84039,ok,17,276,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawlein Mawkhan B.O,793104,BO,Delivery,RI BHOI,MEGHALAYA,25.7,91.89,25.7,91.89,ok,17,276,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nartiang B.O,793151,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,275,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Laru,793151,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.775782,92.12175,25.775782,92.12175,ok,17,276,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Sanaroo,793151,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.64594,92.376114,25.64594,92.376114,ok,17,275,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawlasnai B.O,793103,BO,Delivery,RI BHOI,MEGHALAYA,,,,,missing,17,276,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawrong B.O,793105,BO,Delivery,RI BHOI,MEGHALAYA,,,,,missing,17,276,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawpyrhut,793105,BO,Delivery,RI BHOI,MEGHALAYA,25.744528,92.114291,25.744528,92.114291,ok,17,276,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongpdeng,793126,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,25.761942,91.145433,25.761942,91.145433,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Agreng,793126,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,25.781549,91.069089,25.781549,91.069089,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Umdiangsiar,793126,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,25.814669,91.320044,25.814669,91.320044,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongsynrang,793126,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,25.64056,91.091429,25.64056,91.091429,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Pyndengkirit,793126,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,25.657937,91.006658,25.657937,91.006658,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Swangre Waso,793126,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,25.553673,90.941388,25.553673,90.941388,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Swangre Hamegoan,793126,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,25.588304,90.904102,25.588304,90.904102,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rongjambi,793126,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,25.545935,90.895147,25.545935,90.895147,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Riangdim,793126,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,25.451014,90.828322,25.451014,90.828322,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Langmar,793126,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,25.342576,90.886619,25.342576,90.886619,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongjri,793106,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,279,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Kalaichar B.O,794115,BO,Delivery,SOUTH WEST GARO HILLS,MEGHALAYA,,,,,missing,17,663,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Salmanpara B.O,794115,BO,Delivery,SOUTH WEST GARO HILLS,MEGHALAYA,25.4117,90.0453,25.4117,90.0453,ok,17,663,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Zigzak B.O,794115,BO,Delivery,SOUTH WEST GARO HILLS,MEGHALAYA,,,,,missing,17,663,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Upper Kalaichar,794115,BO,Delivery,SOUTH WEST GARO HILLS,MEGHALAYA,25.449387,89.866859,25.449387,89.866859,ok,17,663,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Balkhalbazar B.O,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,,,,,missing,17,277,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mendikgiri B.O,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.72003,90.152,25.72003,90.152,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Chibagre,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.339712,90.633573,25.339712,90.633573,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nengruth,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.344346,90.644134,25.344346,90.644134,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Chramgre,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.306349,90.613285,25.306349,90.613285,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Karukol Jalaigre,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.285625,90.689023,25.285625,90.689023,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Bamon Wakchol,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.25508,90.56278,25.25508,90.56278,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dokgiri,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.251192,90.594145,25.251192,90.594145,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rongsu Rongrigittim,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.345068,90.800525,25.345068,90.800525,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Siju Arteka,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.331002,90.703578,25.331002,90.703578,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Chutmang Gonggrot,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.31015,90.92332,25.31015,90.92332,ok,17,658,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rompa Ading,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.207314,90.890821,25.207314,90.890821,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Hatibel,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.199767,90.861088,25.199767,90.861088,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dulbeta,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.194086,90.869367,25.194086,90.869367,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Chandabhui B.O,794103,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Chengapara B.O,794103,BO,Delivery,WEST GARO HILLS,MEGHALAYA,90.19353,90.19353,,,out_of_india,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dimapara B.O,794103,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mangkeng Nokat,794103,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.273499,90.373953,25.273499,90.373953,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Jebalgiri,794005,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.402947,90.129638,25.402947,90.129638,ok,17,663,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Naronggre,794005,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.388525,90.132384,25.388525,90.132384,ok,17,663,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mechanpani B.O,794104,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Bikonggre B.O,794104,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Cheran Songmagre,794104,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.845446,90.150746,25.845446,90.150746,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Okkapara B.O,794105,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Teporpara B.O,794105,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Zekabari B.O,794105,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dajongpara B.O,794002,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.52177,90.21907,25.52177,90.21907,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Gabil B.O,794002,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rongkhon B.O,794002,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Gindopara,794002,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.776737,90.444702,25.776737,90.444702,ok,17,656,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Darechikgre,794002,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.5293731,90.2690466,25.5293731,90.2690466,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nokatgre,794002,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.589896,90.130996,25.589896,90.130996,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rangga,794112,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.913719,90.955154,25.913719,90.955154,ok,17,656,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dochisoram,794112,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.861889,90.986971,25.861889,90.986971,ok,17,656,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rangsa,794112,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.874773,90.949595,25.874773,90.949595,ok,17,656,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Upper Jambal,794112,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.853995,90.900899,25.853995,90.900899,ok,17,656,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Jadigitim B.O,794107,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,,,,,missing,17,277,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Thapa B.O,794108,BO,Delivery,NORTH GARO HILLS,MEGHALAYA,,,,,missing,17,656,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Eguagre,794108,BO,Delivery,NORTH GARO HILLS,MEGHALAYA,25.831174,90.671065,25.831174,90.671065,ok,17,656,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dilma Songgital,794108,BO,Delivery,NORTH GARO HILLS,MEGHALAYA,25.652563,90.529358,25.652563,90.529358,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Chisim Apal,794108,BO,Delivery,NORTH GARO HILLS,MEGHALAYA,25.867574,90.684036,25.867574,90.684036,ok,17,656,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Bonggare Olbaknang,794108,BO,Delivery,NORTH GARO HILLS,MEGHALAYA,25.891349,90.731547,25.891349,90.731547,ok,17,656,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Gambil Apal,794108,BO,Delivery,NORTH GARO HILLS,MEGHALAYA,25.880111,90.758551,25.880111,90.758551,ok,17,656,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dagal Aringa,794108,BO,Delivery,NORTH GARO HILLS,MEGHALAYA,25.810818,90.691735,25.810818,90.691735,ok,17,656,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dabu B.O,794110,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.70563,90.83954,25.70563,90.83954,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dainadubi B.O,794110,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.70566,90.83957,25.70566,90.83957,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Gairong B.O,794113,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.7036,90.445,25.7036,90.445,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Gambil B.O,794113,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.7894,90.4292,25.7894,90.4292,ok,17,656,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Ronga Agal B.O,794110,BO,Delivery,EAST GARO HILLS,MEGHALAYA,,,,,missing,17,273,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Bengdapara,794115,BO,Delivery,EAST GARO HILLS,MEGHALAYA,,,,,missing,17,273,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mejolgiri Nokat,794110,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.691008,90.798188,25.691008,90.798188,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Koksi Nengsat,794110,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.759418,90.704938,25.759418,90.704938,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongthymmai,794110,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.70111,90.967112,25.70111,90.967112,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mohadeo Warima,794114,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.192598,90.911733,25.192598,90.911733,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Kentapara,794109,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.914111,90.212329,25.914111,90.212329,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dotronggre,794109,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.938372,90.407165,25.938372,90.407165,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dabanggre,794109,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.340162,90.478532,25.340162,90.478532,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Jongchipara (Nokat),794109,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.8710496,90.3195545,25.8710496,90.3195545,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Samanda B.O,794111,BO,Delivery,EAST GARO HILLS,MEGHALAYA,,,,,missing,17,273,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Songsak B.O,794111,BO,Delivery,EAST GARO HILLS,MEGHALAYA,,,,,missing,17,273,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rongap Mikilsim,794111,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.641609,90.616754,25.641609,90.616754,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Bolmoram Adinggre,794111,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.566854,90.712116,25.566854,90.712116,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Bandigre,794111,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.508561,90.461601,25.508561,90.461601,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nengkra Bolsalgre,794111,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.537584,90.749142,25.537584,90.749142,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Adugre (Nengsrang Adugre),794111,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.599304,90.158253,25.599304,90.158253,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dana Adugiri,794005,BO,Delivery,EAST GARO HILLS,MEGHALAYA,,,,,missing,17,273,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mikadogre,794005,BO,Delivery,EAST GARO HILLS,MEGHALAYA,,,,,missing,17,273,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dabolgre,794111,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.443664,90.581594,25.443664,90.581594,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Shinianggri,794107,BO,Delivery,EAST GARO HILLS,MEGHALAYA,,,,,missing,17,273,,,,,,,,,,,,,name_district
+West Bengal Circle,North Bengal Region,Uttar Dinajpur Division,Mahendraganj SO North Dinajpur,733129,PO,Non Delivery,DINAJPUR UTTAR,WEST BENGAL,25.29,89.85,25.29,89.85,ok,17,663,,,,,,,,,,,,,district_pip
+Assam Circle,Dibrugarh Region,Nagaon Division,Balipathar B.O,782470,BO,Delivery,KARBI ANGLONG,ASSAM,25.3219,92.1619,25.3219,92.1619,ok,17,275,,,,,,,,,,,,,district_pip
+Assam Circle,Dibrugarh Region,Nagaon Division,Borthal B.O,782485,BO,Delivery,WEST KARBI ANGLONG,ASSAM,25.2532,92.4632,25.2532,92.4632,ok,17,657,,,,,,,,,,,,,district_pip
+Assam Circle,Dibrugarh Region,Nagaon Division,Honlokrok B.O,782485,BO,Delivery,WEST KARBI ANGLONG,ASSAM,25.2532,92.4632,25.2532,92.4632,ok,17,657,,,,,,,,,,,,,district_pip
+Assam Circle,Dibrugarh Region,Nagaon Division,Phangtrengphang B.O,782485,BO,Delivery,WEST KARBI ANGLONG,ASSAM,25.2532,92.4632,25.2532,92.4632,ok,17,657,,,,,,,,,,,,,district_pip
+Assam Circle,Dibrugarh Region,Sibsagar Division,Banmukh B.O,785663,BO,Delivery,SIVASAGAR,ASSAM,25.1518,92.5816,25.1518,92.5816,ok,17,657,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Durigre,794003,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.848347,90.175206,25.848347,90.175206,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dabigre,794003,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.774878,90.275055,25.774878,90.275055,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Amingokgre,794003,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.688611,90.252635,25.688611,90.252635,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rimrang Bonegre,794004,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.712694,90.575082,25.712694,90.575082,ok,17,273,,,,,,,,,,,,,district_pip
+Assam Circle,DivReportingCircle,Guwahati Division,Bagmarachar B.O,781127,BO,Delivery,KAMRUP,ASSAM,25.2627,92.1817,25.2627,92.1817,ok,17,275,,,,,,,,,,,,,district_pip
+Assam Circle,DivReportingCircle,Guwahati Division,Kachumara B.O,781127,BO,Delivery,KAMRUP,ASSAM,25.2627,92.1817,25.2627,92.1817,ok,17,275,,,,,,,,,,,,,district_pip
+Assam Circle,DivReportingCircle,Guwahati Division,Pijupara B.O,781127,BO,Delivery,KAMRUP,ASSAM,25.2627,92.1817,25.2627,92.1817,ok,17,275,,,,,,,,,,,,,district_pip
+Assam Circle,DivReportingCircle,Guwahati Division,Bargaon Khaliha B.O,781135,BO,Delivery,KAMRUP,ASSAM,25.5638,91.0924,25.5638,91.0924,ok,17,279,,,,,,,,,,,,,district_pip
+Assam Circle,DivReportingCircle,Guwahati Division,Damalchos B.O,781135,BO,Delivery,KAMRUP,ASSAM,25.5638,91.0924,25.5638,91.0924,ok,17,279,,,,,,,,,,,,,district_pip
+Assam Circle,DivReportingCircle,Guwahati Division,Gamarimura B.O,781135,BO,Delivery,KAMRUP,ASSAM,25.5638,91.0924,25.5638,91.0924,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Bholaganj Bazar S.O,793107,PO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.5739167,91.8848611,25.5739167,91.8848611,ok,17,274,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Iewduh S.O,793002,PO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.57761111,91.87872222,25.57761111,91.87872222,ok,17,274,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Jowai MDG,793150,PO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.44263889,92.19697222,25.44263889,92.19697222,ok,17,275,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Khliehriat S.O,793200,PO,Delivery,EAST JAINTIA HILLS,MEGHALAYA,25.281644,92.588735,25.281644,92.588735,ok,17,657,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawpat S.O,793012,PO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.5739167,91.8848611,25.5739167,91.8848611,ok,17,274,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nehu S.O,793022,PO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.5739167,91.8848611,25.5739167,91.8848611,ok,17,274,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Sohiong S.O,793115,PO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.651338,91.229932,25.651338,91.229932,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Thadlaskein S.O,793151,PO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.281644,92.588735,25.281644,92.588735,ok,17,657,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Amlarem S.O,793161,PO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.26,92.08,25.26,92.08,ok,17,275,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Baghmara S.O,794102,PO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.315137,90.595313,25.315137,90.595313,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Fulbari S.O (West Garo Hills),794104,PO,Delivery,WEST GARO HILLS,MEGHALAYA,25.5124722,90.2206389,25.5124722,90.2206389,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mendipathar S.O,794112,PO,Delivery,WEST GARO HILLS,MEGHALAYA,25.5124722,90.2206389,25.5124722,90.2206389,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Resubelpara S.O,794108,PO,Delivery,NORTH GARO HILLS,MEGHALAYA,25.5124722,90.2206389,25.5124722,90.2206389,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rongjeng S.O,794110,PO,Delivery,EAST GARO HILLS,MEGHALAYA,25.607616,90.614548,25.607616,90.614548,ok,17,273,,,,,,,,,,,,,district_pip
+Assam Circle,DivReportingCircle,Goalpara Division,Dudhnoi S.O,783124,PO,Delivery,GOALPARA,ASSAM,25.5429,90.4626,25.5429,90.4626,ok,17,273,,,,,,,,,,,,,district_pip
+Assam Circle,DivReportingCircle,Guwahati Division,Singra S.O,781135,PO,Delivery,KAMRUP,ASSAM,25.5638,91.0924,25.5638,91.0924,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Gumaghat B.O,793106,BO,Delivery,SOUTH WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,658,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Khonjoy B.O,793106,BO,Delivery,SOUTH WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,658,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Ranikor B.O,793106,BO,Delivery,SOUTH WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,658,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Weikut,793106,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.251039,91.001214,25.251039,91.001214,ok,17,658,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rongdusora,793106,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.215741,91.117289,25.215741,91.117289,ok,17,658,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Tamul Kuchi Gaon B.O,793101,BO,Delivery,RI BHOI,MEGHALAYA,,,,,missing,17,276,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mynnar Jirang,793101,BO,Delivery,RI BHOI,MEGHALAYA,25.897347,91.583964,25.897347,91.583964,ok,17,276,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawskeithem,793101,BO,Delivery,RI BHOI,MEGHALAYA,25.847166,91.597458,25.847166,91.597458,ok,17,276,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Ramdait B.O,793108,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Tynrong B.O,793108,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Laitkynsew B.O,793108,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mahadeo B.O,793108,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Tyrna B.O,793108,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongbareh B.O,793109,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,275,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mupyut B.O,793150,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,275,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mustem B.O,793150,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,275,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mynso B.O,793150,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,275,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Pdengshakap B.O,793150,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,275,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Raliang B.O,793150,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,275,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Thangbuli B.O,793150,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.294153,92.165831,25.294153,92.165831,ok,17,275,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Thangrain B.O,793150,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,275,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Thadsning,793150,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.584911,92.385391,25.584911,92.385391,ok,17,275,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Samatan,793150,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.56762,92.373388,25.56762,92.373388,ok,17,275,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mualsei B.O,793200,BO,Delivery,EAST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,657,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Myndihati B.O,793200,BO,Delivery,EAST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,657,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Musniang Rim,793200,BO,Delivery,EAST JAINTIA HILLS,MEGHALAYA,25.314155,92.285963,25.314155,92.285963,ok,17,657,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongsning,793200,BO,Delivery,EAST JAINTIA HILLS,MEGHALAYA,25.262377,92.379567,25.262377,92.379567,ok,17,657,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mynthlu,793200,BO,Delivery,EAST JAINTIA HILLS,MEGHALAYA,25.402715,92.513036,25.402715,92.513036,ok,17,657,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Kyrluh,793200,BO,Delivery,EAST JAINTIA HILLS,MEGHALAYA,25.399542,92.493637,25.399542,92.493637,ok,17,657,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nachangzol,793200,BO,Delivery,EAST JAINTIA HILLS,MEGHALAYA,25.194287,90.837606,25.194287,90.837606,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Bishnupur B.O,793004,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Sohkymphor B.O,793160,BO,Delivery,EAST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,657,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Um Latdoh,793160,BO,Delivery,EAST JAINTIA HILLS,MEGHALAYA,25.204108,92.274497,25.204108,92.274497,ok,17,657,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Puriang B.O,793021,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Kynrut B.O,793120,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,279,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongkhlaw B.O,793120,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,279,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongthliew B.O,793120,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,279,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Tiehnongbah B.O,793120,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,279,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Ksehmawnai,793120,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.597378,91.578439,25.597378,91.578439,ok,17,740,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongrilong,793120,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.7881639,91.513947,25.7881639,91.513947,ok,17,740,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Jakhong,793120,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.7710955,91.5756261,25.7710955,91.5756261,ok,17,740,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Kynrud incl laitbyrsu,793120,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.716299,91.544243,25.716299,91.544243,ok,17,740,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Sohtyngkhur,793120,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.605225,91.707252,25.605225,91.707252,ok,17,740,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Ngunraw B.O,793114,BO,Delivery,SOUTH WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,658,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongsynrih B.O,793114,BO,Delivery,SOUTH WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,658,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Demnar,793114,BO,Delivery,SOUTH WEST KHASI HILLS,MEGHALAYA,25.374779,91.265905,25.374779,91.265905,ok,17,658,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Tiehtaliar,793114,BO,Delivery,SOUTH WEST KHASI HILLS,MEGHALAYA,25.463684,91.425372,25.463684,91.425372,ok,17,740,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawkhanu B.O,793012,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Tynring B.O,793012,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Lyngiong B.O,793121,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Sohpian B.O,793121,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Lawbah B.O,793113,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Phlang Mawsyrpat B.O,793113,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rynkubazar B.O,793113,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Thyllaw B.O,793113,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawtawar B.O,793022,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Saiden B.O,793102,BO,Delivery,RI BHOI,MEGHALAYA,25.90526,91.77481,25.90526,91.77481,ok,17,276,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Umden B.O,793102,BO,Delivery,RI BHOI,MEGHALAYA,,,,,missing,17,276,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Umrit B.O,793102,BO,Delivery,RI BHOI,MEGHALAYA,,,,,missing,17,276,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Umpdem,793102,BO,Delivery,RI BHOI,MEGHALAYA,25.689138,91.777077,25.689138,91.777077,ok,17,740,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Laitkseh B.O,793119,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,279,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Marskuin B.O,793119,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,279,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongpyndeng B.O,793119,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,279,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongsdad  Dkhar B.O,793119,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,279,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongshyrkon B.O,793119,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,279,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Pyndengrei B.O,793119,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,279,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dariphang,793119,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.686814,91.246897,25.686814,91.246897,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawrok Nongnah,793119,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.641576,91.227676,25.641576,91.227676,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongkyllang,793119,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.5154,90.38028,25.5154,90.38028,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawdumdum,793119,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.734125,91.330414,25.734125,91.330414,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawliehbah Mawnar,793119,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.556705,91.1516879,25.556705,91.1516879,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawduh,793119,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.485781,91.2554112,25.485781,91.2554112,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawlangsu,793119,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.611195,91.402901,25.611195,91.402901,ok,17,740,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawiawet,793119,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.535542,91.1886059,25.535542,91.1886059,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Thadteja,793119,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.329713,91.064183,25.329713,91.064183,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Laitlyngkot B.O,793110,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongkynrih B.O,793110,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dalia B.O,793112,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Jongksha B.O,793015,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawlyngngad B.O,793021,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Thynroit B.O,793015,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Saitsama B.O,793151,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,275,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Wahiajer B.O,793151,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,275,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Thadbamon,793151,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.575742,92.355309,25.575742,92.355309,ok,17,275,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawbri B.O,793103,BO,Delivery,RI BHOI,MEGHALAYA,,,,,missing,17,276,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rongmen B.O,793103,BO,Delivery,RI BHOI,MEGHALAYA,,,,,missing,17,276,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Umroi B.O,793103,BO,Delivery,RI BHOI,MEGHALAYA,,,,,missing,17,276,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongmahir,793105,BO,Delivery,RI BHOI,MEGHALAYA,25.787667,91.824647,25.787667,91.824647,ok,17,276,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dobakdrop,793126,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,25.814285,91.056763,25.814285,91.056763,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Amagaon,793126,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,25.803192,90.09016,25.803192,90.09016,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongjaiaw,793126,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,25.583796,91.140028,25.583796,91.140028,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rongkhang,793126,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,25.570763,90.912298,25.570763,90.912298,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Awiak,793126,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,25.509363,90.909211,25.509363,90.909211,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawbon Chithu,793126,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,25.470194,90.903117,25.470194,90.903117,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Bollonggre,794115,BO,Delivery,SOUTH WEST GARO HILLS,MEGHALAYA,25.476197,90.021892,25.476197,90.021892,ok,17,663,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Bollonggiri-II,794115,BO,Delivery,SOUTH WEST GARO HILLS,MEGHALAYA,25.43736,89.864772,25.43736,89.864772,ok,17,663,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Banangpara,794115,BO,Delivery,SOUTH WEST GARO HILLS,MEGHALAYA,25.413218,89.992476,25.413218,89.992476,ok,17,663,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rukolpara,794115,BO,Delivery,SOUTH WEST GARO HILLS,MEGHALAYA,25.583878,90.123295,25.583878,90.123295,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Kangkanggre,794115,BO,Delivery,SOUTH WEST GARO HILLS,MEGHALAYA,25.382584,90.002369,25.382584,90.002369,ok,17,663,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Ritekpara,794115,BO,Delivery,SOUTH WEST GARO HILLS,MEGHALAYA,25.371894,90.023414,25.371894,90.023414,ok,17,663,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Captain Reserve B.O,794101,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dakopgiri B.O,794101,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.57835,90.184,25.57835,90.184,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Siju B.O,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,,,,,missing,17,277,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rongsugri,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.253149,90.3603,25.253149,90.3603,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Ronchekgre,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.29664,90.652644,25.29664,90.652644,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Karukol Konagittim,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.283582,90.647546,25.283582,90.647546,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Wamisenggre,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.254976,90.616095,25.254976,90.616095,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rongsu Agal,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.351366,90.780257,25.351366,90.780257,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rewak Daburam,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.317306,90.704251,25.317306,90.704251,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Medu Hawe,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.275587,90.712698,25.275587,90.712698,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mongmabel,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.302845,90.80603,25.302845,90.80603,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dabokol,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.471476,90.742804,25.471476,90.742804,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mohadeo Songmong,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.199613,90.906567,25.199613,90.906567,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Galasora,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.195653,90.84582,25.195653,90.84582,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Kharapara B.O,794103,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rimrangapara B.O,794103,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.3223,90.3109,25.3223,90.3109,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Chigranggre,794103,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.508423,90.658129,25.508423,90.658129,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Chokpotgiri B.O,794005,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Shankinigiri B.O,794005,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Romba Songgitalgre,794005,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.437987,90.380402,25.437987,90.380402,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dorangre B,794005,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.521784,91.420743,25.521784,91.420743,ok,17,740,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Bhaitbari B.O,794104,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Holidayganj B.O,794104,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rajabala B.O,794104,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rongmatchokgiri B.O,794104,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.58466,90.31482,25.58466,90.31482,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Sabribari B.O,794104,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Saka Mronggre,794104,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.851991,90.135923,25.851991,90.135923,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Damalgiri B.O,794105,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Grenggandi Agal B.O,794105,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.59091,90.04033,25.59091,90.04033,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Kalchengapara B.O,794105,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Anugiri B.O,794004,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.52175,90.21905,25.52175,90.21905,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Bajengdoba B.O,794002,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.52177,90.21907,25.52177,90.21907,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mendal B.O,794002,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rongram B.O,794002,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Aguragre,794002,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.619892,90.363434,25.619892,90.363434,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Gondenggre,794002,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.622467,90.437126,25.622467,90.437126,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Sasatgre,794002,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.5262601,90.3281072,25.5262601,90.3281072,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Imsambal,794112,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.903183,90.936658,25.903183,90.936658,ok,17,656,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dobanggal,794112,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.891589,90.953298,25.891589,90.953298,ok,17,656,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Ildek Reserve,794112,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.871447,90.973442,25.871447,90.973442,ok,17,656,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rem Megapgre,794112,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.779262,90.516302,25.779262,90.516302,ok,17,656,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Khalu A,794107,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.432959,90.78449,25.432959,90.78449,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dandakol,794108,BO,Delivery,NORTH GARO HILLS,MEGHALAYA,25.787069,90.626569,25.787069,90.626569,ok,17,656,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mebokdam,794108,BO,Delivery,NORTH GARO HILLS,MEGHALAYA,25.851819,90.672091,25.851819,90.672091,ok,17,656,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Kawak,794108,BO,Delivery,NORTH GARO HILLS,MEGHALAYA,25.891656,90.699209,25.891656,90.699209,ok,17,656,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Bangsi Minol,794108,BO,Delivery,NORTH GARO HILLS,MEGHALAYA,25.871827,90.740739,25.871827,90.740739,ok,17,656,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Upper Bolsaldam,794108,BO,Delivery,NORTH GARO HILLS,MEGHALAYA,25.900661,90.886422,25.900661,90.886422,ok,17,656,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Asil Mindil,794108,BO,Delivery,NORTH GARO HILLS,MEGHALAYA,25.687817,90.556461,25.687817,90.556461,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dagal Simreng,794110,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.720784,90.739189,25.720784,90.739189,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Gongrang,794110,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.688022,90.711955,25.688022,90.711955,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Sokadam Agalgre,794110,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.679753,90.634583,25.679753,90.634583,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nokatgre,794102,BO,Delivery,EAST GARO HILLS,MEGHALAYA,,,,,missing,17,273,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Lower Nekora,794114,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.187289,90.971069,25.187289,90.971069,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Hatisia,794114,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.203002,90.866882,25.203002,90.866882,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mohalgre,794109,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.710368,90.242741,25.710368,90.242741,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dhelapara,794109,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.931544,90.326784,25.931544,90.326784,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Gonda Chibolgre,794109,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.922043,90.422382,25.922043,90.422382,ok,17,656,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Tosinpara,794109,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.885662,90.4369509,25.885662,90.4369509,ok,17,656,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rongap Songgitcham,794111,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.654707,90.633841,25.654707,90.633841,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Bolmoram Dochokgre,794111,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.555427,90.70558,25.555427,90.70558,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Songma Enggok,794111,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.673527,90.483474,25.673527,90.483474,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Bansinggre,794111,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.570759,90.516233,25.570759,90.516233,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Sawilgre,794111,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.562005,90.539796,25.562005,90.539796,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Kakwa Rongbokgre,794111,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.538436,90.597603,25.538436,90.597603,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mandalgre,794111,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.489054,90.41365,25.489054,90.41365,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Emandurabangda,794005,BO,Delivery,EAST GARO HILLS,MEGHALAYA,,,,,missing,17,273,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Bandanggre,794003,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.675549,90.316708,25.675549,90.316708,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Egopara,794003,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.840527,90.298934,25.840527,90.298934,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Chinaranggre,794004,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.911981,90.430215,25.911981,90.430215,ok,17,656,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Laskarpara (Hajong),794004,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.891962,90.345616,25.891962,90.345616,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Laskarpara (Garo),794004,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.891962,90.345616,25.891962,90.345616,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rongsep Adinggre,794004,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.720758,90.464295,25.720758,90.464295,ok,17,656,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Asil Songgital,794004,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.698867,90.553914,25.698867,90.553914,ok,17,273,,,,,,,,,,,,,district_pip
+Assam Circle,DivReportingCircle,Guwahati Division,Mandira B.O,781127,BO,Delivery,KAMRUP,ASSAM,25.2627,92.1817,25.2627,92.1817,ok,17,275,,,,,,,,,,,,,district_pip
+Assam Circle,DivReportingCircle,Guwahati Division,Simlatarabari B.O,781135,BO,Delivery,KAMRUP,ASSAM,25.5638,91.0924,25.5638,91.0924,ok,17,279,,,,,,,,,,,,,district_pip
+Assam Circle,Dibrugarh Region,Nagaon Division,Daldali B.O,782470,BO,Delivery,KARBI ANGLONG,ASSAM,25.3219,92.1619,25.3219,92.1619,ok,17,275,,,,,,,,,,,,,district_pip
+Assam Circle,Dibrugarh Region,Nagaon Division,Deopani B.O,782470,BO,Delivery,KARBI ANGLONG,ASSAM,25.3219,92.1619,25.3219,92.1619,ok,17,275,,,,,,,,,,,,,district_pip
+Assam Circle,Dibrugarh Region,Nagaon Division,Satgaon B.O,782485,BO,Delivery,WEST KARBI ANGLONG,ASSAM,25.2532,92.4632,25.2532,92.4632,ok,17,657,,,,,,,,,,,,,district_pip
+Assam Circle,Dibrugarh Region,Sibsagar Division,Betena B.O,785663,BO,Delivery,SIVASAGAR,ASSAM,25.1518,92.5816,25.1518,92.5816,ok,17,657,,,,,,,,,,,,,district_pip
+Assam Circle,DivReportingCircle,Guwahati Division,Nagarbera S.O,781127,PO,Delivery,KAMRUP,ASSAM,25.2627,92.1817,25.2627,92.1817,ok,17,275,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Cherrapunjee S.O,793108,PO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.3,91.7,25.3,91.7,ok,17,274,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Laitumkhrah S.O,793003,PO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.57238889,91.89941667,25.57238889,91.89941667,ok,17,274,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Madanriting S.O,793021,PO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.5739167,91.8848611,25.5739167,91.8848611,ok,17,274,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Meghalaya Secretariat S.O,793001,PO,Non Delivery,EAST KHASI HILLS,MEGHALAYA,25.5787,91.8932,25.5787,91.8932,ok,17,274,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Ucc S.O,793122,PO,Delivery,RI BHOI,MEGHALAYA,26.036524,92.083764,26.036524,92.083764,ok,17,276,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Umiam S.O,793103,PO,Delivery,RI BHOI,MEGHALAYA,26.4601,96.2321,26.4601,96.2321,ok,17,276,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Umsaw S.O,793123,PO,Delivery,RI BHOI,MEGHALAYA,26.036524,92.083764,26.036524,92.083764,ok,17,276,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nangwalbibra S.O,794107,PO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.5124722,90.2206389,25.5124722,90.2206389,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rongra S.O,794114,PO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.315137,90.595313,25.315137,90.595313,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongnah B.O,793114,BO,Delivery,SOUTH WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,658,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Trongpleng B.O,793106,BO,Delivery,SOUTH WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,658,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Umpung B.O,793106,BO,Delivery,SOUTH WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,658,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Ganganagar A,793106,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.180479,90.981699,25.180479,90.981699,ok,17,658,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Pyndenkseh,793114,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongrim Hills,793101,BO,Delivery,RI BHOI,MEGHALAYA,25.567426,91.902468,25.567426,91.902468,ok,17,274,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Amjong,793101,BO,Delivery,RI BHOI,MEGHALAYA,26.053402,92.243338,26.053402,92.243338,ok,17,276,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Amphreng,793101,BO,Delivery,RI BHOI,MEGHALAYA,26.056493,92.250867,26.056493,92.250867,ok,17,276,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Laitduh B.O,793108,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Sohbarpunjee B.O,793108,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Amlari B.O,793161,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.200514,92.151292,25.200514,92.151292,ok,17,275,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Lyngkhat B.O,793110,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongtyngur B.O,793110,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawkaiaw B.O,793150,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,275,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawkyndeng B.O,793150,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,275,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongbah B.O,793150,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,275,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Sohmynting B.O,793150,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,275,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Saipung B.O,793200,BO,Delivery,EAST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,657,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Pyrtakuna,793200,BO,Delivery,EAST JAINTIA HILLS,MEGHALAYA,25.06989,92.39523,25.06989,92.39523,ok,17,657,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mynthning,793200,BO,Delivery,EAST JAINTIA HILLS,MEGHALAYA,25.391536,92.61328,25.391536,92.61328,ok,17,657,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Khoingoi,793200,BO,Delivery,EAST JAINTIA HILLS,MEGHALAYA,25.184074,92.541176,25.184074,92.541176,ok,17,657,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mukhialong B.O,793160,BO,Delivery,EAST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,657,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Hingaria,793210,BO,Delivery,EAST JAINTIA HILLS,MEGHALAYA,25.108897,92.247496,25.108897,92.247496,ok,17,657,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawryngkneng B.O,793021,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Kynshi B.O,793120,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,279,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Langtor B.O,793120,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,279,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawkarah B.O,793120,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,279,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Myriaw B.O,793120,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,279,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawpat,793120,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.359285,91.255364,25.359285,91.255364,ok,17,658,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Sohjarang,793120,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.777241,91.746475,25.777241,91.746475,ok,17,740,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongsohma,793120,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.724253,91.531891,25.724253,91.531891,ok,17,740,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Jakrem B.O,793114,BO,Delivery,SOUTH WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,658,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawsaw B.O,793114,BO,Delivery,SOUTH WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,658,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Pyndemsakwang B.O,793114,BO,Delivery,SOUTH WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,658,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rangmaw B.O,793114,BO,Delivery,SOUTH WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,658,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawksiar Pondi,793114,BO,Delivery,SOUTH WEST KHASI HILLS,MEGHALAYA,25.303792,91.521474,25.303792,91.521474,ok,17,658,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawkriah B.O,793121,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawtiehbah B.O,793121,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Tyrsad B.O,793121,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawdongbazar B.O,793113,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mylliem Syllai U Lar B.O,793009,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Hatumling B.O,793102,BO,Delivery,RI BHOI,MEGHALAYA,,,,,missing,17,276,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Kynjoin Umran B.O,793102,BO,Delivery,RI BHOI,MEGHALAYA,,,,,missing,17,276,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Marmain B.O,793102,BO,Delivery,RI BHOI,MEGHALAYA,,,,,missing,17,276,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Marngar B.O,793102,BO,Delivery,RI BHOI,MEGHALAYA,,,,,missing,17,276,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Niangbari B.O,793102,BO,Delivery,RI BHOI,MEGHALAYA,,,,,missing,17,276,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Umrang Nongbah B.O,793102,BO,Delivery,RI BHOI,MEGHALAYA,26.0,92.06,26.0,92.06,ok,17,276,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Borgang,793102,BO,Delivery,RI BHOI,MEGHALAYA,25.895777,91.935733,25.895777,91.935733,ok,17,276,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawryngkang,793102,BO,Delivery,RI BHOI,MEGHALAYA,25.89853,91.906846,25.89853,91.906846,ok,17,276,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Jaidoh B.O,793119,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,279,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Khliehmawlieh B.O,793119,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,279,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawlieh B.O,793119,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,279,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Pam Briew B.O,793119,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,279,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Thangpylleng Pyndemkseh B.O,793119,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,279,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongrathaw,793119,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.79401,91.156925,25.79401,91.156925,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Jiriangsin,793119,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.72425,90.977761,25.72425,90.977761,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Photjalei,793119,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.442569,91.444517,25.442569,91.444517,ok,17,740,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawrok,793119,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.663044,91.24616,25.663044,91.24616,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawkhait Mihngi,793119,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.697187,91.280678,25.697187,91.280678,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Umsaw,793119,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.857155,91.579506,25.857155,91.579506,ok,17,276,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Myllat B.O,793110,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongjri B.O,793110,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongshken,793110,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.212044,91.860529,25.212044,91.860529,ok,17,274,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Kharang B.O,793015,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Sohryngkham B.O,793021,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Umphyrnai B.O,793015,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Umsning B.O,793015,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawbakhon B.O,793151,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,275,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mookynniang B.O,793151,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,275,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongjngi B.O,793151,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,275,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Umran B.O,793105,BO,Delivery,RI BHOI,MEGHALAYA,,,,,missing,17,276,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Umsohlait B.O,793105,BO,Delivery,RI BHOI,MEGHALAYA,,,,,missing,17,276,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Korhadem,793105,BO,Delivery,RI BHOI,MEGHALAYA,25.958295,92.14478,25.958295,92.14478,ok,17,276,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Jokiang,793105,BO,Delivery,RI BHOI,MEGHALAYA,25.795385,92.003878,25.795385,92.003878,ok,17,276,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawlyngkhung,793105,BO,Delivery,RI BHOI,MEGHALAYA,25.668804,91.902249,25.668804,91.902249,ok,17,276,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Sohliya Iapngar,793116,BO,Delivery,RI BHOI,MEGHALAYA,25.745269,92.121207,25.745269,92.121207,ok,17,276,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Raitong,793116,BO,Delivery,RI BHOI,MEGHALAYA,25.751941,91.987108,25.751941,91.987108,ok,17,276,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,SENDULI B.O,793126,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,25.65,91.15,25.65,91.15,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Ktiehthawiar,793126,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,25.72217,91.177012,25.72217,91.177012,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Riwiang,793126,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,25.611961,91.186198,25.611961,91.186198,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawlai,793126,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,25.584808,91.043663,25.584808,91.043663,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Umdang,793126,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,25.601911,91.003176,25.601911,91.003176,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Swangre Daat,793126,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,25.587913,90.927322,25.587913,90.927322,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawbon Agar,793126,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,25.463528,90.916025,25.463528,90.916025,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rongthok,793126,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,25.454414,90.791938,25.454414,90.791938,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Wakpangram A,793126,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,25.449074,90.812246,25.449074,90.812246,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rongkaigre,794115,BO,Delivery,SOUTH WEST GARO HILLS,MEGHALAYA,25.393649,89.948283,25.393649,89.948283,ok,17,663,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Panda B.O,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,,,,,missing,17,277,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dumnikura,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.186778,90.479992,25.186778,90.479992,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nengkong Mandagre,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.322792,90.613116,25.322792,90.613116,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nengkong Songmong,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.319098,90.638997,25.319098,90.638997,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Chibe Janthagre,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.324399,90.657964,25.324399,90.657964,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Chigitchakgre,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.741486,90.118598,25.741486,90.118598,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Bedolboi,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.205343,90.585919,25.205343,90.585919,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rewak Songmong,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.313018,90.708144,25.313018,90.708144,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rongsu Mongbitgittim,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.340935,90.817507,25.340935,90.817507,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Hangshapal,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.326229,90.833348,25.326229,90.833348,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Gaobari,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.205482,90.793368,25.205482,90.793368,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Sanbana,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.202564,90.855736,25.202564,90.855736,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Chenggni Songmong,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.18632,90.842476,25.18632,90.842476,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Halchati B.O,794103,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.2965,90.0701,25.2965,90.0701,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Chisakgre,794005,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.423999,90.248372,25.423999,90.248372,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Molmegre Nokat (Thallanggre,794005,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.305119,90.262107,25.305119,90.262107,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Barongpara,794005,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.288068,90.175992,25.288068,90.175992,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Karijhoragre,794005,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.432433,90.368836,25.432433,90.368836,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Jetragiri,794005,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.461694,90.4932,25.461694,90.4932,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Darengiri,794005,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.43369,90.496508,25.43369,90.496508,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dorangre A,794005,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.673896,91.0961003,25.673896,91.0961003,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Batabari B.O,794104,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Gatsingbazar B.O,794104,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Manlakandi B.O,794104,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Shyamnagar B.O,794104,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Garodoba B.O,794105,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.59096,90.04038,25.59096,90.04038,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Haldibari B.O,794105,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mukhdangra B.O,794105,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rongsakhona B.O,794105,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Edenbari Rongkhon B.O,794002,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Jingjal B.O,794002,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Raja Apal B.O,794002,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Raribazar B.O,794002,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Lower Baljek Aduma,794002,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.761839,90.37136,25.761839,90.37136,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Teksragre,794002,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.766724,90.403587,25.766724,90.403587,ok,17,656,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Ampanggre,794002,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.653114,90.249367,25.653114,90.249367,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Chokagre,794002,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.589954,90.438538,25.589954,90.438538,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Ading Nokatgre,794002,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.574564,90.362618,25.574564,90.362618,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Chapahati B.O,794106,BO,Delivery,SOUTH WEST GARO HILLS,MEGHALAYA,25.35916,89.93546,25.35916,89.93546,ok,17,663,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Majerchar B.O,794106,BO,Delivery,SOUTH WEST GARO HILLS,MEGHALAYA,25.35917,89.93547,25.35917,89.93547,ok,17,663,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mingkrak,794112,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.870888,90.988854,25.870888,90.988854,ok,17,656,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dilma Ading,794112,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.876033,91.016242,25.876033,91.016242,ok,17,656,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Chiwaki,794112,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.853622,90.932609,25.853622,90.932609,ok,17,656,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Amerim,794112,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.524408,90.536985,25.524408,90.536985,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rongit Rengngittim,794112,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.635089,90.871726,25.635089,90.871726,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Agropatal,794112,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.806362,90.908693,25.806362,90.908693,ok,17,656,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Riangshi A,794107,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.714278,91.095407,25.714278,91.095407,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dagal B.O,794108,BO,Delivery,NORTH GARO HILLS,MEGHALAYA,,,,,missing,17,656,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Daram B.O,794108,BO,Delivery,NORTH GARO HILLS,MEGHALAYA,,,,,missing,17,656,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mandalanggre,794108,BO,Delivery,NORTH GARO HILLS,MEGHALAYA,25.840264,90.676153,25.840264,90.676153,ok,17,656,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Bonggare Chimitcheng,794108,BO,Delivery,NORTH GARO HILLS,MEGHALAYA,25.902226,90.733327,25.902226,90.733327,ok,17,656,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Bolgrimgittim (Baksalpara),794108,BO,Delivery,NORTH GARO HILLS,MEGHALAYA,25.929022,90.849876,25.929022,90.849876,ok,17,656,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dalbot Chiwate,794108,BO,Delivery,NORTH GARO HILLS,MEGHALAYA,25.846256,90.727045,25.846256,90.727045,ok,17,656,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Warimagiri B.O,794114,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.2452,90.614,25.2452,90.614,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Teptepa,794114,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.22255,90.908061,25.22255,90.908061,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,New Rompa,794114,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.198395,90.893514,25.198395,90.893514,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Hatugaon B.O,794109,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Raksamgiri B.O,794109,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Lower Chisikgre,794109,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.810337,90.155834,25.810337,90.155834,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Doabokgre,794109,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.4921287,90.3238665,25.4921287,90.3238665,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Jengritgre,794109,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.663389,90.353767,25.663389,90.353767,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rombagiri B.O,794111,BO,Delivery,EAST GARO HILLS,MEGHALAYA,,,,,missing,17,273,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Sokadam Balading,794111,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.666284,90.61878,25.666284,90.61878,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dobu Rongmu,794111,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.570128,90.741074,25.570128,90.741074,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Tongbolgre Kamagre (Songgit,794111,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.664495,90.470962,25.664495,90.470962,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rongribo Gongmagre,794111,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.629493,90.622494,25.629493,90.622494,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Kalak Dorek,794111,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.604912,90.624664,25.604912,90.624664,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rongkinggre,794111,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.519608,90.468749,25.519608,90.468749,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Kakwa Duragre,794111,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.517757,90.606303,25.517757,90.606303,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Sobokgre,794111,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.473428,90.57129,25.473428,90.57129,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rongbing Boldak (B),794111,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.464352,90.700257,25.464352,90.700257,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dipogre,794003,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.672509,90.29468,25.672509,90.29468,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Assam Rifles S.O,793011,PO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.57552778,91.90297222,25.57552778,91.90297222,ok,17,274,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Byrnihat S.O,793101,PO,Delivery,RI BHOI,MEGHALAYA,26.036524,92.083764,26.036524,92.083764,ok,17,276,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Laban S.O,793004,PO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.56430556,91.87286111,25.56430556,91.87286111,ok,17,274,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Lumshnong S.O,793210,PO,Delivery,EAST JAINTIA HILLS,MEGHALAYA,25.281644,92.588735,25.281644,92.588735,ok,17,657,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawkyrwat S.O,793114,PO,Delivery,SOUTH WEST KHASI HILLS,MEGHALAYA,25.651338,91.229932,25.651338,91.229932,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawphlang S.O,793121,PO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.5739167,91.8848611,25.5739167,91.8848611,ok,17,274,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongmynsong S.O,793019,PO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.5739167,91.8848611,25.5739167,91.8848611,ok,17,274,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongthymmai S.O,793014,PO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.5739167,91.8848611,25.5739167,91.8848611,ok,17,274,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Phudmawri S.O,793008,PO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.5739167,91.8848611,25.5739167,91.8848611,ok,17,274,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Pynursla S.O,793110,PO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.5739167,91.8848611,25.5739167,91.8848611,ok,17,274,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rynjah S.O,793006,PO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.56988889,91.91427778,25.56988889,91.91427778,ok,17,274,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Shella S.O,793112,PO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.5739167,91.8848611,25.5739167,91.8848611,ok,17,274,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Sumer S.O,793104,PO,Delivery,RI BHOI,MEGHALAYA,25.5739167,91.8848611,25.5739167,91.8848611,ok,17,274,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Upper Shillong S.O,793005,PO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.5739167,91.8848611,25.5739167,91.8848611,ok,17,274,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Riangdo Bazar S.O,793126,PO,Delivery,WEST KHASI HILLS,MEGHALAYA,25.51,91.11,25.51,91.11,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Ampati S.O,794115,PO,Delivery,SOUTH WEST GARO HILLS,MEGHALAYA,25.5124722,90.2206389,25.5124722,90.2206389,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Araimile S.O,794101,PO,Delivery,WEST GARO HILLS,MEGHALAYA,25.5124722,90.2206389,25.5124722,90.2206389,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Lower Chandmari S.O,794002,PO,Delivery,WEST GARO HILLS,MEGHALAYA,25.5124722,90.2206389,25.5124722,90.2206389,ok,17,278,,,,,,,,,,,,,district_pip
+Assam Circle,Dibrugarh Region,Nagaon Division,Dhansripar S.O,782470,PO,Delivery,KARBI ANGLONG,ASSAM,25.3219,92.1619,25.3219,92.1619,ok,17,275,,,,,,,,,,,,,district_pip
+Assam Circle,DivReportingCircle,Goalpara Division,Dhupdhara S.O,783123,PO,Delivery,GOALPARA,ASSAM,25.5746,91.0017,25.5746,91.0017,ok,17,279,,,,,,,,,,,,,district_pip
+Assam Circle,Dibrugarh Region,Nagaon Division,Dwajungphang B.O,782470,BO,Delivery,KARBI ANGLONG,ASSAM,25.3219,92.1619,25.3219,92.1619,ok,17,275,,,,,,,,,,,,,district_pip
+Assam Circle,Dibrugarh Region,Nagaon Division,Neparpatty B.O,782470,BO,Delivery,KARBI ANGLONG,ASSAM,25.3219,92.1619,25.3219,92.1619,ok,17,275,,,,,,,,,,,,,district_pip
+Assam Circle,Dibrugarh Region,Nagaon Division,Rangapahar Siding B.O,782470,BO,Delivery,KARBI ANGLONG,ASSAM,25.3219,92.1619,25.3219,92.1619,ok,17,275,,,,,,,,,,,,,district_pip
+Assam Circle,Dibrugarh Region,Nagaon Division,Jaljuri B.O,782485,BO,Delivery,WEST KARBI ANGLONG,ASSAM,25.2532,92.4632,25.2532,92.4632,ok,17,657,,,,,,,,,,,,,district_pip
+Assam Circle,Dibrugarh Region,Nagaon Division,Taradubi B.O,782485,BO,Delivery,WEST KARBI ANGLONG,ASSAM,25.2532,92.4632,25.2532,92.4632,ok,17,657,,,,,,,,,,,,,district_pip
+Assam Circle,Dibrugarh Region,Nagaon Division,Tumpreng B.O,782485,BO,Delivery,WEST KARBI ANGLONG,ASSAM,25.2532,92.4632,25.2532,92.4632,ok,17,657,,,,,,,,,,,,,district_pip
+Assam Circle,Dibrugarh Region,Sibsagar Division,Chenimora B.O,785663,BO,Delivery,SIVASAGAR,ASSAM,25.1518,92.5816,25.1518,92.5816,ok,17,657,,,,,,,,,,,,,district_pip
+Assam Circle,Dibrugarh Region,Sibsagar Division,Panbessa B.O,785663,BO,Delivery,SIVASAGAR,ASSAM,25.1518,92.5816,25.1518,92.5816,ok,17,657,,,,,,,,,,,,,district_pip
+Assam Circle,DivReportingCircle,Goalpara Division,Jamadarhat B.O,783330,BO,Delivery,DHUBRI,ASSAM,25.944164,90.12468,25.944164,90.12468,ok,17,278,,,,,,,,,,,,,district_pip
+Assam Circle,DivReportingCircle,Guwahati Division,Alupati B.O,781127,BO,Delivery,KAMRUP,ASSAM,25.2627,92.1817,25.2627,92.1817,ok,17,275,,,,,,,,,,,,,district_pip
+Assam Circle,DivReportingCircle,Guwahati Division,Badlabazar B.O,781127,BO,Delivery,KAMRUP,ASSAM,25.2627,92.1817,25.2627,92.1817,ok,17,275,,,,,,,,,,,,,district_pip
+Assam Circle,DivReportingCircle,Guwahati Division,Hekra B.O,781127,BO,Delivery,KAMRUP,ASSAM,25.2627,92.1817,25.2627,92.1817,ok,17,275,,,,,,,,,,,,,district_pip
+Assam Circle,DivReportingCircle,Guwahati Division,Jamlai B.O,781127,BO,Delivery,KAMRUP,ASSAM,25.2627,92.181792,25.2627,92.181792,ok,17,275,,,,,,,,,,,,,district_pip
+Assam Circle,DivReportingCircle,Guwahati Division,Kholabandha B.O,781127,BO,Delivery,KAMRUP,ASSAM,25.2627,92.1817,25.2627,92.1817,ok,17,275,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Puksora B.O,793106,BO,Delivery,SOUTH WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,658,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rajapara B.O,793106,BO,Delivery,SOUTH WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,658,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Amarsang,793106,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.291069,90.982571,25.291069,90.982571,ok,17,658,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Pormadar,793106,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.288644,91.106441,25.288644,91.106441,ok,17,658,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Jorabat B.O,793101,BO,Delivery,RI BHOI,MEGHALAYA,,,,,missing,17,276,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawden Domphlang,793101,BO,Delivery,RI BHOI,MEGHALAYA,25.807564,91.45623,25.807564,91.45623,ok,17,276,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Jalilum,793101,BO,Delivery,RI BHOI,MEGHALAYA,25.882299,91.732491,25.882299,91.732491,ok,17,276,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Ladmawphlang B.O,793111,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawlong B.O,793112,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawmluh B.O,793108,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Darrang B.O,793109,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,275,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Muktapur B.O,793109,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,275,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongtalang B.O,793109,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,275,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Passadwar B.O,793109,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,275,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rongkhum B.O,793109,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,275,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Laskein B.O,793150,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,275,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mihmyntdu B.O,793150,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,275,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Sahsniang B.O,793150,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,275,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Shangpung B.O,793150,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,275,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Trangblang B.O,793150,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,275,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Yalang B.O,793150,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,275,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Shilliang Myntang,793150,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.565294,92.3569,25.565294,92.3569,ok,17,275,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Madanrwai,793150,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.503171,92.559254,25.503171,92.559254,ok,17,275,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Pala B.O,793200,BO,Delivery,EAST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,657,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Shnongrim B.O,793200,BO,Delivery,EAST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,657,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Sonapur B.O,793210,BO,Delivery,EAST JAINTIA HILLS,MEGHALAYA,25.6061,92.43493,25.6061,92.43493,ok,17,275,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Khlieh Myntriang,793200,BO,Delivery,EAST JAINTIA HILLS,MEGHALAYA,25.395759,92.33356,25.395759,92.33356,ok,17,657,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Um Satai,793200,BO,Delivery,EAST JAINTIA HILLS,MEGHALAYA,25.283005,92.319698,25.283005,92.319698,ok,17,657,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Pynurkba,793200,BO,Delivery,EAST JAINTIA HILLS,MEGHALAYA,25.252103,92.287089,25.252103,92.287089,ok,17,657,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Borghat,793200,BO,Delivery,EAST JAINTIA HILLS,MEGHALAYA,25.162884,92.261582,25.162884,92.261582,ok,17,657,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Thuruk,793200,BO,Delivery,EAST JAINTIA HILLS,MEGHALAYA,25.304375,92.718385,25.304375,92.718385,ok,17,657,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Tangnub,793200,BO,Delivery,EAST JAINTIA HILLS,MEGHALAYA,25.280377,92.533556,25.280377,92.533556,ok,17,657,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Moullian,793200,BO,Delivery,EAST JAINTIA HILLS,MEGHALAYA,25.19799,92.491484,25.19799,92.491484,ok,17,657,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Bataw B.O,793160,BO,Delivery,EAST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,657,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Musniang B.O,793160,BO,Delivery,EAST JAINTIA HILLS,MEGHALAYA,25.57199,91.77181,25.57199,91.77181,ok,17,274,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Wapung B.O,793160,BO,Delivery,EAST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,657,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Lad Wahwapung,793160,BO,Delivery,EAST JAINTIA HILLS,MEGHALAYA,25.274804,92.324472,25.274804,92.324472,ok,17,657,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Laitkor B.O,793010,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Kuliang,793210,BO,Delivery,EAST JAINTIA HILLS,MEGHALAYA,25.084215,92.366459,25.084215,92.366459,ok,17,657,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Pamora B.O,793021,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dungki   Ingdong B.O,793120,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,279,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Iewmaroid B.O,793120,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,279,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Lawbyrtun B.O,793120,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,279,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Lyngkhoi B.O,793120,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Madanbynther B.O,793120,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,279,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Madanmaroid,793120,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.630114,91.640343,25.630114,91.640343,ok,17,740,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Jashier B.O,793114,BO,Delivery,SOUTH WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,658,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawten B.O,793114,BO,Delivery,SOUTH WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,658,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nonglang B.O,793114,BO,Delivery,SOUTH WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,658,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Umjarain B.O,793114,BO,Delivery,SOUTH WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,658,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Pyndengdombah,793120,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.596739,91.689929,25.596739,91.689929,ok,17,740,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Madan Bitaw B.O,793121,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Marbisu B.O,793121,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawngap B.O,793121,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawhiang B.O,793113,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Kyrdoh,793113,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.18229,91.608022,25.18229,91.608022,ok,17,274,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawlong B.O,793102,BO,Delivery,RI BHOI,MEGHALAYA,,,,,missing,17,276,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Umsawnongbri B.O,793102,BO,Delivery,RI BHOI,MEGHALAYA,,,,,missing,17,276,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nonglang B.O,793119,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,279,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Umdohlun B.O,793119,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,279,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Umsohpieng B.O,793119,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,279,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Wahkaji B.O,793119,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,,,,,missing,17,279,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Myriem BO,793119,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,25.3,91.2,25.3,91.2,ok,17,658,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Langja,793119,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.686997,91.19438,25.686997,91.19438,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Kyllon Mathei,793119,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.481857,90.957804,25.481857,90.957804,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawpon,793119,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.380458,91.531047,25.380458,91.531047,ok,17,658,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawthir,793119,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.718271,91.383949,25.718271,91.383949,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Pungphreit,793119,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.68648,91.350365,25.68648,91.350365,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Umiong,793119,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.698057,91.400253,25.698057,91.400253,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawrang,793119,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.654272,91.326195,25.654272,91.326195,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Iew Rambrai,793119,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.638927,91.373665,25.638927,91.373665,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawsiangbah,793119,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.597317,91.240059,25.597317,91.240059,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawlangdep,793119,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.5736047,91.1965146,25.5736047,91.1965146,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Laitphlang,793119,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.4978608,91.4171703,25.4978608,91.4171703,ok,17,740,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Umiang,793119,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.465433,91.154472,25.465433,91.154472,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongkhusba,793119,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.414032,91.0987169,25.414032,91.0987169,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongmalang,793119,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.285016,91.180119,25.285016,91.180119,ok,17,658,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongjri Tluh,793110,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.20736,91.790562,25.20736,91.790562,ok,17,274,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongkyndah,793110,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.204107,91.92012,25.204107,91.92012,ok,17,274,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Ichamati B.O,793112,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawkynrew B.O,793015,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawlat B.O,793015,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawlong B.O,793015,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Thangsning B.O,793015,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mynsang,793015,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.33658,92.091246,25.33658,92.091246,ok,17,274,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Siangkhnai,793015,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.350672,92.092072,25.350672,92.092072,ok,17,274,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Khanduli B.O,793151,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,275,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawdymmai B.O,793151,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,275,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Umladang B.O,793151,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,275,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Ummulong B.O,793151,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,275,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mynsngad B.O,793151,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,,,,,missing,17,275,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Lapangap,793151,BO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.656175,92.454336,25.656175,92.454336,ok,17,275,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Jatah,793105,BO,Delivery,RI BHOI,MEGHALAYA,25.82839,92.114538,25.82839,92.114538,ok,17,276,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Ingsaw,793105,BO,Delivery,RI BHOI,MEGHALAYA,25.782794,92.104741,25.782794,92.104741,ok,17,276,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Diengiei B.O,793005,BO,Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawsmai,793126,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,25.80337,91.05573,25.80337,91.05573,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Malang Khasi,793126,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,25.819887,91.084421,25.819887,91.084421,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawngap,793126,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,25.482122,91.767575,25.482122,91.767575,ok,17,274,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawkohram,793126,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,25.672556,90.949733,25.672556,90.949733,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongkrong,793126,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,25.618537,91.07572,25.618537,91.07572,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongdaju,793126,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,25.600422,90.993517,25.600422,90.993517,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Niangju,793126,BO,Delivery,WEST KHASI HILLS,MEGHALAYA,25.463687,90.843798,25.463687,90.843798,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Bandelkona B.O,794115,BO,Delivery,SOUTH WEST GARO HILLS,MEGHALAYA,,,,,missing,17,663,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Betsing B.O,794115,BO,Delivery,SOUTH WEST GARO HILLS,MEGHALAYA,25.3503,89.958,25.3503,89.958,ok,17,663,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Katuli B.O,794115,BO,Delivery,SOUTH WEST GARO HILLS,MEGHALAYA,,,,,missing,17,663,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Sulguri B.O,794115,BO,Delivery,SOUTH WEST GARO HILLS,MEGHALAYA,,,,,missing,17,663,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Agalgre,794115,BO,Delivery,SOUTH WEST GARO HILLS,MEGHALAYA,25.603668,90.379715,25.603668,90.379715,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rongsepgre,794115,BO,Delivery,SOUTH WEST GARO HILLS,MEGHALAYA,25.725364,90.125351,25.725364,90.125351,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Kasigiri,794115,BO,Delivery,SOUTH WEST GARO HILLS,MEGHALAYA,25.231563,90.860645,25.231563,90.860645,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Emangiri B.O,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.3567,90.5971,25.3567,90.5971,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Jadugiri,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.22718,90.461254,25.22718,90.461254,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Ringramgre,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.344782,90.581962,25.344782,90.581962,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Matmagitak,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.300465,90.64658,25.300465,90.64658,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Choklokgittim,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.298711,90.689712,25.298711,90.689712,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rompa Asim,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.272948,90.60863,25.272948,90.60863,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dabram,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.194929,90.623914,25.194929,90.623914,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Adinggre,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.200951,90.610672,25.200951,90.610672,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rewak Kambepal,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.326569,90.734803,25.326569,90.734803,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rongchenggiri,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.27503,90.882322,25.27503,90.882322,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Chimitap,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.279714,90.834639,25.279714,90.834639,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Halwa Atong,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.249136,90.748929,25.249136,90.748929,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Taidang,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.259963,90.797248,25.259963,90.797248,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nadangkol,794102,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,25.193983,90.839142,25.193983,90.839142,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Joshipara B.O,794103,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Kapasipara B.O,794103,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Killapara B.O,794103,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mihanpara B.O,794103,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Sibbari B.O,794103,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dindinnigri,794103,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.244792,90.374891,25.244792,90.374891,ok,17,277,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Bolchugre B.O,794005,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dekubazar B.O,794005,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Gongrengiri B.O,794005,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dolbapara,794005,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.377671,90.133279,25.377671,90.133279,ok,17,663,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dewaliggre,794005,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.359901,90.127414,25.359901,90.127414,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Possenggagre,794005,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.367769,90.142572,25.367769,90.142572,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Bramagiri,794005,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.466283,90.362253,25.466283,90.362253,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Bhajamara B.O,794104,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Haripur B.O,794104,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Magalpara,794104,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.815249,90.190434,25.815249,90.190434,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Monabari B.O,794105,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Selsella B.O,794105,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.59097,90.04039,25.59097,90.04039,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mandagre,794105,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.629589,90.178901,25.629589,90.178901,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Babadam,794105,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.60135,90.124386,25.60135,90.124386,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Songkonggre,794105,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.555774,90.22331,25.555774,90.22331,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Bolsong B.O,794002,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Chikasingre,794002,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.7427959,90.397018,25.7427959,90.397018,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Marak Dilwanggre,794002,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.674976,90.420692,25.674976,90.420692,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rongbakgre,794002,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.670559,90.346176,25.670559,90.346176,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Kalaipara B.O,794106,BO,Delivery,SOUTH WEST GARO HILLS,MEGHALAYA,,,,,missing,17,663,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Kawahagra B.O,794106,BO,Delivery,SOUTH WEST GARO HILLS,MEGHALAYA,,,,,missing,17,663,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rongrong B.O,794108,BO,Delivery,NORTH GARO HILLS,MEGHALAYA,,,,,missing,17,656,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Raksinggre,794108,BO,Delivery,NORTH GARO HILLS,MEGHALAYA,25.836847,90.657781,25.836847,90.657781,ok,17,656,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Darugiri B.O,794110,BO,Delivery,EAST GARO HILLS,MEGHALAYA,,,,,missing,17,273,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dokangsi B.O,794110,BO,Delivery,EAST GARO HILLS,MEGHALAYA,,,,,missing,17,273,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongcharan B.O,794110,BO,Delivery,EAST GARO HILLS,MEGHALAYA,,,,,missing,17,273,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rongchek Akhong B.O,794110,BO,Delivery,EAST GARO HILLS,MEGHALAYA,,,,,missing,17,273,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rongmil B.O,794110,BO,Delivery,EAST GARO HILLS,MEGHALAYA,,,,,missing,17,273,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Chikal Dawa,794113,BO,Delivery,EAST GARO HILLS,MEGHALAYA,,,,,missing,17,273,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Simseng Rongal,794113,BO,Delivery,EAST GARO HILLS,MEGHALAYA,,,,,missing,17,273,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Bone Megapgre,794110,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.722863,90.618933,25.722863,90.618933,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Samin Silkigre,794110,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.707183,90.709816,25.707183,90.709816,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Sokadam Rongkabok,794110,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.699355,90.587685,25.699355,90.587685,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dambuk Agal B.O,794114,BO,Delivery,SOUTH GARO HILLS,MEGHALAYA,,,,,missing,17,277,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Belguri B.O,794109,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Bolangitak B.O,794109,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Pedaldoba B.O,794109,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Photamati B.O,794109,BO,Delivery,WEST GARO HILLS,MEGHALAYA,,,,,missing,17,278,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Jamdamgre,794109,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.90399,90.416271,25.90399,90.416271,ok,17,656,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dirikgre,794109,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.79273,90.4183429,25.79273,90.4183429,ok,17,656,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Balkinigiri B.O,794111,BO,Delivery,EAST GARO HILLS,MEGHALAYA,,,,,missing,17,273,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rongrengiri B.O,794111,BO,Delivery,EAST GARO HILLS,MEGHALAYA,,,,,missing,17,273,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Deosali,794109,BO,Delivery,EAST GARO HILLS,MEGHALAYA,,,,,missing,17,273,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rongribo Watregre,794111,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.647467,90.61387,25.647467,90.61387,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rongsak Songma (Rongsakgre,794111,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.614606,90.485645,25.614606,90.485645,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nabokgre,794111,BO,Delivery,EAST GARO HILLS,MEGHALAYA,25.463424,90.539793,25.463424,90.539793,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rongchugri,794003,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.698425,90.190341,25.698425,90.190341,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Megonggre,794003,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.546841,90.223139,25.546841,90.223139,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dichinggre,794003,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.662179,90.170566,25.662179,90.170566,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Chinabat,794004,BO,Delivery,WEST GARO HILLS,MEGHALAYA,25.718933,90.548001,25.718933,90.548001,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Balat S.O,793106,PO,Delivery,SOUTH WEST KHASI HILLS,MEGHALAYA,25.5739167,91.8848611,25.5739167,91.8848611,ok,17,274,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Dawki S.O,793109,PO,Delivery,WEST JAINTIA HILLS,MEGHALAYA,25.184,92.0248,25.184,92.0248,ok,17,275,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Happy Valley S.O,793007,PO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.56038889,91.91791667,25.56038889,91.91791667,ok,17,274,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Ladrymbai S.O,793160,PO,Delivery,EAST JAINTIA HILLS,MEGHALAYA,25.281644,92.588735,25.281644,92.588735,ok,17,657,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mairang S.O,793120,PO,Delivery,WEST KHASI HILLS,MEGHALAYA,25.651338,91.229932,25.651338,91.229932,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawiong S.O,793016,PO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.5739167,91.8848611,25.5739167,91.8848611,ok,17,274,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawlai S.O,793017,PO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.5739167,91.8848611,25.5739167,91.8848611,ok,17,274,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Mawsynram S.O,793113,PO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.5739167,91.8848611,25.5739167,91.8848611,ok,17,274,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Neigrihms S.O,793018,PO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.5739167,91.8848611,25.5739167,91.8848611,ok,17,274,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nonglyer S.O,793009,PO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.5739167,91.8848611,25.5739167,91.8848611,ok,17,274,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Nongstoin S.O,793119,PO,Delivery,WEST KHASI HILLS,MEGHALAYA,25.5195,91.2827,25.5195,91.2827,ok,17,279,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Rilbong S.O,793004,PO,Non Delivery,EAST KHASI HILLS,MEGHALAYA,,,,,missing,17,274,,,,,,,,,,,,,name_district
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Umsning S.O,793105,PO,Delivery,RI BHOI,MEGHALAYA,26.036524,92.083764,26.036524,92.083764,ok,17,276,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Bhoilymbong S.O,793116,PO,Delivery,RI BHOI,MEGHALAYA,25.5739167,91.8848611,25.5739167,91.8848611,ok,17,274,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Barengapara S.O,794103,PO,Delivery,WEST GARO HILLS,MEGHALAYA,25.5124722,90.2206389,25.5124722,90.2206389,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Tikrikilla S.O,794109,PO,Delivery,WEST GARO HILLS,MEGHALAYA,25.5124722,90.2206389,25.5124722,90.2206389,ok,17,278,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,DAINADUBI SO,794113,PO,Delivery,WEST GARO HILLS,MEGHALAYA,25.9071,90.7729,25.9071,90.7729,ok,17,656,,,,,,,,,,,,,district_pip
+Assam Circle,Dibrugarh Region,Nagaon Division,Donkamokam S.O,782485,PO,Delivery,WEST KARBI ANGLONG,ASSAM,25.2532,92.4632,25.2532,92.4632,ok,17,657,,,,,,,,,,,,,district_pip
+Assam Circle,DivReportingCircle,Goalpara Division,Damra S.O,783122,PO,Delivery,GOALPARA,ASSAM,25.5555,90.4622,25.5555,90.4622,ok,17,273,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Shillong G.P.O.,793001,HO,Delivery,EAST KHASI HILLS,MEGHALAYA,25.57391667,91.88486111,25.57391667,91.88486111,ok,17,274,,,,,,,,,,,,,district_pip
+North Eastern Circle,Shillong HQ Region,Meghalaya Division,Tura H.O,794001,HO,Delivery,WEST GARO HILLS,MEGHALAYA,25.51247222,90.22063889,25.51247222,90.22063889,ok,17,278,,,,,,,,,,,,,district_pip
+Assam Circle,Dibrugarh Region,Nagaon Division,Japrajan B.O,782470,BO,Delivery,KARBI ANGLONG,ASSAM,25.3219,92.1619,25.3219,92.1619,ok,17,275,,,,,,,,,,,,,district_pip
+Assam Circle,Dibrugarh Region,Nagaon Division,Kalanga B.O,782485,BO,Delivery,WEST KARBI ANGLONG,ASSAM,25.2532,92.4632,25.2532,92.4632,ok,17,657,,,,,,,,,,,,,district_pip
+Assam Circle,Dibrugarh Region,Sibsagar Division,Demowmukh B.O,785663,BO,Delivery,SIVASAGAR,ASSAM,25.1518,92.5816,25.1518,92.5816,ok,17,657,,,,,,,,,,,,,district_pip
+Assam Circle,DivReportingCircle,Guwahati Division,Kalardia B.O,781127,BO,Delivery,KAMRUP,ASSAM,25.2627,92.1817,25.2627,92.1817,ok,17,275,,,,,,,,,,,,,district_pip
+Assam Circle,DivReportingCircle,Guwahati Division,Naitar B.O,781127,BO,Delivery,KAMRUP,ASSAM,25.2627,92.1817,25.2627,92.1817,ok,17,275,,,,,,,,,,,,,district_pip
+Assam Circle,DivReportingCircle,Guwahati Division,Tupamari B.O,781127,BO,Delivery,KAMRUP,ASSAM,25.2627,92.1817,25.2627,92.1817,ok,17,275,,,,,,,,,,,,,district_pip
+Assam Circle,DivReportingCircle,Guwahati Division,Bondapara B.O,781135,BO,Delivery,KAMRUP,ASSAM,25.5638,91.0924,25.5638,91.0924,ok,17,279,,,,,,,,,,,,,district_pip
+Assam Circle,DivReportingCircle,Guwahati Division,Singra Rajapara B.O,781135,BO,Delivery,KAMRUP,ASSAM,25.5638,91.0924,25.5638,91.0924,ok,17,279,,,,,,,,,,,,,district_pip
